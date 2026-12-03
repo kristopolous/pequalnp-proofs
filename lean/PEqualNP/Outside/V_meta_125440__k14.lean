@@ -4535,381 +4535,368 @@ set_option maxHeartbeats 0 in
 lemma q26 : RootFree 61218459648 (inpA 2660) 7 [] := prove_rootFreeS (target := 9674166272) (ngoal := 51544293376) (m60 := 34359738367) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
 lemma s27 : SubRefuteFrom 61218459648 (inpA 2660) 7 := subRefuteFrom_of_rootFree q26
 lemma t28 : SubRefuteFrom 61218459648 (inpA 3045) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s27
-lemma t29 : SubRefuteFrom 55848206388 (inpA 2913) 4 := transportA [(32,35),(23,32),(21,23),(16,34),(15,35),(14,32),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s2
+lemma t29 : SubRefuteFrom 7720989 (inpA 3045) 6 := transportA [(20,21),(18,19),(12,13),(4,16),(3,14),(2,15),(1,12),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s13
+lemma t30 : SubRefuteFrom 56922210357 (inpA 3045) 6 := transportA [(34,35),(32,34),(30,35),(23,32),(21,23),(20,23),(19,30),(18,30),(16,34),(15,35),(14,32),(13,30),(5,32),(4,34),(3,32),(2,35),(1,30),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s13
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q30 : RootFree 65514242109 (inpA 2913) 7 [] := prove_rootFreeS (target := 13970178088) (ngoal := 51544064021) (m60 := 0xffffffffffffff) (guard := 32) (binit := 34) (lanes := [(55848206388,5)]) (by decide +kernel) (bc t29 ball_nil) (by decide +kernel)
-lemma s31 : SubRefuteFrom 65514242109 (inpA 2913) 7 := subRefuteFrom_of_rootFree q30
-lemma t32 : SubRefuteFrom 65514242109 (inpA 3045) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s31
-lemma t33 : SubRefuteFrom 7720989 (inpA 3045) 6 := transportA [(20,21),(18,19),(12,13),(4,16),(3,14),(2,15),(1,12),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s13
+lemma q31 : RootFree 67662508095 (inpA 3045) 11 [] := prove_rootFreeS (target := 13970198570) (ngoal := 53692309525) (m60 := 0x7fffffffffffffffffffffffffffffffffff) (guard := 34905131040) (binit := 39268001953) (lanes := [(66588500030,10),(8253471,9),(59070218295,9),(61218459648,8),(7720989,7),(56922210357,7)]) (by decide +kernel) (bc t19 (bc t24 (bc t25 (bc t28 (bc t29 (bc t30 ball_nil)))))) (by decide +kernel)
+lemma s32 : SubRefuteFrom 67662508095 (inpA 3045) 11 := subRefuteFrom_of_rootFree q31
+lemma t33 : SubRefuteFrom 67662508095 (inpA 3047) 11 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s32
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q34 : RootFree 67662508095 (inpA 3045) 11 [] := prove_rootFreeS (target := 13970198570) (ngoal := 53692309525) (m60 := 0x7fffffffffffffffffffffffffffffffffff) (guard := 34905131040) (binit := 39251224737) (lanes := [(66588500030,10),(8253471,9),(59070218295,9),(61218459648,8),(65514242109,8),(7720989,7)]) (by decide +kernel) (bc t19 (bc t24 (bc t25 (bc t28 (bc t32 (bc t33 ball_nil)))))) (by decide +kernel)
-lemma s35 : SubRefuteFrom 67662508095 (inpA 3045) 11 := subRefuteFrom_of_rootFree q34
-lemma t36 : SubRefuteFrom 67662508095 (inpA 3047) 11 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s35
+lemma q34 : RootFree 6292992 (inpA 514) 3 [] := prove_rootFreeS (target := 2098176) (ngoal := 4194816) (m60 := 15) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
+lemma s35 : SubRefuteFrom 6292992 (inpA 514) 3 := subRefuteFrom_of_rootFree q34
+lemma t36 : SubRefuteFrom 6292992 (inpA 770) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s35
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q37 : RootFree 6292992 (inpA 514) 3 [] := prove_rootFreeS (target := 2098176) (ngoal := 4194816) (m60 := 15) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
-lemma s38 : SubRefuteFrom 6292992 (inpA 514) 3 := subRefuteFrom_of_rootFree q37
-lemma t39 : SubRefuteFrom 6292992 (inpA 770) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s38
+lemma q37 : RootFree 7341824 (inpA 770) 4 [] := prove_rootFreeS (target := 3147008) (ngoal := 4194816) (m60 := 255) (guard := 32) (binit := 32) (lanes := [(6292992,4)]) (by decide +kernel) (bc t36 ball_nil) (by decide +kernel)
+lemma s38 : SubRefuteFrom 7341824 (inpA 770) 4 := subRefuteFrom_of_rootFree q37
+lemma t39 : SubRefuteFrom 7341824 (inpA 2823) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s38
+lemma t40 : SubRefuteFrom 14683648 (inpA 2823) 4 := transportA [(20,23),(8,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s38
+lemma t41 : SubRefuteFrom 13844532 (inpA 2823) 4 := transportA [(21,23),(15,17),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s2
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q40 : RootFree 7341824 (inpA 770) 4 [] := prove_rootFreeS (target := 3147008) (ngoal := 4194816) (m60 := 255) (guard := 32) (binit := 32) (lanes := [(6292992,4)]) (by decide +kernel) (bc t39 ball_nil) (by decide +kernel)
-lemma s41 : SubRefuteFrom 7341824 (inpA 770) 4 := subRefuteFrom_of_rootFree q40
-lemma t42 : SubRefuteFrom 7341824 (inpA 2823) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s41
-lemma t43 : SubRefuteFrom 14683648 (inpA 2823) 4 := transportA [(20,23),(8,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s41
-lemma t44 : SubRefuteFrom 13844532 (inpA 2823) 4 := transportA [(21,23),(15,17),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s2
+lemma q42 : RootFree 15978300 (inpA 2823) 8 [] := prove_rootFreeS (target := 11554088) (ngoal := 4424212) (m60 := 0x7fffffffffffffff) (guard := 133152) (binit := 145635) (lanes := [(7341824,5),(14683648,5),(13844532,5)]) (by decide +kernel) (bc t39 (bc t40 (bc t41 ball_nil))) (by decide +kernel)
+lemma s43 : SubRefuteFrom 15978300 (inpA 2823) 8 := subRefuteFrom_of_rootFree q42
+lemma t44 : SubRefuteFrom 15978300 (inpA 2887) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s43
+lemma t45 : SubRefuteFrom 6292992 (inpA 582) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s35
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q45 : RootFree 15978300 (inpA 2823) 8 [] := prove_rootFreeS (target := 11554088) (ngoal := 4424212) (m60 := 0x7fffffffffffffff) (guard := 133152) (binit := 145635) (lanes := [(7341824,5),(14683648,5),(13844532,5)]) (by decide +kernel) (bc t42 (bc t43 (bc t44 ball_nil))) (by decide +kernel)
-lemma s46 : SubRefuteFrom 15978300 (inpA 2823) 8 := subRefuteFrom_of_rootFree q45
-lemma t47 : SubRefuteFrom 15978300 (inpA 2887) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s46
-lemma t48 : SubRefuteFrom 6292992 (inpA 582) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s38
+lemma q46 : RootFree 6657600 (inpA 582) 6 [] := prove_rootFreeS (target := 2102336) (ngoal := 4555264) (m60 := 1048575) (guard := 32) (binit := 34) (lanes := [(6292992,4)]) (by decide +kernel) (bc t45 ball_nil) (by decide +kernel)
+lemma s47 : SubRefuteFrom 6657600 (inpA 582) 6 := subRefuteFrom_of_rootFree q46
+lemma t48 : SubRefuteFrom 6657600 (inpA 2887) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s47
+lemma t49 : SubRefuteFrom 7720989 (inpA 2887) 6 := transportA [(20,21),(18,19),(12,13),(4,16),(3,14),(2,15),(1,12),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s13
+lemma t50 : SubRefuteFrom 14110773 (inpA 2887) 6 := transportA [(21,23),(20,23),(18,19),(15,17),(12,13),(5,14),(4,16),(3,14),(2,17),(1,12),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s13
+lemma t51 : SubRefuteFrom 6292992 (inpA 771) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s35
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q49 : RootFree 6657600 (inpA 582) 6 [] := prove_rootFreeS (target := 2102336) (ngoal := 4555264) (m60 := 1048575) (guard := 32) (binit := 34) (lanes := [(6292992,4)]) (by decide +kernel) (bc t48 ball_nil) (by decide +kernel)
-lemma s50 : SubRefuteFrom 6657600 (inpA 582) 6 := subRefuteFrom_of_rootFree q49
-lemma t51 : SubRefuteFrom 6657600 (inpA 2887) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s50
-lemma t52 : SubRefuteFrom 7720989 (inpA 2887) 6 := transportA [(20,21),(18,19),(12,13),(4,16),(3,14),(2,15),(1,12),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s13
-lemma t53 : SubRefuteFrom 14110773 (inpA 2887) 6 := transportA [(21,23),(20,23),(18,19),(15,17),(12,13),(5,14),(4,16),(3,14),(2,17),(1,12),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s13
-lemma t54 : SubRefuteFrom 6292992 (inpA 771) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s38
+lemma q52 : RootFree 7341852 (inpA 771) 5 [] := prove_rootFreeS (target := 3147016) (ngoal := 4194836) (m60 := 1048575) (guard := 32) (binit := 33) (lanes := [(6292992,4)]) (by decide +kernel) (bc t51 ball_nil) (by decide +kernel)
+lemma s53 : SubRefuteFrom 7341852 (inpA 771) 5 := subRefuteFrom_of_rootFree q52
+lemma t54 : SubRefuteFrom 7341852 (inpA 2887) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s53
+lemma t55 : SubRefuteFrom 6292992 (inpA 2566) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s35
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q55 : RootFree 7341852 (inpA 771) 5 [] := prove_rootFreeS (target := 3147016) (ngoal := 4194836) (m60 := 1048575) (guard := 32) (binit := 33) (lanes := [(6292992,4)]) (by decide +kernel) (bc t54 ball_nil) (by decide +kernel)
-lemma s56 : SubRefuteFrom 7341852 (inpA 771) 5 := subRefuteFrom_of_rootFree q55
-lemma t57 : SubRefuteFrom 7341852 (inpA 2887) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s56
-lemma t58 : SubRefuteFrom 6292992 (inpA 2818) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s38
+lemma q56 : RootFree 14913024 (inpA 2566) 5 [] := prove_rootFreeS (target := 10488832) (ngoal := 4424192) (m60 := 1048575) (guard := 32) (binit := 33) (lanes := [(6292992,4)]) (by decide +kernel) (bc t55 ball_nil) (by decide +kernel)
+lemma s57 : SubRefuteFrom 14913024 (inpA 2566) 5 := subRefuteFrom_of_rootFree q56
+lemma t58 : SubRefuteFrom 14913024 (inpA 2887) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s57
+lemma t59 : SubRefuteFrom 6292992 (inpA 2818) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s35
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q59 : RootFree 15732480 (inpA 2818) 5 [] := prove_rootFreeS (target := 11537664) (ngoal := 4194816) (m60 := 4095) (guard := 32) (binit := 33) (lanes := [(6292992,4)]) (by decide +kernel) (bc t58 ball_nil) (by decide +kernel)
-lemma s60 : SubRefuteFrom 15732480 (inpA 2818) 5 := subRefuteFrom_of_rootFree q59
-lemma t61 : SubRefuteFrom 15732480 (inpA 2887) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s60
+lemma q60 : RootFree 15732480 (inpA 2818) 5 [] := prove_rootFreeS (target := 11537664) (ngoal := 4194816) (m60 := 4095) (guard := 32) (binit := 33) (lanes := [(6292992,4)]) (by decide +kernel) (bc t59 ball_nil) (by decide +kernel)
+lemma s61 : SubRefuteFrom 15732480 (inpA 2818) 5 := subRefuteFrom_of_rootFree q60
+lemma t62 : SubRefuteFrom 15732480 (inpA 2887) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s61
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q62 : RootFree 16244605 (inpA 2887) 10 [] := prove_rootFreeS (target := 11558248) (ngoal := 4686357) (m60 := 0x7ffffffffffffffffffffffff) (guard := 34905131040) (binit := 39268006113) (lanes := [(15978300,9),(6657600,7),(7720989,7),(14110773,7),(7341852,6),(15732480,6)]) (by decide +kernel) (bc t47 (bc t51 (bc t52 (bc t53 (bc t57 (bc t61 ball_nil)))))) (by decide +kernel)
-lemma s63 : SubRefuteFrom 16244605 (inpA 2887) 10 := subRefuteFrom_of_rootFree q62
-lemma t64 : SubRefuteFrom 16244605 (inpA 3047) 10 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s63
-lemma t65 : SubRefuteFrom 7341824 (inpA 2851) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s41
-lemma t66 : SubRefuteFrom 14683648 (inpA 2851) 4 := transportA [(20,23),(8,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s41
-lemma t67 : SubRefuteFrom 55848206388 (inpA 2851) 4 := transportA [(32,35),(23,32),(21,23),(16,34),(15,35),(14,32),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s2
+lemma q63 : RootFree 16244605 (inpA 2887) 10 [] := prove_rootFreeS (target := 11558248) (ngoal := 4686357) (m60 := 0x7ffffffffffffffffffffffff) (guard := 0x20820820820) (binit := 0x249248e38e1) (lanes := [(15978300,9),(6657600,7),(7720989,7),(14110773,7),(7341852,6),(14913024,6),(15732480,6)]) (by decide +kernel) (bc t44 (bc t48 (bc t49 (bc t50 (bc t54 (bc t58 (bc t62 ball_nil))))))) (by decide +kernel)
+lemma s64 : SubRefuteFrom 16244605 (inpA 2887) 10 := subRefuteFrom_of_rootFree q63
+lemma t65 : SubRefuteFrom 16244605 (inpA 3047) 10 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s64
+lemma t66 : SubRefuteFrom 7341824 (inpA 2851) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s38
+lemma t67 : SubRefuteFrom 14683648 (inpA 2851) 4 := transportA [(20,23),(8,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s38
+lemma t68 : SubRefuteFrom 55848206388 (inpA 2851) 4 := transportA [(32,35),(23,32),(21,23),(16,34),(15,35),(14,32),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s2
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q68 : RootFree 64440241980 (inpA 2851) 8 [] := prove_rootFreeS (target := 12896439592) (ngoal := 51543802388) (m60 := 0xfffffffffffffff) (guard := 133152) (binit := 145635) (lanes := [(7341824,5),(14683648,5),(55848206388,5)]) (by decide +kernel) (bc t65 (bc t66 (bc t67 ball_nil))) (by decide +kernel)
-lemma s69 : SubRefuteFrom 64440241980 (inpA 2851) 8 := subRefuteFrom_of_rootFree q68
-lemma t70 : SubRefuteFrom 64440241980 (inpA 2915) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s69
-lemma t71 : SubRefuteFrom 6292992 (inpA 2658) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s38
+lemma q69 : RootFree 64440241980 (inpA 2851) 8 [] := prove_rootFreeS (target := 12896439592) (ngoal := 51543802388) (m60 := 0xfffffffffffffff) (guard := 133152) (binit := 145635) (lanes := [(7341824,5),(14683648,5),(55848206388,5)]) (by decide +kernel) (bc t66 (bc t67 (bc t68 ball_nil))) (by decide +kernel)
+lemma s70 : SubRefuteFrom 64440241980 (inpA 2851) 8 := subRefuteFrom_of_rootFree q69
+lemma t71 : SubRefuteFrom 64440241980 (inpA 2915) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s70
+lemma t72 : SubRefuteFrom 6292992 (inpA 2658) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s35
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q72 : RootFree 61218229824 (inpA 2658) 7 [] := prove_rootFreeS (target := 9674165312) (ngoal := 51544064512) (m60 := 34359738367) (guard := 32) (binit := 35) (lanes := [(6292992,4)]) (by decide +kernel) (bc t71 ball_nil) (by decide +kernel)
-lemma s73 : SubRefuteFrom 61218229824 (inpA 2658) 7 := subRefuteFrom_of_rootFree q72
-lemma t74 : SubRefuteFrom 61218229824 (inpA 2915) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s73
-lemma t75 : SubRefuteFrom 56922210357 (inpA 2915) 6 := transportA [(34,35),(32,34),(30,35),(23,32),(21,23),(20,23),(19,30),(18,30),(16,34),(15,35),(14,32),(13,30),(5,32),(4,34),(3,32),(2,35),(1,30),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s13
-lemma t76 : SubRefuteFrom 7341852 (inpA 2915) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s56
+lemma q73 : RootFree 61218229824 (inpA 2658) 7 [] := prove_rootFreeS (target := 9674165312) (ngoal := 51544064512) (m60 := 34359738367) (guard := 32) (binit := 35) (lanes := [(6292992,4)]) (by decide +kernel) (bc t72 ball_nil) (by decide +kernel)
+lemma s74 : SubRefuteFrom 61218229824 (inpA 2658) 7 := subRefuteFrom_of_rootFree q73
+lemma t75 : SubRefuteFrom 61218229824 (inpA 2915) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s74
+lemma t76 : SubRefuteFrom 56922210357 (inpA 2915) 6 := transportA [(34,35),(32,34),(30,35),(23,32),(21,23),(20,23),(19,30),(18,30),(16,34),(15,35),(14,32),(13,30),(5,32),(4,34),(3,32),(2,35),(1,30),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s13
+lemma t77 : SubRefuteFrom 7341852 (inpA 2915) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s53
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q77 : RootFree 25776096768 (inpA 546) 3 [] := prove_rootFreeS (target := 8592032768) (ngoal := 17184064000) (m60 := 511) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
-lemma s78 : SubRefuteFrom 25776096768 (inpA 546) 3 := subRefuteFrom_of_rootFree q77
-lemma t79 : SubRefuteFrom 25776096768 (inpA 610) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s78
+lemma q78 : RootFree 25776096768 (inpA 546) 3 [] := prove_rootFreeS (target := 8592032768) (ngoal := 17184064000) (m60 := 511) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
+lemma s79 : SubRefuteFrom 25776096768 (inpA 546) 3 := subRefuteFrom_of_rootFree q78
+lemma t80 : SubRefuteFrom 25776096768 (inpA 610) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s79
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q80 : RootFree 26850100800 (inpA 610) 5 [] := prove_rootFreeS (target := 9665774656) (ngoal := 17184326144) (m60 := 1048575) (guard := 32) (binit := 33) (lanes := [(25776096768,4)]) (by decide +kernel) (bc t79 ball_nil) (by decide +kernel)
-lemma s81 : SubRefuteFrom 26850100800 (inpA 610) 5 := subRefuteFrom_of_rootFree q80
-lemma t82 : SubRefuteFrom 26850100800 (inpA 2915) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s81
-lemma t83 : SubRefuteFrom 15732480 (inpA 2915) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s60
-abbrev L84 : List (ℕ × ℕ) := [(64440241980,9),(61218229824,8),(56922210357,7),(7341852,6),(26850100800,6),(15732480,6)]
-abbrev I84 : List W := mkInpwA 65514246013 13970181480 L84 (inpA 2915)
-abbrev f84 (k : ℕ) (s : St) : Bool := !noptF 65514246013 13970181480 51544064533 0xffffffffffffffffffffffff 34905131040 k s.ls s.pz s.ws
-abbrev r84 : List St := (I84.sublists.filter (fun l => reqIn 65514246013 [] l && okRoot 0xffffffffffffffffffffffff 34905131040 39268268193 10 l)).map (fun l => ⟨0, Nat.sub 39268268193 (sumC l), l⟩)
+lemma q81 : RootFree 26850100800 (inpA 610) 5 [] := prove_rootFreeS (target := 9665774656) (ngoal := 17184326144) (m60 := 1048575) (guard := 32) (binit := 33) (lanes := [(25776096768,4)]) (by decide +kernel) (bc t80 ball_nil) (by decide +kernel)
+lemma s82 : SubRefuteFrom 26850100800 (inpA 610) 5 := subRefuteFrom_of_rootFree q81
+lemma t83 : SubRefuteFrom 26850100800 (inpA 2915) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s82
+lemma t84 : SubRefuteFrom 60144225792 (inpA 2915) 5 := transportA [(34,35),(33,34),(23,33),(20,23),(11,35),(8,11),(4,34),(3,33),(2,35)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s53
+lemma t85 : SubRefuteFrom 15732480 (inpA 2915) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s61
+lemma t86 : SubRefuteFrom 14683648 (inpA 2563) 4 := transportA [(20,23),(8,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s38
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma c84 : checkNodeS 65514246013 13970181480 51544064533 0xffffffffffffffffffffffff 34905131040 39268268193 10 L84 = true := by decide +kernel
-def o84k : List St := (r84).flatMap (kidsL 65514246013 0xffffffffffffffffffffffff 34905131040 9)
+lemma q87 : RootFree 14683704 (inpA 2563) 4 [] := prove_rootFreeS (target := 10488872) (ngoal := 4194832) (m60 := 262143) (guard := 32) (binit := 31) (lanes := [(14683648,5)]) (by decide +kernel) (bc t86 ball_nil) (by decide +kernel)
+lemma s88 : SubRefuteFrom 14683704 (inpA 2563) 4 := subRefuteFrom_of_rootFree q87
+lemma t89 : SubRefuteFrom 14683704 (inpA 2915) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s88
+abbrev L90 : List (ℕ × ℕ) := [(64440241980,9),(61218229824,8),(56922210357,7),(7341852,6),(26850100800,6),(60144225792,6),(15732480,6),(14683704,5)]
+abbrev I90 : List W := mkInpwA 65514246013 13970181480 L90 (inpA 2915)
+abbrev f90 (k : ℕ) (s : St) : Bool := !noptF 65514246013 13970181480 51544064533 0xffffffffffffffffffffffff 0x820820820820 k s.ls s.pz s.ws
+abbrev r90 : List St := (I90.sublists.filter (fun l => reqIn 65514246013 [] l && okRoot 0xffffffffffffffffffffffff 0x820820820820 0x9649249238a1 10 l)).map (fun l => ⟨0, Nat.sub 0x9649249238a1 (sumC l), l⟩)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o84s_0 : ((o84k).take 11).all (f84 9) = true := by decide +kernel
+lemma c90 : checkNodeS 65514246013 13970181480 51544064533 0xffffffffffffffffffffffff 0x820820820820 0x9649249238a1 10 L90 = true := by decide +kernel
+def o90k : List St := (r90).flatMap (kidsL 65514246013 0xffffffffffffffffffffffff 0x820820820820 9)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o84s_1 : ((o84k).drop 11).all (f84 9) = true := by decide +kernel
-lemma o84s : (o84k).all (f84 9) = true := all_first (o84k) (f84 9) 11 o84s_0 o84s_1
+lemma o90s_0 : ((o90k).take 11).all (f90 9) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o84 : (r84).all (f84 10) = true := expand_refute 65514246013 13970181480 51544064533 0xffffffffffffffffffffffff 34905131040 7 (r84) (by decide +kernel) o84s
-lemma q84 : RootFree 65514246013 (inpA 2915) 10 [] := prove_rootFreeS c84 (bc t70 (bc t74 (bc t75 (bc t76 (bc t82 (bc t83 ball_nil)))))) o84
-lemma s85 : SubRefuteFrom 65514246013 (inpA 2915) 10 := subRefuteFrom_of_rootFree q84
-lemma t86 : SubRefuteFrom 65514246013 (inpA 3047) 10 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s85
-lemma t87 : SubRefuteFrom 6817434 (inpA 899) 6 := transportA [(18,19),(16,19),(15,16),(10,21),(7,16),(6,12),(4,15),(3,12),(1,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s50
+lemma o90s_1 : ((o90k).drop 11).all (f90 9) = true := by decide +kernel
+lemma o90s : (o90k).all (f90 9) = true := all_first (o90k) (f90 9) 11 o90s_0 o90s_1
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q88 : RootFree 5768598 (inpA 387) 5 [] := prove_rootFreeS (target := 1049858) (ngoal := 4718740) (m60 := 1048575) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
-lemma s89 : SubRefuteFrom 5768598 (inpA 387) 5 := subRefuteFrom_of_rootFree q88
-lemma t90 : SubRefuteFrom 5768598 (inpA 899) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s89
-lemma t91 : SubRefuteFrom 6292992 (inpA 899) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s38
+lemma o90 : (r90).all (f90 10) = true := expand_refute 65514246013 13970181480 51544064533 0xffffffffffffffffffffffff 0x820820820820 7 (r90) (by decide +kernel) o90s
+lemma q90 : RootFree 65514246013 (inpA 2915) 10 [] := prove_rootFreeS c90 (bc t71 (bc t75 (bc t76 (bc t77 (bc t83 (bc t84 (bc t85 (bc t89 ball_nil)))))))) o90
+lemma s91 : SubRefuteFrom 65514246013 (inpA 2915) 10 := subRefuteFrom_of_rootFree q90
+lemma t92 : SubRefuteFrom 65514246013 (inpA 3047) 10 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s91
+lemma t93 : SubRefuteFrom 61218229824 (inpA 2662) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s74
+lemma t94 : SubRefuteFrom 61218459648 (inpA 2662) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s27
+lemma t95 : SubRefuteFrom 6657600 (inpA 2662) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s47
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q92 : RootFree 7866270 (inpA 899) 8 [] := prove_rootFreeS (target := 3147018) (ngoal := 4719252) (m60 := 68719476735) (guard := 133152) (binit := 149665) (lanes := [(6817434,7),(5768598,6),(6292992,4)]) (by decide +kernel) (bc t87 (bc t90 (bc t91 ball_nil))) (by decide +kernel)
-lemma s93 : SubRefuteFrom 7866270 (inpA 899) 8 := subRefuteFrom_of_rootFree q92
-lemma t94 : SubRefuteFrom 7866270 (inpA 903) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s93
+lemma q96 : RootFree 6391296 (inpA 518) 4 [] := prove_rootFreeS (target := 2098176) (ngoal := 4293120) (m60 := 255) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
+lemma s97 : SubRefuteFrom 6391296 (inpA 518) 4 := subRefuteFrom_of_rootFree q96
+lemma t98 : SubRefuteFrom 6391296 (inpA 2662) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s97
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q95 : RootFree 7989150 (inpA 903) 9 [] := prove_rootFreeS (target := 3163402) (ngoal := 4825748) (m60 := 0x7fffffffffffffff) (guard := 32) (binit := 32) (lanes := [(7866270,9)]) (by decide +kernel) (bc t94 ball_nil) (by decide +kernel)
-lemma s96 : SubRefuteFrom 7989150 (inpA 903) 9 := subRefuteFrom_of_rootFree q95
-lemma t97 : SubRefuteFrom 7989150 (inpA 3047) 9 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s96
-lemma t98 : SubRefuteFrom 61218229824 (inpA 2662) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s73
-lemma t99 : SubRefuteFrom 61218459648 (inpA 2662) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s27
-lemma t100 : SubRefuteFrom 6657600 (inpA 2662) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s50
+lemma q99 : RootFree 61218463296 (inpA 2662) 9 [] := prove_rootFreeS (target := 9674169408) (ngoal := 51544293888) (m60 := 0xffffffffffffffff) (guard := 8521760) (binit := 9578593) (lanes := [(61218229824,8),(61218459648,8),(6657600,7),(6391296,5)]) (by decide +kernel) (bc t93 (bc t94 (bc t95 (bc t98 ball_nil)))) (by decide +kernel)
+lemma s100 : SubRefuteFrom 61218463296 (inpA 2662) 9 := subRefuteFrom_of_rootFree q99
+lemma t101 : SubRefuteFrom 61218463296 (inpA 3047) 9 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s100
+lemma t102 : SubRefuteFrom 6817434 (inpA 899) 6 := transportA [(18,19),(16,19),(15,16),(10,21),(7,16),(6,12),(4,15),(3,12),(1,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s47
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q101 : RootFree 6391296 (inpA 518) 4 [] := prove_rootFreeS (target := 2098176) (ngoal := 4293120) (m60 := 255) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
-lemma s102 : SubRefuteFrom 6391296 (inpA 518) 4 := subRefuteFrom_of_rootFree q101
-lemma t103 : SubRefuteFrom 6391296 (inpA 2662) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s102
+lemma q103 : RootFree 5768598 (inpA 387) 5 [] := prove_rootFreeS (target := 1049858) (ngoal := 4718740) (m60 := 1048575) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
+lemma s104 : SubRefuteFrom 5768598 (inpA 387) 5 := subRefuteFrom_of_rootFree q103
+lemma t105 : SubRefuteFrom 5768598 (inpA 899) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s104
+lemma t106 : SubRefuteFrom 6292992 (inpA 899) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s35
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q104 : RootFree 61218463296 (inpA 2662) 9 [] := prove_rootFreeS (target := 9674169408) (ngoal := 51544293888) (m60 := 0xffffffffffffffff) (guard := 8521760) (binit := 9578593) (lanes := [(61218229824,8),(61218459648,8),(6657600,7),(6391296,5)]) (by decide +kernel) (bc t98 (bc t99 (bc t100 (bc t103 ball_nil)))) (by decide +kernel)
-lemma s105 : SubRefuteFrom 61218463296 (inpA 2662) 9 := subRefuteFrom_of_rootFree q104
-lemma t106 : SubRefuteFrom 61218463296 (inpA 3047) 9 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s105
-lemma t107 : SubRefuteFrom 14377014 (inpA 2439) 6 := transportA [(21,23),(15,17),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s13
-lemma t108 : SubRefuteFrom 5768598 (inpA 2439) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s89
-lemma t109 : SubRefuteFrom 13844532 (inpA 2439) 4 := transportA [(21,23),(15,17),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s2
+lemma q107 : RootFree 7866270 (inpA 899) 8 [] := prove_rootFreeS (target := 3147018) (ngoal := 4719252) (m60 := 68719476735) (guard := 133152) (binit := 149665) (lanes := [(6817434,7),(5768598,6),(6292992,4)]) (by decide +kernel) (bc t102 (bc t105 (bc t106 ball_nil))) (by decide +kernel)
+lemma s108 : SubRefuteFrom 7866270 (inpA 899) 8 := subRefuteFrom_of_rootFree q107
+lemma t109 : SubRefuteFrom 7866270 (inpA 3047) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s108
+lemma t110 : SubRefuteFrom 14377014 (inpA 2439) 6 := transportA [(21,23),(15,17),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s13
+lemma t111 : SubRefuteFrom 5768598 (inpA 2439) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s104
+lemma t112 : SubRefuteFrom 13844532 (inpA 2439) 4 := transportA [(21,23),(15,17),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s2
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q110 : RootFree 14380470 (inpA 2439) 8 [] := prove_rootFreeS (target := 9456930) (ngoal := 4923540) (m60 := 0xffffffffffffffff) (guard := 133152) (binit := 145569) (lanes := [(14377014,7),(5768598,6),(13844532,5)]) (by decide +kernel) (bc t107 (bc t108 (bc t109 ball_nil))) (by decide +kernel)
-lemma s111 : SubRefuteFrom 14380470 (inpA 2439) 8 := subRefuteFrom_of_rootFree q110
-lemma t112 : SubRefuteFrom 14380470 (inpA 2503) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s111
+lemma q113 : RootFree 14380470 (inpA 2439) 8 [] := prove_rootFreeS (target := 9456930) (ngoal := 4923540) (m60 := 0xffffffffffffffff) (guard := 133152) (binit := 145569) (lanes := [(14377014,7),(5768598,6),(13844532,5)]) (by decide +kernel) (bc t110 (bc t111 (bc t112 ball_nil))) (by decide +kernel)
+lemma s114 : SubRefuteFrom 14380470 (inpA 2439) 8 := subRefuteFrom_of_rootFree q113
+lemma t115 : SubRefuteFrom 14380470 (inpA 3047) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s114
+lemma t116 : SubRefuteFrom 8253471 (inpA 3047) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s23
+lemma t117 : SubRefuteFrom 61218459648 (inpA 3047) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s27
+lemma t118 : SubRefuteFrom 56922210357 (inpA 2407) 6 := transportA [(34,35),(32,34),(30,35),(23,32),(21,23),(20,23),(19,30),(18,30),(16,34),(15,35),(14,32),(13,30),(5,32),(4,34),(3,32),(2,35),(1,30),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s13
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q113 : RootFree 14646775 (inpA 2503) 9 [] := prove_rootFreeS (target := 9461090) (ngoal := 5185685) (m60 := 0xfffffffffffffffffffffffff) (guard := 32) (binit := 32) (lanes := [(14380470,9)]) (by decide +kernel) (bc t112 ball_nil) (by decide +kernel)
-lemma s114 : SubRefuteFrom 14646775 (inpA 2503) 9 := subRefuteFrom_of_rootFree q113
-lemma t115 : SubRefuteFrom 14646775 (inpA 3047) 9 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s114
-lemma t116 : SubRefuteFrom 8253471 (inpA 997) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s23
+lemma q119 : RootFree 56922430837 (inpA 2407) 8 [] := prove_rootFreeS (target := 5378170208) (ngoal := 51544260629) (m60 := 0x7ffffffffffffffffffffffff) (guard := 32) (binit := 33) (lanes := [(56922210357,7)]) (by decide +kernel) (bc t118 ball_nil) (by decide +kernel)
+lemma s120 : SubRefuteFrom 56922430837 (inpA 2407) 8 := subRefuteFrom_of_rootFree q119
+lemma t121 : SubRefuteFrom 56922430837 (inpA 3047) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s120
+lemma t122 : SubRefuteFrom 15732480 (inpA 2982) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s61
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q117 : RootFree 33294250015 (inpA 997) 9 [] := prove_rootFreeS (target := 13961809930) (ngoal := 19332440085) (m60 := 0x7ffffffffffffffffffffffff) (guard := 32) (binit := 32) (lanes := [(8253471,9)]) (by decide +kernel) (bc t116 ball_nil) (by decide +kernel)
-lemma s118 : SubRefuteFrom 33294250015 (inpA 997) 9 := subRefuteFrom_of_rootFree q117
-lemma t119 : SubRefuteFrom 33294250015 (inpA 3047) 9 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s118
-lemma t120 : SubRefuteFrom 57996217782 (inpA 2471) 8 := transportA [(17,35),(16,34),(14,32),(13,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s111
+lemma q123 : RootFree 66588503936 (inpA 2982) 8 [] := prove_rootFreeS (target := 12896455936) (ngoal := 53692048000) (m60 := 0x7ffffffffffffffffffffffff) (guard := 32) (binit := 34) (lanes := [(15732480,6)]) (by decide +kernel) (bc t122 ball_nil) (by decide +kernel)
+lemma s124 : SubRefuteFrom 66588503936 (inpA 2982) 8 := subRefuteFrom_of_rootFree q123
+lemma t125 : SubRefuteFrom 66588503936 (inpA 3047) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s124
+lemma t126 : SubRefuteFrom 5768598 (inpA 455) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s104
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q121 : RootFree 57996438966 (inpA 2471) 9 [] := prove_rootFreeS (target := 4304424226) (ngoal := 53692014740) (m60 := 0x7ffffffffffffffffffffffff) (guard := 32) (binit := 32) (lanes := [(57996217782,9)]) (by decide +kernel) (bc t120 ball_nil) (by decide +kernel)
-lemma s122 : SubRefuteFrom 57996438966 (inpA 2471) 9 := subRefuteFrom_of_rootFree q121
-lemma t123 : SubRefuteFrom 57996438966 (inpA 3047) 9 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s122
-abbrev L124 : List (ℕ × ℕ) := [(67662508095,12),(16244605,11),(65514246013,11),(7989150,10),(61218463296,10),(14646775,10),(33294250015,10),(57996438966,10)]
-abbrev I124 : List W := mkInpwA 67662512127 13970201962 L124 (inpA 3047)
-abbrev f124 (k : ℕ) (s : St) : Bool := !noptF 67662512127 13970201962 53692310165 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820 k s.ls s.pz s.ws
-abbrev r124 : List St := (I124.sublists.filter (fun l => reqIn 67662512127 [] l && okRoot 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820 0x8e38e38e28a1 13 l)).map (fun l => ⟨0, Nat.sub 0x8e38e38e28a1 (sumC l), l⟩)
+lemma q127 : RootFree 6125015 (inpA 455) 7 [] := prove_rootFreeS (target := 1070402) (ngoal := 5054613) (m60 := 0x7fffffffffffffff) (guard := 32) (binit := 33) (lanes := [(5768598,6)]) (by decide +kernel) (bc t126 ball_nil) (by decide +kernel)
+lemma s128 : SubRefuteFrom 6125015 (inpA 455) 7 := subRefuteFrom_of_rootFree q127
+lemma t129 : SubRefuteFrom 6125015 (inpA 3047) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s128
+abbrev L130 : List (ℕ × ℕ) := [(67662508095,12),(16244605,11),(65514246013,11),(61218463296,10),(7866270,9),(14380470,9),(8253471,9),(61218459648,8),(56922430837,9),(66588503936,9),(6125015,8)]
+abbrev I130 : List W := mkInpwA 67662512127 13970201962 L130 (inpA 3047)
+abbrev f130 (k : ℕ) (s : St) : Bool := !noptF 67662512127 13970201962 53692310165 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x20820820820820820 k s.ls s.pz s.ws
+abbrev r130 : List St := (I130.sublists.filter (fun l => reqIn 67662512127 [] l && okRoot 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x20820820820820820 0x259249649248e28a1 13 l)).map (fun l => ⟨0, Nat.sub 0x259249649248e28a1 (sumC l), l⟩)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma c124 : checkNodeS 67662512127 13970201962 53692310165 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820 0x8e38e38e28a1 13 L124 = true := by decide +kernel
-def o124k : List St := (r124).flatMap (kidsL 67662512127 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820 12)
-def o124s_0k : List St := ((o124k).take 1).flatMap (kidsL 67662512127 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820 11)
+lemma c130 : checkNodeS 67662512127 13970201962 53692310165 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x20820820820820820 0x259249649248e28a1 13 L130 = true := by decide +kernel
+def o130k : List St := (r130).flatMap (kidsL 67662512127 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x20820820820820820 12)
+def o130s_0k : List St := ((o130k).take 1).flatMap (kidsL 67662512127 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x20820820820820820 11)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o124s_0s_0 : ((o124s_0k).take 2).all (f124 11) = true := by decide +kernel
+lemma o130s_0s_0 : ((o130s_0k).take 3).all (f130 11) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o124s_0s_1 : (((o124s_0k).drop 2).take 2).all (f124 11) = true := by decide +kernel
+lemma o130s_0s_1 : (((o130s_0k).drop 3).take 2).all (f130 11) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o124s_0s_2 : (((o124s_0k).drop 4).take 3).all (f124 11) = true := by decide +kernel
+lemma o130s_0s_2 : (((o130s_0k).drop 5).take 3).all (f130 11) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o124s_0s_3 : (((o124s_0k).drop 7).take 1).all (f124 11) = true := by decide +kernel
+lemma o130s_0s_3 : ((o130s_0k).drop 8).all (f130 11) = true := by decide +kernel
+lemma o130s_0s : (o130s_0k).all (f130 11) = true := all_first (o130s_0k) (f130 11) 3 o130s_0s_0 (all_next (o130s_0k) (f130 11) 3 2 o130s_0s_1 (all_next (o130s_0k) (f130 11) 5 3 o130s_0s_2 o130s_0s_3))
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o124s_0s_4 : ((o124s_0k).drop 8).all (f124 11) = true := by decide +kernel
-lemma o124s_0s : (o124s_0k).all (f124 11) = true := all_first (o124s_0k) (f124 11) 2 o124s_0s_0 (all_next (o124s_0k) (f124 11) 2 2 o124s_0s_1 (all_next (o124s_0k) (f124 11) 4 3 o124s_0s_2 (all_next (o124s_0k) (f124 11) 7 1 o124s_0s_3 o124s_0s_4)))
+lemma o130s_0 : ((o130k).take 1).all (f130 12) = true := expand_refute 67662512127 13970201962 53692310165 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x20820820820820820 9 ((o130k).take 1) (by decide +kernel) o130s_0s
+def o130s_1k : List St := (((o130k).drop 1).take 1).flatMap (kidsL 67662512127 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x20820820820820820 11)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o124s_0 : ((o124k).take 1).all (f124 12) = true := expand_refute 67662512127 13970201962 53692310165 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820 9 ((o124k).take 1) (by decide +kernel) o124s_0s
-def o124s_1k : List St := (((o124k).drop 1).take 1).flatMap (kidsL 67662512127 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820 11)
+lemma o130s_1s_0 : ((o130s_1k).take 5).all (f130 11) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o124s_1s_0 : ((o124s_1k).take 5).all (f124 11) = true := by decide +kernel
+lemma o130s_1s_1 : ((o130s_1k).drop 5).all (f130 11) = true := by decide +kernel
+lemma o130s_1s : (o130s_1k).all (f130 11) = true := all_first (o130s_1k) (f130 11) 5 o130s_1s_0 o130s_1s_1
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o124s_1s_1 : ((o124s_1k).drop 5).all (f124 11) = true := by decide +kernel
-lemma o124s_1s : (o124s_1k).all (f124 11) = true := all_first (o124s_1k) (f124 11) 5 o124s_1s_0 o124s_1s_1
+lemma o130s_1 : (((o130k).drop 1).take 1).all (f130 12) = true := expand_refute 67662512127 13970201962 53692310165 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x20820820820820820 9 (((o130k).drop 1).take 1) (by decide +kernel) o130s_1s
+def o130s_2k : List St := (((o130k).drop 2).take 1).flatMap (kidsL 67662512127 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x20820820820820820 11)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o124s_1 : (((o124k).drop 1).take 1).all (f124 12) = true := expand_refute 67662512127 13970201962 53692310165 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820 9 (((o124k).drop 1).take 1) (by decide +kernel) o124s_1s
-def o124s_2k : List St := (((o124k).drop 2).take 1).flatMap (kidsL 67662512127 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820 11)
+lemma o130s_2s_0 : ((o130s_2k).take 5).all (f130 11) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o124s_2s_0 : ((o124s_2k).take 2).all (f124 11) = true := by decide +kernel
+lemma o130s_2s_1 : ((o130s_2k).drop 5).all (f130 11) = true := by decide +kernel
+lemma o130s_2s : (o130s_2k).all (f130 11) = true := all_first (o130s_2k) (f130 11) 5 o130s_2s_0 o130s_2s_1
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o124s_2s_1 : (((o124s_2k).drop 2).take 6).all (f124 11) = true := by decide +kernel
+lemma o130s_2 : (((o130k).drop 2).take 1).all (f130 12) = true := expand_refute 67662512127 13970201962 53692310165 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x20820820820820820 9 (((o130k).drop 2).take 1) (by decide +kernel) o130s_2s
+def o130s_3k : List St := (((o130k).drop 3).take 1).flatMap (kidsL 67662512127 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x20820820820820820 11)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o124s_2s_2 : ((o124s_2k).drop 8).all (f124 11) = true := by decide +kernel
-lemma o124s_2s : (o124s_2k).all (f124 11) = true := all_first (o124s_2k) (f124 11) 2 o124s_2s_0 (all_next (o124s_2k) (f124 11) 2 6 o124s_2s_1 o124s_2s_2)
+lemma o130s_3s_0 : ((o130s_3k).take 5).all (f130 11) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o124s_2 : (((o124k).drop 2).take 1).all (f124 12) = true := expand_refute 67662512127 13970201962 53692310165 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820 9 (((o124k).drop 2).take 1) (by decide +kernel) o124s_2s
-def o124s_3k : List St := (((o124k).drop 3).take 1).flatMap (kidsL 67662512127 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820 11)
+lemma o130s_3s_1 : ((o130s_3k).drop 5).all (f130 11) = true := by decide +kernel
+lemma o130s_3s : (o130s_3k).all (f130 11) = true := all_first (o130s_3k) (f130 11) 5 o130s_3s_0 o130s_3s_1
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o124s_3s_0 : ((o124s_3k).take 5).all (f124 11) = true := by decide +kernel
+lemma o130s_3 : (((o130k).drop 3).take 1).all (f130 12) = true := expand_refute 67662512127 13970201962 53692310165 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x20820820820820820 9 (((o130k).drop 3).take 1) (by decide +kernel) o130s_3s
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o124s_3s_1 : ((o124s_3k).drop 5).all (f124 11) = true := by decide +kernel
-lemma o124s_3s : (o124s_3k).all (f124 11) = true := all_first (o124s_3k) (f124 11) 5 o124s_3s_0 o124s_3s_1
+lemma o130s_4 : (((o130k).drop 4).take 2).all (f130 12) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o124s_3 : (((o124k).drop 3).take 1).all (f124 12) = true := expand_refute 67662512127 13970201962 53692310165 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820 9 (((o124k).drop 3).take 1) (by decide +kernel) o124s_3s
+lemma o130s_5 : (((o130k).drop 6).take 2).all (f130 12) = true := by decide +kernel
+def o130s_6k : List St := (((o130k).drop 8).take 1).flatMap (kidsL 67662512127 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x20820820820820820 11)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o124s_4 : (((o124k).drop 4).take 1).all (f124 12) = true := by decide +kernel
+lemma o130s_6s_0 : ((o130s_6k).take 7).all (f130 11) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o124s_5 : (((o124k).drop 5).take 2).all (f124 12) = true := by decide +kernel
+lemma o130s_6s_1 : ((o130s_6k).drop 7).all (f130 11) = true := by decide +kernel
+lemma o130s_6s : (o130s_6k).all (f130 11) = true := all_first (o130s_6k) (f130 11) 7 o130s_6s_0 o130s_6s_1
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o124s_6 : (((o124k).drop 7).take 1).all (f124 12) = true := by decide +kernel
-def o124s_7k : List St := (((o124k).drop 8).take 1).flatMap (kidsL 67662512127 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820 11)
+lemma o130s_6 : (((o130k).drop 8).take 1).all (f130 12) = true := expand_refute 67662512127 13970201962 53692310165 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x20820820820820820 9 (((o130k).drop 8).take 1) (by decide +kernel) o130s_6s
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o124s_7s_0 : ((o124s_7k).take 7).all (f124 11) = true := by decide +kernel
+lemma o130s_7 : ((o130k).drop 9).all (f130 12) = true := by decide +kernel
+lemma o130s : (o130k).all (f130 12) = true := all_first (o130k) (f130 12) 1 o130s_0 (all_next (o130k) (f130 12) 1 1 o130s_1 (all_next (o130k) (f130 12) 2 1 o130s_2 (all_next (o130k) (f130 12) 3 1 o130s_3 (all_next (o130k) (f130 12) 4 2 o130s_4 (all_next (o130k) (f130 12) 6 2 o130s_5 (all_next (o130k) (f130 12) 8 1 o130s_6 o130s_7))))))
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o124s_7s_1 : ((o124s_7k).drop 7).all (f124 11) = true := by decide +kernel
-lemma o124s_7s : (o124s_7k).all (f124 11) = true := all_first (o124s_7k) (f124 11) 7 o124s_7s_0 o124s_7s_1
+lemma o130 : (r130).all (f130 13) = true := expand_refute 67662512127 13970201962 53692310165 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x20820820820820820 10 (r130) (by decide +kernel) o130s
+lemma q130 : RootFree 67662512127 (inpA 3047) 13 [] := prove_rootFreeS c130 (bc t33 (bc t65 (bc t92 (bc t101 (bc t109 (bc t115 (bc t116 (bc t117 (bc t121 (bc t125 (bc t129 ball_nil))))))))))) o130
+lemma t131 : SubRefuteFrom 3993615 (inpA 2983) 8 := transportA [(18,22),(14,15),(13,14),(12,13),(10,12),(9,15),(8,14),(7,13),(0,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s108
+lemma t132 : SubRefuteFrom 10383399 (inpA 2983) 8 := transportA [(22,23),(21,23),(18,21),(14,17),(13,14),(12,13),(10,12),(9,17),(8,14),(7,13),(4,5),(3,5),(0,3)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s108
+lemma t133 : SubRefuteFrom 41886154791 (inpA 2983) 8 := transportA [(31,35),(30,35),(23,32),(22,31),(21,23),(18,31),(10,30),(9,35),(8,32),(7,31),(4,5),(3,5),(0,3)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s108
+lemma t134 : SubRefuteFrom 2359872 (inpA 2566) 3 := transportA [(18,22),(6,10)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s35
+lemma t135 : SubRefuteFrom 2396160 (inpA 2566) 3 := transportA [(18,22),(12,15),(10,12),(9,15)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s35
+lemma t136 : SubRefuteFrom 8785920 (inpA 2566) 3 := transportA [(22,23),(21,23),(18,21),(12,17),(10,12),(9,17)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s35
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o124s_7 : (((o124k).drop 8).take 1).all (f124 12) = true := expand_refute 67662512127 13970201962 53692310165 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820 9 (((o124k).drop 8).take 1) (by decide +kernel) o124s_7s
+lemma q137 : RootFree 10918464 (inpA 2566) 7 [] := prove_rootFreeS (target := 10491968) (ngoal := 426496) (m60 := 1048575) (guard := 133152) (binit := 145635) (lanes := [(2359872,4),(2396160,4),(8785920,4)]) (by decide +kernel) (bc t134 (bc t135 (bc t136 ball_nil))) (by decide +kernel)
+lemma s138 : SubRefuteFrom 10918464 (inpA 2566) 7 := subRefuteFrom_of_rootFree q137
+lemma t139 : SubRefuteFrom 10918464 (inpA 2983) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s138
+lemma t140 : SubRefuteFrom 44034330624 (inpA 2983) 7 := transportA [(33,35),(21,23),(15,17),(11,33),(9,35),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s138
+lemma t141 : SubRefuteFrom 2884299 (inpA 2983) 6 := transportA [(21,22),(19,22),(18,21),(16,19),(15,16),(10,21),(7,16),(6,15),(3,15),(1,12),(0,10)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s47
+lemma t142 : SubRefuteFrom 37590138915 (inpA 2983) 6 := transportA [(31,35),(30,35),(23,31),(22,23),(21,30),(19,35),(18,23),(16,19),(15,31),(12,35),(10,23),(9,35),(6,10),(5,10),(1,9),(0,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s47
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o124s_8 : ((o124k).drop 9).all (f124 12) = true := by decide +kernel
-lemma o124s : (o124k).all (f124 12) = true := all_first (o124k) (f124 12) 1 o124s_0 (all_next (o124k) (f124 12) 1 1 o124s_1 (all_next (o124k) (f124 12) 2 1 o124s_2 (all_next (o124k) (f124 12) 3 1 o124s_3 (all_next (o124k) (f124 12) 4 1 o124s_4 (all_next (o124k) (f124 12) 5 2 o124s_5 (all_next (o124k) (f124 12) 7 1 o124s_6 (all_next (o124k) (f124 12) 8 1 o124s_7 o124s_8)))))))
+lemma q143 : RootFree 50478382063 (inpA 2983) 12 [] := prove_rootFreeS (target := 13970200938) (ngoal := 36508181125) (m60 := 0x3ffffffffffffffffffffffffffffffffffffff) (guard := 0x20820820820) (binit := 0x259649238e3) (lanes := [(3993615,9),(10383399,9),(41886154791,9),(10918464,8),(44034330624,8),(2884299,7),(37590138915,7)]) (by decide +kernel) (bc t131 (bc t132 (bc t133 (bc t139 (bc t140 (bc t141 (bc t142 ball_nil))))))) (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o124 : (r124).all (f124 13) = true := expand_refute 67662512127 13970201962 53692310165 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff 0x820820820820 10 (r124) (by decide +kernel) o124s
-lemma q124 : RootFree 67662512127 (inpA 3047) 13 [] := prove_rootFreeS c124 (bc t36 (bc t64 (bc t86 (bc t97 (bc t106 (bc t115 (bc t119 (bc t123 ball_nil)))))))) o124
-lemma t125 : SubRefuteFrom 3993615 (inpA 2981) 8 := transportA [(18,22),(14,15),(13,14),(12,13),(10,12),(9,15),(8,14),(7,13),(0,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s93
-lemma t126 : SubRefuteFrom 10383399 (inpA 2981) 8 := transportA [(22,23),(21,23),(18,21),(14,17),(13,14),(12,13),(10,12),(9,17),(8,14),(7,13),(4,5),(3,5),(0,3)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s93
-lemma t127 : SubRefuteFrom 41886154791 (inpA 2981) 8 := transportA [(31,35),(30,35),(23,32),(22,31),(21,23),(18,31),(10,30),(9,35),(8,32),(7,31),(4,5),(3,5),(0,3)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s93
-lemma t128 : SubRefuteFrom 2396160 (inpA 2596) 3 := transportA [(18,22),(12,15),(10,12),(9,15)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s38
-lemma t129 : SubRefuteFrom 8785920 (inpA 2596) 3 := transportA [(22,23),(21,23),(18,21),(12,17),(10,12),(9,17)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s38
-lemma t130 : SubRefuteFrom 35442130944 (inpA 2596) 3 := transportA [(23,30),(22,35),(21,23),(18,35),(10,30),(9,35)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s38
+lemma q144 : RootFree 3408704 (inpA 578) 4 [] := prove_rootFreeS (target := 3146048) (ngoal := 262656) (m60 := 255) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
+lemma s145 : SubRefuteFrom 3408704 (inpA 578) 4 := subRefuteFrom_of_rootFree q144
+lemma t146 : SubRefuteFrom 3408704 (inpA 2630) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s145
+lemma t147 : SubRefuteFrom 3461120 (inpA 2630) 4 := transportA [(9,15),(8,14),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s145
+lemma t148 : SubRefuteFrom 9850880 (inpA 2630) 4 := transportA [(21,23),(9,17),(8,14),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s145
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q131 : RootFree 44034330624 (inpA 2596) 7 [] := prove_rootFreeS (target := 9674166272) (ngoal := 34360164352) (m60 := 1048575) (guard := 133152) (binit := 145635) (lanes := [(2396160,4),(8785920,4),(35442130944,4)]) (by decide +kernel) (bc t128 (bc t129 (bc t130 ball_nil))) (by decide +kernel)
-lemma s132 : SubRefuteFrom 44034330624 (inpA 2596) 7 := subRefuteFrom_of_rootFree q131
-lemma t133 : SubRefuteFrom 44034330624 (inpA 2981) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s132
-lemma t134 : SubRefuteFrom 9318435 (inpA 2981) 6 := transportA [(22,23),(19,21),(18,23),(17,19),(16,19),(13,15),(12,17),(10,23),(9,17),(6,10),(5,10),(1,9),(0,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s50
-lemma t135 : SubRefuteFrom 37590138915 (inpA 2981) 6 := transportA [(31,35),(30,35),(23,31),(22,23),(21,30),(19,35),(18,23),(16,19),(15,31),(12,35),(10,23),(9,35),(6,10),(5,10),(1,9),(0,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s50
+lemma q149 : RootFree 11983680 (inpA 2630) 7 [] := prove_rootFreeS (target := 11557184) (ngoal := 426496) (m60 := 4294967295) (guard := 133152) (binit := 141474) (lanes := [(3408704,5),(3461120,5),(9850880,5)]) (by decide +kernel) (bc t146 (bc t147 (bc t148 ball_nil))) (by decide +kernel)
+lemma s150 : SubRefuteFrom 11983680 (inpA 2630) 7 := subRefuteFrom_of_rootFree q149
+lemma t151 : SubRefuteFrom 11983680 (inpA 2662) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s150
+lemma t152 : SubRefuteFrom 3408704 (inpA 2658) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s145
+lemma t153 : SubRefuteFrom 39738146816 (inpA 2658) 4 := transportA [(32,35),(30,32),(23,30),(21,23),(9,35),(8,32),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s145
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q136 : RootFree 50478379055 (inpA 2981) 11 [] := prove_rootFreeS (target := 13970198570) (ngoal := 36508180485) (m60 := 0x7ffffffffffffffffffffffff) (guard := 34905131040) (binit := 39268001954) (lanes := [(3993615,9),(10383399,9),(41886154791,9),(44034330624,8),(9318435,7),(37590138915,7)]) (by decide +kernel) (bc t125 (bc t126 (bc t127 (bc t133 (bc t134 (bc t135 ball_nil)))))) (by decide +kernel)
-lemma s137 : SubRefuteFrom 50478379055 (inpA 2981) 11 := subRefuteFrom_of_rootFree q136
-lemma t138 : SubRefuteFrom 50478379055 (inpA 2983) 11 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s137
+lemma q154 : RootFree 48330181440 (inpA 2658) 7 [] := prove_rootFreeS (target := 13970180416) (ngoal := 34360001024) (m60 := 134217727) (guard := 2080) (binit := 2210) (lanes := [(3408704,5),(39738146816,5)]) (by decide +kernel) (bc t152 (bc t153 ball_nil)) (by decide +kernel)
+lemma s155 : SubRefuteFrom 48330181440 (inpA 2658) 7 := subRefuteFrom_of_rootFree q154
+lemma t156 : SubRefuteFrom 48330181440 (inpA 2662) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s155
+lemma t157 : SubRefuteFrom 48330362880 (inpA 2662) 7 := transportA [(33,35),(21,23),(15,17),(11,33),(9,35),(8,32),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s150
+lemma t158 : SubRefuteFrom 3461120 (inpA 2662) 4 := transportA [(9,15),(8,14),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s145
+lemma t159 : SubRefuteFrom 9850880 (inpA 2662) 4 := transportA [(21,23),(9,17),(8,14),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s145
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q139 : RootFree 50478382063 (inpA 2983) 12 [] := prove_rootFreeS (target := 13970200938) (ngoal := 36508181125) (m60 := 0x3ffffffffffffffffffffffffffffffffffffff) (guard := 32) (binit := 32) (lanes := [(50478379055,12)]) (by decide +kernel) (bc t138 ball_nil) (by decide +kernel)
+lemma q160 : RootFree 48330365760 (inpA 2662) 9 [] := prove_rootFreeS (target := 13970200896) (ngoal := 34360164864) (m60 := 0x7fffffffffffff) (guard := 545392672) (binit := 613554273) (lanes := [(11983680,8),(48330181440,8),(48330362880,8),(3461120,5),(9850880,5)]) (by decide +kernel) (bc t151 (bc t156 (bc t157 (bc t158 (bc t159 ball_nil))))) (by decide +kernel)
+lemma s161 : SubRefuteFrom 48330365760 (inpA 2662) 9 := subRefuteFrom_of_rootFree q160
+lemma t162 : SubRefuteFrom 48330365760 (inpA 2791) 9 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s161
+lemma t163 : SubRefuteFrom 47256177452 (inpA 2723) 7 := transportA [(23,32),(11,33),(8,21),(6,18),(5,30),(3,18),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s155
+lemma t164 : SubRefuteFrom 3146508 (inpA 643) 4 := transportA [(8,21),(6,18),(3,18),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s145
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q140 : RootFree 3408704 (inpA 578) 4 [] := prove_rootFreeS (target := 3146048) (ngoal := 262656) (m60 := 255) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
-lemma s141 : SubRefuteFrom 3408704 (inpA 578) 4 := subRefuteFrom_of_rootFree q140
-lemma t142 : SubRefuteFrom 3408704 (inpA 2630) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s141
-lemma t143 : SubRefuteFrom 3461120 (inpA 2630) 4 := transportA [(9,15),(8,14),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s141
-lemma t144 : SubRefuteFrom 9850880 (inpA 2630) 4 := transportA [(21,23),(9,17),(8,14),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s141
+lemma q165 : RootFree 1572870 (inpA 129) 3 [] := prove_rootFreeS (target := 1048578) (ngoal := 524292) (m60 := 15) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
+lemma s166 : SubRefuteFrom 1572870 (inpA 129) 3 := subRefuteFrom_of_rootFree q165
+lemma t167 : SubRefuteFrom 1572870 (inpA 643) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s166
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q145 : RootFree 11983680 (inpA 2630) 7 [] := prove_rootFreeS (target := 11557184) (ngoal := 426496) (m60 := 4294967295) (guard := 133152) (binit := 141474) (lanes := [(3408704,5),(3461120,5),(9850880,5)]) (by decide +kernel) (bc t142 (bc t143 (bc t144 ball_nil))) (by decide +kernel)
-lemma s146 : SubRefuteFrom 11983680 (inpA 2630) 7 := subRefuteFrom_of_rootFree q145
-lemma t147 : SubRefuteFrom 11983680 (inpA 2662) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s146
-lemma t148 : SubRefuteFrom 3408704 (inpA 2658) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s141
-lemma t149 : SubRefuteFrom 39738146816 (inpA 2658) 4 := transportA [(32,35),(30,32),(23,30),(21,23),(9,35),(8,32),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s141
+lemma q168 : RootFree 3670926 (inpA 643) 6 [] := prove_rootFreeS (target := 3145994) (ngoal := 524932) (m60 := 1048575) (guard := 2080) (binit := 2209) (lanes := [(3146508,5),(1572870,4)]) (by decide +kernel) (bc t164 (bc t167 ball_nil)) (by decide +kernel)
+lemma s169 : SubRefuteFrom 3670926 (inpA 643) 6 := subRefuteFrom_of_rootFree q168
+lemma t170 : SubRefuteFrom 3670926 (inpA 2723) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s169
+lemma t171 : SubRefuteFrom 40812150822 (inpA 2723) 6 := transportA [(32,35),(31,32),(23,31),(21,23),(9,35),(8,32),(7,31),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s169
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q150 : RootFree 48330181440 (inpA 2658) 7 [] := prove_rootFreeS (target := 13970180416) (ngoal := 34360001024) (m60 := 134217727) (guard := 2080) (binit := 2210) (lanes := [(3408704,5),(39738146816,5)]) (by decide +kernel) (bc t148 (bc t149 ball_nil)) (by decide +kernel)
-lemma s151 : SubRefuteFrom 48330181440 (inpA 2658) 7 := subRefuteFrom_of_rootFree q150
-lemma t152 : SubRefuteFrom 48330181440 (inpA 2662) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s151
-lemma t153 : SubRefuteFrom 48330362880 (inpA 2662) 7 := transportA [(33,35),(21,23),(15,17),(11,33),(9,35),(8,32),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s146
-lemma t154 : SubRefuteFrom 3461120 (inpA 2662) 4 := transportA [(9,15),(8,14),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s141
-lemma t155 : SubRefuteFrom 9850880 (inpA 2662) 4 := transportA [(21,23),(9,17),(8,14),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s141
+lemma q172 : RootFree 3670030 (inpA 641) 4 [] := prove_rootFreeS (target := 3145738) (ngoal := 524292) (m60 := 255) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
+lemma s173 : SubRefuteFrom 3670030 (inpA 641) 4 := subRefuteFrom_of_rootFree q172
+lemma t174 : SubRefuteFrom 3670030 (inpA 2723) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s173
+lemma t175 : SubRefuteFrom 9961510 (inpA 2723) 4 := transportA [(21,23),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s173
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q156 : RootFree 48330365760 (inpA 2662) 9 [] := prove_rootFreeS (target := 13970200896) (ngoal := 34360164864) (m60 := 0x7fffffffffffff) (guard := 545392672) (binit := 613554273) (lanes := [(11983680,8),(48330181440,8),(48330362880,8),(3461120,5),(9850880,5)]) (by decide +kernel) (bc t147 (bc t152 (bc t153 (bc t154 (bc t155 ball_nil))))) (by decide +kernel)
-lemma s157 : SubRefuteFrom 48330365760 (inpA 2662) 9 := subRefuteFrom_of_rootFree q156
-lemma t158 : SubRefuteFrom 48330365760 (inpA 2791) 9 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s157
-lemma t159 : SubRefuteFrom 47256177452 (inpA 2723) 7 := transportA [(23,32),(11,33),(8,21),(6,18),(5,30),(3,18),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s151
-lemma t160 : SubRefuteFrom 3146508 (inpA 643) 4 := transportA [(8,21),(6,18),(3,18),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s141
+lemma q176 : RootFree 49404185518 (inpA 2723) 9 [] := prove_rootFreeS (target := 12896438570) (ngoal := 36507746948) (m60 := 0xfffffffffffffff) (guard := 545392672) (binit := 613558433) (lanes := [(47256177452,8),(3670926,7),(40812150822,7),(3670030,5),(9961510,5)]) (by decide +kernel) (bc t163 (bc t170 (bc t171 (bc t174 (bc t175 ball_nil))))) (by decide +kernel)
+lemma s177 : SubRefuteFrom 49404185518 (inpA 2723) 9 := subRefuteFrom_of_rootFree q176
+lemma t178 : SubRefuteFrom 49404185518 (inpA 2791) 9 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s177
+lemma t179 : SubRefuteFrom 3194892 (inpA 581) 4 := transportA [(18,21),(15,18),(14,15),(9,15),(8,21),(6,8),(3,8),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s145
+lemma t180 : SubRefuteFrom 3461120 (inpA 581) 4 := transportA [(9,15),(8,14),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s145
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q161 : RootFree 1572870 (inpA 129) 3 [] := prove_rootFreeS (target := 1048578) (ngoal := 524292) (m60 := 15) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
-lemma s162 : SubRefuteFrom 1572870 (inpA 129) 3 := subRefuteFrom_of_rootFree q161
-lemma t163 : SubRefuteFrom 1572870 (inpA 643) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s162
+lemma q181 : RootFree 3461133 (inpA 581) 6 [] := prove_rootFreeS (target := 3166216) (ngoal := 294917) (m60 := 1048575) (guard := 2080) (binit := 2145) (lanes := [(3194892,5),(3461120,5)]) (by decide +kernel) (bc t179 (bc t180 ball_nil)) (by decide +kernel)
+lemma s182 : SubRefuteFrom 3461133 (inpA 581) 6 := subRefuteFrom_of_rootFree q181
+lemma t183 : SubRefuteFrom 3461133 (inpA 709) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s182
+lemma t184 : SubRefuteFrom 3727374 (inpA 709) 6 := transportA [(9,15),(8,14),(7,13)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s169
+lemma t185 : SubRefuteFrom 3461120 (inpA 709) 4 := transportA [(9,15),(8,14),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s145
+lemma t186 : SubRefuteFrom 1572870 (inpA 709) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s166
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q164 : RootFree 3670926 (inpA 643) 6 [] := prove_rootFreeS (target := 3145994) (ngoal := 524932) (m60 := 1048575) (guard := 2080) (binit := 2209) (lanes := [(3146508,5),(1572870,4)]) (by decide +kernel) (bc t160 (bc t163 ball_nil)) (by decide +kernel)
-lemma s165 : SubRefuteFrom 3670926 (inpA 643) 6 := subRefuteFrom_of_rootFree q164
-lemma t166 : SubRefuteFrom 3670926 (inpA 2723) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s165
-lemma t167 : SubRefuteFrom 40812150822 (inpA 2723) 6 := transportA [(32,35),(31,32),(23,31),(21,23),(9,35),(8,32),(7,31),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s165
+lemma q187 : RootFree 3993615 (inpA 709) 8 [] := prove_rootFreeS (target := 3166218) (ngoal := 827397) (m60 := 68719476735) (guard := 8521760) (binit := 9582689) (lanes := [(3461133,7),(3727374,7),(3461120,5),(1572870,4)]) (by decide +kernel) (bc t183 (bc t184 (bc t185 (bc t186 ball_nil)))) (by decide +kernel)
+lemma s188 : SubRefuteFrom 3993615 (inpA 709) 8 := subRefuteFrom_of_rootFree q187
+lemma t189 : SubRefuteFrom 3993615 (inpA 2791) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s188
+lemma t190 : SubRefuteFrom 10383399 (inpA 2791) 8 := transportA [(21,23),(15,17),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s188
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q168 : RootFree 3670030 (inpA 641) 4 [] := prove_rootFreeS (target := 3145738) (ngoal := 524292) (m60 := 255) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
-lemma s169 : SubRefuteFrom 3670030 (inpA 641) 4 := subRefuteFrom_of_rootFree q168
-lemma t170 : SubRefuteFrom 3670030 (inpA 2723) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s169
-lemma t171 : SubRefuteFrom 9961510 (inpA 2723) 4 := transportA [(21,23),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s169
+lemma q191 : RootFree 50478382063 (inpA 2791) 12 [1090785345] := prove_rootFreeS (target := 13970200938) (ngoal := 36508181125) (m60 := 0x3ffffffffffffffffffffffffffffffffffffff) (guard := 8521760) (binit := 9320610) (lanes := [(48330365760,10),(49404185518,10),(3993615,9),(10383399,9)]) (by decide +kernel) (bc t162 (bc t178 (bc t189 (bc t190 ball_nil)))) (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q172 : RootFree 49404185518 (inpA 2723) 9 [] := prove_rootFreeS (target := 12896438570) (ngoal := 36507746948) (m60 := 0xfffffffffffffff) (guard := 545392672) (binit := 613558433) (lanes := [(47256177452,8),(3670926,7),(40812150822,7),(3670030,5),(9961510,5)]) (by decide +kernel) (bc t159 (bc t166 (bc t167 (bc t170 (bc t171 ball_nil))))) (by decide +kernel)
-lemma s173 : SubRefuteFrom 49404185518 (inpA 2723) 9 := subRefuteFrom_of_rootFree q172
-lemma t174 : SubRefuteFrom 49404185518 (inpA 2791) 9 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s173
-lemma t175 : SubRefuteFrom 3194892 (inpA 581) 4 := transportA [(18,21),(15,18),(14,15),(9,15),(8,21),(6,8),(3,8),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s141
-lemma t176 : SubRefuteFrom 3461120 (inpA 581) 4 := transportA [(9,15),(8,14),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s141
+lemma q192 : RootFree 2359872 (inpA 578) 3 [] := prove_rootFreeS (target := 2097216) (ngoal := 262656) (m60 := 15) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
+lemma s193 : SubRefuteFrom 2359872 (inpA 578) 3 := subRefuteFrom_of_rootFree q192
+lemma t194 : SubRefuteFrom 2359872 (inpA 2626) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q177 : RootFree 3461133 (inpA 581) 6 [] := prove_rootFreeS (target := 3166216) (ngoal := 294917) (m60 := 1048575) (guard := 2080) (binit := 2145) (lanes := [(3194892,5),(3461120,5)]) (by decide +kernel) (bc t175 (bc t176 ball_nil)) (by decide +kernel)
-lemma s178 : SubRefuteFrom 3461133 (inpA 581) 6 := subRefuteFrom_of_rootFree q177
-lemma t179 : SubRefuteFrom 3461133 (inpA 709) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s178
-lemma t180 : SubRefuteFrom 3727374 (inpA 709) 6 := transportA [(9,15),(8,14),(7,13)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s165
-lemma t181 : SubRefuteFrom 3461120 (inpA 709) 4 := transportA [(9,15),(8,14),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s141
-lemma t182 : SubRefuteFrom 1572870 (inpA 709) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s162
+lemma q195 : RootFree 10750528 (inpA 2626) 4 [] := prove_rootFreeS (target := 10487872) (ngoal := 262656) (m60 := 255) (guard := 32) (binit := 32) (lanes := [(2359872,4)]) (by decide +kernel) (bc t194 ball_nil) (by decide +kernel)
+lemma s196 : SubRefuteFrom 10750528 (inpA 2626) 4 := subRefuteFrom_of_rootFree q195
+lemma t197 : SubRefuteFrom 10750528 (inpA 2630) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
+lemma t198 : SubRefuteFrom 2396160 (inpA 2630) 3 := transportA [(9,15),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193
+lemma t199 : SubRefuteFrom 8785920 (inpA 2630) 3 := transportA [(21,23),(9,17),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q183 : RootFree 3993615 (inpA 709) 8 [] := prove_rootFreeS (target := 3166218) (ngoal := 827397) (m60 := 68719476735) (guard := 8521760) (binit := 9582689) (lanes := [(3461133,7),(3727374,7),(3461120,5),(1572870,4)]) (by decide +kernel) (bc t179 (bc t180 (bc t181 (bc t182 ball_nil)))) (by decide +kernel)
-lemma s184 : SubRefuteFrom 3993615 (inpA 709) 8 := subRefuteFrom_of_rootFree q183
-lemma t185 : SubRefuteFrom 3993615 (inpA 2791) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s184
-lemma t186 : SubRefuteFrom 10383399 (inpA 2791) 8 := transportA [(21,23),(15,17),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s184
+lemma q200 : RootFree 10918464 (inpA 2630) 6 [] := prove_rootFreeS (target := 10491968) (ngoal := 426496) (m60 := 1048575) (guard := 133152) (binit := 141473) (lanes := [(10750528,5),(2396160,4),(8785920,4)]) (by decide +kernel) (bc t197 (bc t198 (bc t199 ball_nil))) (by decide +kernel)
+lemma s201 : SubRefuteFrom 10918464 (inpA 2630) 6 := subRefuteFrom_of_rootFree q200
+lemma t202 : SubRefuteFrom 10918464 (inpA 2759) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s201
+lemma t203 : SubRefuteFrom 2359872 (inpA 707) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q187 : RootFree 50478382063 (inpA 2791) 12 [1090785345] := prove_rootFreeS (target := 13970200938) (ngoal := 36508181125) (m60 := 0x3ffffffffffffffffffffffffffffffffffffff) (guard := 8521760) (binit := 9320610) (lanes := [(48330365760,10),(49404185518,10),(3993615,9),(10383399,9)]) (by decide +kernel) (bc t158 (bc t174 (bc t185 (bc t186 ball_nil)))) (by decide +kernel)
-lemma t188 : SubRefuteFrom 47256177452 (inpA 2471) 7 := transportA [(32,33),(30,32),(23,33),(20,21),(18,20),(11,32),(9,20),(8,20),(6,8),(5,30),(3,18),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s151
-lemma t189 : SubRefuteFrom 3727374 (inpA 2471) 6 := transportA [(20,21),(18,19),(12,13),(3,14),(2,15),(1,13),(0,13)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s178
-lemma t190 : SubRefuteFrom 3194892 (inpA 2341) 4 := transportA [(20,21),(15,18),(9,14),(8,20),(6,14),(3,8),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s141
+lemma q204 : RootFree 2884299 (inpA 707) 5 [] := prove_rootFreeS (target := 2097226) (ngoal := 787073) (m60 := 1048575) (guard := 32) (binit := 33) (lanes := [(2359872,4)]) (by decide +kernel) (bc t203 ball_nil) (by decide +kernel)
+lemma s205 : SubRefuteFrom 2884299 (inpA 707) 5 := subRefuteFrom_of_rootFree q204
+lemma t206 : SubRefuteFrom 2884299 (inpA 2759) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s205
+lemma t207 : SubRefuteFrom 9318435 (inpA 2759) 5 := transportA [(21,23),(9,17),(7,13),(6,12),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s205
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q191 : RootFree 47256354860 (inpA 2341) 6 [] := prove_rootFreeS (target := 12896452648) (ngoal := 34359902212) (m60 := 4294967295) (guard := 32) (binit := 33) (lanes := [(3194892,5)]) (by decide +kernel) (bc t190 ball_nil) (by decide +kernel)
-lemma s192 : SubRefuteFrom 47256354860 (inpA 2341) 6 := subRefuteFrom_of_rootFree q191
-lemma t193 : SubRefuteFrom 47256354860 (inpA 2471) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s192
-lemma t194 : SubRefuteFrom 42960161280 (inpA 2210) 4 := transportA [(33,35),(21,33),(20,21),(18,35),(9,35),(8,23),(6,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s141
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma q195 : RootFree 45108169344 (inpA 2210) 5 [] := prove_rootFreeS (target := 8600422400) (ngoal := 36507746944) (m60 := 1048575) (guard := 32) (binit := 32) (lanes := [(42960161280,5)]) (by decide +kernel) (bc t194 ball_nil) (by decide +kernel)
-lemma s196 : SubRefuteFrom 45108169344 (inpA 2210) 5 := subRefuteFrom_of_rootFree q195
-lemma t197 : SubRefuteFrom 45108169344 (inpA 2471) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma q198 : RootFree 10652160 (inpA 2054) 3 [] := prove_rootFreeS (target := 10487808) (ngoal := 164352) (m60 := 511) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
-lemma s199 : SubRefuteFrom 10652160 (inpA 2054) 3 := subRefuteFrom_of_rootFree q198
-lemma t200 : SubRefuteFrom 10652160 (inpA 2086) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s199
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma q201 : RootFree 42960325120 (inpA 2086) 5 [] := prove_rootFreeS (target := 8600422400) (ngoal := 34359902720) (m60 := 65535) (guard := 32) (binit := 33) (lanes := [(10652160,4)]) (by decide +kernel) (bc t200 ball_nil) (by decide +kernel)
-lemma s202 : SubRefuteFrom 42960325120 (inpA 2086) 5 := subRefuteFrom_of_rootFree q201
-lemma t203 : SubRefuteFrom 42960325120 (inpA 2471) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s202
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma q204 : RootFree 49404373934 (inpA 2471) 10 [] := prove_rootFreeS (target := 12896454954) (ngoal := 36507918980) (m60 := 0x7ffffffffffffffffffffffff) (guard := 545392672) (binit := 613562594) (lanes := [(47256177452,8),(3727374,7),(47256354860,7),(45108169344,6),(42960325120,6)]) (by decide +kernel) (bc t188 (bc t189 (bc t193 (bc t197 (bc t203 ball_nil))))) (by decide +kernel)
-lemma t205 : SubRefuteFrom 47256177452 (inpA 935) 7 := transportA [(33,35),(32,33),(30,33),(21,30),(20,23),(18,35),(11,20),(9,32),(8,20),(6,32),(5,30),(3,18),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s151
-lemma t206 : SubRefuteFrom 10117158 (inpA 935) 6 := transportA [(21,23),(20,23),(18,19),(15,17),(12,13),(5,14),(3,14),(2,17),(1,13),(0,13)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s178
-lemma t207 : SubRefuteFrom 11717420 (inpA 935) 6 := transportA [(33,35),(21,23),(15,17),(11,35),(9,33),(8,32),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s192
-lemma t208 : SubRefuteFrom 45108169344 (inpA 935) 5 := transportA [(21,23),(11,33),(9,35),(7,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
-lemma t209 : SubRefuteFrom 42960325120 (inpA 935) 5 := transportA [(21,23),(15,17),(11,33),(9,35)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s202
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma q210 : RootFree 49404373934 (inpA 935) 10 [8726282760] := prove_rootFreeS (target := 12896454954) (ngoal := 36507918980) (m60 := 0x7ffffffffffffffffffffffff) (guard := 545392672) (binit := 613562594) (lanes := [(47256177452,8),(10117158,7),(11717420,7),(45108169344,6),(42960325120,6)]) (by decide +kernel) (bc t205 (bc t206 (bc t207 (bc t208 (bc t209 ball_nil))))) (by decide +kernel)
+lemma q208 : RootFree 11451115 (inpA 2759) 8 [] := prove_rootFreeS (target := 10492010) (ngoal := 959105) (m60 := 0xffffffffffffffff) (guard := 133152) (binit := 141473) (lanes := [(10918464,7),(2884299,6),(9318435,6)]) (by decide +kernel) (bc t202 (bc t206 (bc t207 ball_nil))) (by decide +kernel)
+lemma s209 : SubRefuteFrom 11451115 (inpA 2759) 8 := subRefuteFrom_of_rootFree q208
+lemma t210 : SubRefuteFrom 11451115 (inpA 3015) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s209
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma q211 : RootFree 11714604 (inpA 2821) 4 [] := prove_rootFreeS (target := 11550760) (ngoal := 163844) (m60 := 262143) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
@@ -4920,961 +4907,929 @@ set_option maxHeartbeats 0 in
 lemma q214 : RootFree 11717420 (inpA 2823) 6 [] := prove_rootFreeS (target := 11553064) (ngoal := 164356) (m60 := 4294967295) (guard := 32) (binit := 33) (lanes := [(11714604,5)]) (by decide +kernel) (bc t213 ball_nil) (by decide +kernel)
 lemma s215 : SubRefuteFrom 11717420 (inpA 2823) 6 := subRefuteFrom_of_rootFree q214
 lemma t216 : SubRefuteFrom 11717420 (inpA 2951) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s215
+lemma t217 : SubRefuteFrom 1572870 (inpA 901) 3 := transportA [(20,21),(18,19),(2,9),(1,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q217 : RootFree 1572870 (inpA 385) 3 [] := prove_rootFreeS (target := 1048578) (ngoal := 524292) (m60 := 15) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
-lemma s218 : SubRefuteFrom 1572870 (inpA 385) 3 := subRefuteFrom_of_rootFree q217
-lemma t219 : SubRefuteFrom 1572870 (inpA 901) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
+lemma q218 : RootFree 3727374 (inpA 901) 5 [] := prove_rootFreeS (target := 3162122) (ngoal := 565252) (m60 := 1048575) (guard := 32) (binit := 33) (lanes := [(1572870,4)]) (by decide +kernel) (bc t217 ball_nil) (by decide +kernel)
+lemma s219 : SubRefuteFrom 3727374 (inpA 901) 5 := subRefuteFrom_of_rootFree q218
+lemma t220 : SubRefuteFrom 3727374 (inpA 2949) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s219
+lemma t221 : SubRefuteFrom 10117158 (inpA 2949) 5 := transportA [(21,23),(15,17),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s219
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q220 : RootFree 3727374 (inpA 901) 5 [] := prove_rootFreeS (target := 3162122) (ngoal := 565252) (m60 := 1048575) (guard := 32) (binit := 33) (lanes := [(1572870,4)]) (by decide +kernel) (bc t219 ball_nil) (by decide +kernel)
-lemma s221 : SubRefuteFrom 3727374 (inpA 901) 5 := subRefuteFrom_of_rootFree q220
-lemma t222 : SubRefuteFrom 3727374 (inpA 2949) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s221
-lemma t223 : SubRefuteFrom 10117158 (inpA 2949) 5 := transportA [(21,23),(15,17),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s221
+lemma q222 : RootFree 12247086 (inpA 2949) 6 [] := prove_rootFreeS (target := 11550762) (ngoal := 696324) (m60 := 34359738367) (guard := 2080) (binit := 2080) (lanes := [(3727374,6),(10117158,6)]) (by decide +kernel) (bc t220 (bc t221 ball_nil)) (by decide +kernel)
+lemma s223 : SubRefuteFrom 12247086 (inpA 2949) 6 := subRefuteFrom_of_rootFree q222
+lemma t224 : SubRefuteFrom 12247086 (inpA 2951) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s223
+lemma t225 : SubRefuteFrom 3670926 (inpA 2951) 5 := transportA [(9,15),(8,14),(7,13)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s219
+lemma t226 : SubRefuteFrom 3727374 (inpA 2951) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s219
+lemma t227 : SubRefuteFrom 9961510 (inpA 2951) 4 := transportA [(20,21),(18,19),(5,11),(2,9),(1,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
+lemma t228 : SubRefuteFrom 11714604 (inpA 2951) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s212
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q224 : RootFree 12247086 (inpA 2949) 6 [] := prove_rootFreeS (target := 11550762) (ngoal := 696324) (m60 := 34359738367) (guard := 2080) (binit := 2080) (lanes := [(3727374,6),(10117158,6)]) (by decide +kernel) (bc t222 (bc t223 ball_nil)) (by decide +kernel)
-lemma s225 : SubRefuteFrom 12247086 (inpA 2949) 6 := subRefuteFrom_of_rootFree q224
-lemma t226 : SubRefuteFrom 12247086 (inpA 2951) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s225
-lemma t227 : SubRefuteFrom 3670926 (inpA 2951) 5 := transportA [(9,15),(8,14),(7,13)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s221
-lemma t228 : SubRefuteFrom 1572870 (inpA 2433) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
+lemma q229 : RootFree 12250030 (inpA 2951) 8 [] := prove_rootFreeS (target := 11553066) (ngoal := 696964) (m60 := 0x7fffffffffffffff) (guard := 34905131040) (binit := 38177220705) (lanes := [(11717420,7),(12247086,7),(3670926,6),(3727374,6),(9961510,5),(11714604,5)]) (by decide +kernel) (bc t216 (bc t224 (bc t225 (bc t226 (bc t227 (bc t228 ball_nil)))))) (by decide +kernel)
+lemma s230 : SubRefuteFrom 12250030 (inpA 2951) 8 := subRefuteFrom_of_rootFree q229
+lemma t231 : SubRefuteFrom 12250030 (inpA 3015) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
+lemma t232 : SubRefuteFrom 1835463 (inpA 963) 5 := transportA [(20,21),(18,19),(8,9),(3,8),(2,3),(1,6),(0,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s205
+lemma t233 : SubRefuteFrom 2884299 (inpA 963) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s205
+lemma t234 : SubRefuteFrom 3408704 (inpA 963) 4 := transportA [(20,23),(8,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
+lemma t235 : SubRefuteFrom 3670030 (inpA 963) 4 := transportA [(21,23),(20,23),(18,19),(3,11),(2,9),(1,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q229 : RootFree 9961510 (inpA 2433) 4 [] := prove_rootFreeS (target := 9437218) (ngoal := 524292) (m60 := 255) (guard := 32) (binit := 32) (lanes := [(1572870,4)]) (by decide +kernel) (bc t228 ball_nil) (by decide +kernel)
-lemma s230 : SubRefuteFrom 9961510 (inpA 2433) 4 := subRefuteFrom_of_rootFree q229
-lemma t231 : SubRefuteFrom 9961510 (inpA 2951) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
+lemma q236 : RootFree 3933135 (inpA 963) 7 [] := prove_rootFreeS (target := 3146058) (ngoal := 787077) (m60 := 68719476735) (guard := 8521760) (binit := 9054305) (lanes := [(1835463,6),(2884299,6),(3408704,5),(3670030,5)]) (by decide +kernel) (bc t232 (bc t233 (bc t234 (bc t235 ball_nil)))) (by decide +kernel)
+lemma s237 : SubRefuteFrom 3933135 (inpA 963) 7 := subRefuteFrom_of_rootFree q236
+lemma t238 : SubRefuteFrom 3933135 (inpA 3011) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s237
+lemma t239 : SubRefuteFrom 9961510 (inpA 3011) 4 := transportA [(20,21),(18,19),(5,11),(2,9),(1,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
+lemma t240 : SubRefuteFrom 10750528 (inpA 3011) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q232 : RootFree 12250030 (inpA 2951) 8 [] := prove_rootFreeS (target := 11553066) (ngoal := 696964) (m60 := 0x7fffffffffffffff) (guard := 8521760) (binit := 9316449) (lanes := [(11717420,7),(12247086,7),(3670926,6),(9961510,5)]) (by decide +kernel) (bc t216 (bc t226 (bc t227 (bc t231 ball_nil)))) (by decide +kernel)
-lemma s233 : SubRefuteFrom 12250030 (inpA 2951) 8 := subRefuteFrom_of_rootFree q232
-lemma t234 : SubRefuteFrom 12250030 (inpA 2983) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s233
-lemma t235 : SubRefuteFrom 3670030 (inpA 2979) 4 := transportA [(21,23),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
-lemma t236 : SubRefuteFrom 9961510 (inpA 2979) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
+lemma q241 : RootFree 12323823 (inpA 3011) 8 [] := prove_rootFreeS (target := 11536746) (ngoal := 787077) (m60 := 0x3fffffffffffff) (guard := 133152) (binit := 145632) (lanes := [(3933135,8),(9961510,5),(10750528,5)]) (by decide +kernel) (bc t238 (bc t239 (bc t240 ball_nil))) (by decide +kernel)
+lemma s242 : SubRefuteFrom 12323823 (inpA 3011) 8 := subRefuteFrom_of_rootFree q241
+lemma t243 : SubRefuteFrom 12323823 (inpA 3015) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s242
+lemma t244 : SubRefuteFrom 3993615 (inpA 3015) 7 := transportA [(9,15),(8,14),(7,13),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s237
+lemma t245 : SubRefuteFrom 10383399 (inpA 3015) 7 := transportA [(21,23),(9,17),(8,14),(7,13),(6,12),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s237
+lemma t246 : SubRefuteFrom 10918464 (inpA 2886) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s201
+lemma t247 : SubRefuteFrom 3408704 (inpA 2886) 4 := transportA [(20,23),(8,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
+lemma t248 : SubRefuteFrom 3461120 (inpA 2886) 4 := transportA [(20,23),(14,15),(11,14),(9,15),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
+lemma t249 : SubRefuteFrom 9850880 (inpA 2886) 4 := transportA [(21,23),(20,21),(14,17),(11,14),(9,17),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q237 : RootFree 45108169344 (inpA 2722) 4 [] := prove_rootFreeS (target := 8600422400) (ngoal := 36507746944) (m60 := 1048575) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
-lemma s238 : SubRefuteFrom 45108169344 (inpA 2722) 4 := subRefuteFrom_of_rootFree q237
-lemma t239 : SubRefuteFrom 45108169344 (inpA 2979) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s238
+lemma q250 : RootFree 11983680 (inpA 2886) 7 [] := prove_rootFreeS (target := 11557184) (ngoal := 426496) (m60 := 4294967295) (guard := 8521760) (binit := 9054368) (lanes := [(10918464,7),(3408704,5),(3461120,5),(9850880,5)]) (by decide +kernel) (bc t246 (bc t247 (bc t248 (bc t249 ball_nil)))) (by decide +kernel)
+lemma s251 : SubRefuteFrom 11983680 (inpA 2886) 7 := subRefuteFrom_of_rootFree q250
+lemma t252 : SubRefuteFrom 11983680 (inpA 3015) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s251
+lemma t253 : SubRefuteFrom 3408717 (inpA 2883) 5 := transportA [(20,21),(18,19),(9,15),(8,14),(6,13),(3,8),(2,9),(1,6),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s219
+lemma t254 : SubRefuteFrom 10750528 (inpA 2883) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q240 : RootFree 49404185518 (inpA 2979) 8 [] := prove_rootFreeS (target := 12896438570) (ngoal := 36507746948) (m60 := 0xfffffffffffffff) (guard := 133152) (binit := 145635) (lanes := [(3670030,5),(9961510,5),(45108169344,5)]) (by decide +kernel) (bc t235 (bc t236 (bc t239 ball_nil))) (by decide +kernel)
-lemma s241 : SubRefuteFrom 49404185518 (inpA 2979) 8 := subRefuteFrom_of_rootFree q240
-lemma t242 : SubRefuteFrom 49404185518 (inpA 2983) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s241
-lemma t243 : SubRefuteFrom 49404370990 (inpA 2983) 8 := transportA [(33,35),(21,23),(15,17),(11,33),(9,35),(8,32),(7,31),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s233
+lemma q255 : RootFree 11799405 (inpA 2883) 6 [] := prove_rootFreeS (target := 11536744) (ngoal := 262661) (m60 := 4294967295) (guard := 2080) (binit := 2144) (lanes := [(3408717,6),(10750528,5)]) (by decide +kernel) (bc t253 (bc t254 ball_nil)) (by decide +kernel)
+lemma s256 : SubRefuteFrom 11799405 (inpA 2883) 6 := subRefuteFrom_of_rootFree q255
+lemma t257 : SubRefuteFrom 11799405 (inpA 3015) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s256
+lemma t258 : SubRefuteFrom 2884299 (inpA 3015) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s205
+lemma t259 : SubRefuteFrom 2928651 (inpA 3015) 5 := transportA [(9,15),(7,13),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s205
+lemma t260 : SubRefuteFrom 3408717 (inpA 3015) 5 := transportA [(20,21),(18,19),(9,15),(8,14),(6,13),(3,8),(2,9),(1,6),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s219
+lemma t261 : SubRefuteFrom 3461133 (inpA 3015) 5 := transportA [(20,21),(18,19),(12,13),(3,14),(2,15),(1,12),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s219
+lemma t262 : SubRefuteFrom 3461120 (inpA 838) 4 := transportA [(20,23),(14,15),(11,14),(9,15),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q244 : RootFree 47256357676 (inpA 2855) 7 [] := prove_rootFreeS (target := 12896454952) (ngoal := 34359902724) (m60 := 0x3ffffffffffff) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
-lemma s245 : SubRefuteFrom 47256357676 (inpA 2855) 7 := subRefuteFrom_of_rootFree q244
-lemma t246 : SubRefuteFrom 47256357676 (inpA 2983) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s245
-lemma t247 : SubRefuteFrom 3727374 (inpA 2983) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s221
-lemma t248 : SubRefuteFrom 40812150822 (inpA 2983) 5 := transportA [(32,35),(31,32),(23,31),(21,23),(15,35),(14,32),(13,31),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s221
-abbrev L249 : List (ℕ × ℕ) := [(12250030,9),(49404185518,9),(49404370990,9),(47256357676,8),(3727374,6),(40812150822,6)]
-abbrev I249 : List W := mkInpwA 49404373934 12896454954 L249 (inpA 2983)
-abbrev f249 (k : ℕ) (s : St) : Bool := !noptF 49404373934 12896454954 36507918980 0x7ffffffffffffffffffffffff 34905131040 k s.ls s.pz s.ws
-abbrev r249 : List St := (I249.sublists.filter (fun l => reqIn 49404373934 [34905131040, 8726282760] l && okRoot 0x7ffffffffffffffffffffffff 34905131040 39267735649 10 l)).map (fun l => ⟨0, Nat.sub 39267735649 (sumC l), l⟩)
+lemma q263 : RootFree 3461952 (inpA 838) 5 [] := prove_rootFreeS (target := 3166528) (ngoal := 295424) (m60 := 262143) (guard := 32) (binit := 32) (lanes := [(3461120,5)]) (by decide +kernel) (bc t262 ball_nil) (by decide +kernel)
+lemma s264 : SubRefuteFrom 3461952 (inpA 838) 5 := subRefuteFrom_of_rootFree q263
+lemma t265 : SubRefuteFrom 3461952 (inpA 3015) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s264
+lemma t266 : SubRefuteFrom 9318435 (inpA 3015) 5 := transportA [(21,23),(9,17),(7,13),(6,12),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s205
+lemma t267 : SubRefuteFrom 9850917 (inpA 3015) 5 := transportA [(21,23),(20,23),(18,19),(15,17),(12,13),(5,14),(3,14),(2,17),(1,12),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s219
+lemma t268 : SubRefuteFrom 9850880 (inpA 2374) 4 := transportA [(21,23),(20,21),(14,17),(11,14),(9,17),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma c249 : checkNodeS 49404373934 12896454954 36507918980 0x7ffffffffffffffffffffffff 34905131040 39267735649 10 L249 = true := by decide +kernel
-def o249_0k : List St := ((r249).take 1).flatMap (kidsL 49404373934 0x7ffffffffffffffffffffffff 34905131040 9)
+lemma q269 : RootFree 9853248 (inpA 2374) 5 [] := prove_rootFreeS (target := 9460032) (ngoal := 393216) (m60 := 16383) (guard := 32) (binit := 32) (lanes := [(9850880,5)]) (by decide +kernel) (bc t268 ball_nil) (by decide +kernel)
+lemma s270 : SubRefuteFrom 9853248 (inpA 2374) 5 := subRefuteFrom_of_rootFree q269
+lemma t271 : SubRefuteFrom 9853248 (inpA 3015) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s270
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o249_0s_0 : ((o249_0k).take 16).all (f249 9) = true := by decide +kernel
+lemma q272 : RootFree 12516335 (inpA 3015) 10 [] := prove_rootFreeS (target := 11557226) (ngoal := 959109) (m60 := 0x7ffffffffffffffffffffffff) (guard := 0x20820820820820820820820) (binit := 0x249249249249238a28a1861) (lanes := [(11451115,9),(12250030,9),(12323823,9),(3993615,8),(10383399,8),(11983680,8),(11799405,7),(2884299,6),(2928651,6),(3408717,6),(3461133,6),(3461952,6),(9318435,6),(9850917,6),(9853248,6)]) (by decide +kernel) (bc t210 (bc t231 (bc t243 (bc t244 (bc t245 (bc t252 (bc t257 (bc t258 (bc t259 (bc t260 (bc t261 (bc t265 (bc t266 (bc t267 (bc t271 ball_nil))))))))))))))) (by decide +kernel)
+lemma s273 : SubRefuteFrom 12516335 (inpA 3015) 10 := subRefuteFrom_of_rootFree q272
+lemma t274 : SubRefuteFrom 12516335 (inpA 3047) 10 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s273
+lemma t275 : SubRefuteFrom 47256177452 (inpA 2471) 7 := transportA [(32,33),(30,32),(23,33),(20,21),(18,20),(11,32),(9,20),(8,20),(6,8),(5,30),(3,18),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s155
+lemma t276 : SubRefuteFrom 3727374 (inpA 2471) 6 := transportA [(20,21),(18,19),(12,13),(3,14),(2,15),(1,13),(0,13)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s182
+lemma t277 : SubRefuteFrom 3194892 (inpA 2341) 4 := transportA [(20,21),(15,18),(9,14),(8,20),(6,14),(3,8),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s145
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o249_0s_1 : ((o249_0k).drop 16).all (f249 9) = true := by decide +kernel
-lemma o249_0s : (o249_0k).all (f249 9) = true := all_first (o249_0k) (f249 9) 16 o249_0s_0 o249_0s_1
+lemma q278 : RootFree 47256354860 (inpA 2341) 6 [] := prove_rootFreeS (target := 12896452648) (ngoal := 34359902212) (m60 := 4294967295) (guard := 32) (binit := 33) (lanes := [(3194892,5)]) (by decide +kernel) (bc t277 ball_nil) (by decide +kernel)
+lemma s279 : SubRefuteFrom 47256354860 (inpA 2341) 6 := subRefuteFrom_of_rootFree q278
+lemma t280 : SubRefuteFrom 47256354860 (inpA 2471) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s279
+lemma t281 : SubRefuteFrom 42960161280 (inpA 2210) 4 := transportA [(33,35),(21,33),(20,21),(18,35),(9,35),(8,23),(6,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s145
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o249_0 : ((r249).take 1).all (f249 10) = true := expand_refute 49404373934 12896454954 36507918980 0x7ffffffffffffffffffffffff 34905131040 7 ((r249).take 1) (by decide +kernel) o249_0s
-def o249_1k : List St := (((r249).drop 1).take 1).flatMap (kidsL 49404373934 0x7ffffffffffffffffffffffff 34905131040 9)
+lemma q282 : RootFree 45108169344 (inpA 2210) 5 [] := prove_rootFreeS (target := 8600422400) (ngoal := 36507746944) (m60 := 1048575) (guard := 32) (binit := 32) (lanes := [(42960161280,5)]) (by decide +kernel) (bc t281 ball_nil) (by decide +kernel)
+lemma s283 : SubRefuteFrom 45108169344 (inpA 2210) 5 := subRefuteFrom_of_rootFree q282
+lemma t284 : SubRefuteFrom 45108169344 (inpA 2471) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s283
+lemma t285 : SubRefuteFrom 42960161280 (inpA 2338) 4 := transportA [(33,35),(21,33),(20,21),(18,35),(9,35),(8,23),(6,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s145
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o249_1s_0 : ((o249_1k).take 13).all (f249 9) = true := by decide +kernel
+lemma q286 : RootFree 47256177408 (inpA 2338) 5 [] := prove_rootFreeS (target := 12896438528) (ngoal := 34359738880) (m60 := 16383) (guard := 32) (binit := 32) (lanes := [(42960161280,5)]) (by decide +kernel) (bc t285 ball_nil) (by decide +kernel)
+lemma s287 : SubRefuteFrom 47256177408 (inpA 2338) 5 := subRefuteFrom_of_rootFree q286
+lemma t288 : SubRefuteFrom 47256177408 (inpA 2471) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s287
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o249_1s_1 : ((o249_1k).drop 13).all (f249 9) = true := by decide +kernel
-lemma o249_1s : (o249_1k).all (f249 9) = true := all_first (o249_1k) (f249 9) 13 o249_1s_0 o249_1s_1
+lemma q289 : RootFree 10652160 (inpA 2054) 3 [] := prove_rootFreeS (target := 10487808) (ngoal := 164352) (m60 := 511) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
+lemma s290 : SubRefuteFrom 10652160 (inpA 2054) 3 := subRefuteFrom_of_rootFree q289
+lemma t291 : SubRefuteFrom 10652160 (inpA 2086) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s290
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o249_1 : (((r249).drop 1).take 1).all (f249 10) = true := expand_refute 49404373934 12896454954 36507918980 0x7ffffffffffffffffffffffff 34905131040 7 (((r249).drop 1).take 1) (by decide +kernel) o249_1s
-def o249_2k : List St := ((r249).drop 2).flatMap (kidsL 49404373934 0x7ffffffffffffffffffffffff 34905131040 9)
+lemma q292 : RootFree 42960325120 (inpA 2086) 5 [] := prove_rootFreeS (target := 8600422400) (ngoal := 34359902720) (m60 := 65535) (guard := 32) (binit := 33) (lanes := [(10652160,4)]) (by decide +kernel) (bc t291 ball_nil) (by decide +kernel)
+lemma s293 : SubRefuteFrom 42960325120 (inpA 2086) 5 := subRefuteFrom_of_rootFree q292
+lemma t294 : SubRefuteFrom 42960325120 (inpA 2471) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s293
+lemma t295 : SubRefuteFrom 10652160 (inpA 2182) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s290
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o249_2s_0 : ((o249_2k).take 15).all (f249 9) = true := by decide +kernel
+lemma q296 : RootFree 11184768 (inpA 2182) 4 [] := prove_rootFreeS (target := 10487808) (ngoal := 696960) (m60 := 262143) (guard := 32) (binit := 32) (lanes := [(10652160,4)]) (by decide +kernel) (bc t295 ball_nil) (by decide +kernel)
+lemma s297 : SubRefuteFrom 11184768 (inpA 2182) 4 := subRefuteFrom_of_rootFree q296
+lemma t298 : SubRefuteFrom 11184768 (inpA 2471) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s297
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o249_2s_1 : (((o249_2k).drop 15).take 12).all (f249 9) = true := by decide +kernel
+lemma q299 : RootFree 49404373934 (inpA 2471) 10 [] := prove_rootFreeS (target := 12896454954) (ngoal := 36507918980) (m60 := 0x7ffffffffffffffffffffffff) (guard := 0x20820820820) (binit := 0x259249238e2) (lanes := [(47256177452,8),(3727374,7),(47256354860,7),(45108169344,6),(47256177408,6),(42960325120,6),(11184768,5)]) (by decide +kernel) (bc t275 (bc t276 (bc t280 (bc t284 (bc t288 (bc t294 (bc t298 ball_nil))))))) (by decide +kernel)
+lemma t300 : SubRefuteFrom 47256177452 (inpA 935) 7 := transportA [(33,35),(32,33),(30,33),(21,30),(20,23),(18,35),(11,20),(9,32),(8,20),(6,32),(5,30),(3,18),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s155
+lemma t301 : SubRefuteFrom 10117158 (inpA 935) 6 := transportA [(21,23),(20,23),(18,19),(15,17),(12,13),(5,14),(3,14),(2,17),(1,13),(0,13)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s182
+lemma t302 : SubRefuteFrom 11717420 (inpA 935) 6 := transportA [(33,35),(21,23),(15,17),(11,35),(9,33),(8,32),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s279
+lemma t303 : SubRefuteFrom 45108169344 (inpA 935) 5 := transportA [(21,23),(11,33),(9,35),(7,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s283
+lemma t304 : SubRefuteFrom 47256177408 (inpA 935) 5 := transportA [(21,23),(11,33),(9,35),(8,32)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s287
+lemma t305 : SubRefuteFrom 42960325120 (inpA 935) 5 := transportA [(21,23),(15,17),(11,33),(9,35)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s293
+lemma t306 : SubRefuteFrom 45108338688 (inpA 935) 4 := transportA [(33,35),(21,23),(15,17),(11,33),(9,35),(7,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s297
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o249_2s_2 : ((o249_2k).drop 27).all (f249 9) = true := by decide +kernel
-lemma o249_2s : (o249_2k).all (f249 9) = true := all_first (o249_2k) (f249 9) 15 o249_2s_0 (all_next (o249_2k) (f249 9) 15 12 o249_2s_1 o249_2s_2)
+lemma q307 : RootFree 49404373934 (inpA 935) 10 [8726282760] := prove_rootFreeS (target := 12896454954) (ngoal := 36507918980) (m60 := 0x7ffffffffffffffffffffffff) (guard := 0x20820820820) (binit := 0x259249238e2) (lanes := [(47256177452,8),(10117158,7),(11717420,7),(45108169344,6),(47256177408,6),(42960325120,6),(45108338688,5)]) (by decide +kernel) (bc t300 (bc t301 (bc t302 (bc t303 (bc t304 (bc t305 (bc t306 ball_nil))))))) (by decide +kernel)
+lemma t308 : SubRefuteFrom 12250030 (inpA 2983) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
+lemma t309 : SubRefuteFrom 3670030 (inpA 2979) 4 := transportA [(21,23),(20,23),(18,19),(3,11),(2,9),(1,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
+lemma t310 : SubRefuteFrom 9961510 (inpA 2979) 4 := transportA [(20,21),(18,19),(5,11),(2,9),(1,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o249_2 : ((r249).drop 2).all (f249 10) = true := expand_refute 49404373934 12896454954 36507918980 0x7ffffffffffffffffffffffff 34905131040 7 ((r249).drop 2) (by decide +kernel) o249_2s
-lemma o249 : (r249).all (f249 10) = true := all_first (r249) (f249 10) 1 o249_0 (all_next (r249) (f249 10) 1 1 o249_1 o249_2)
-lemma q249 : RootFree 49404373934 (inpA 2983) 10 [34905131040, 8726282760] := prove_rootFreeS c249 (bc t234 (bc t242 (bc t243 (bc t246 (bc t247 (bc t248 ball_nil)))))) o249
-lemma q250 : RootFree 49404373934 (inpA 2983) 10 [8726282760] := rootFree_split 34905131040 (by decide +kernel) q210 q249
-lemma q251 : RootFree 49404373934 (inpA 2983) 10 [] := rootFree_split 8726282760 (by decide +kernel) q204 q250
-lemma s252 : SubRefuteFrom 49404373934 (inpA 2983) 10 := subRefuteFrom_of_rootFree q251
-lemma t253 : SubRefuteFrom 49404373934 (inpA 3047) 10 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s252
-lemma t254 : SubRefuteFrom 49404185518 (inpA 2787) 9 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s173
+lemma q311 : RootFree 45108169344 (inpA 2722) 4 [] := prove_rootFreeS (target := 8600422400) (ngoal := 36507746944) (m60 := 1048575) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
+lemma s312 : SubRefuteFrom 45108169344 (inpA 2722) 4 := subRefuteFrom_of_rootFree q311
+lemma t313 : SubRefuteFrom 45108169344 (inpA 2979) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s312
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q255 : RootFree 50478189551 (inpA 2787) 10 [] := prove_rootFreeS (target := 13970180458) (ngoal := 36508009093) (m60 := 0xffffffffffffffffffffffff) (guard := 32) (binit := 32) (lanes := [(49404185518,10)]) (by decide +kernel) (bc t254 ball_nil) (by decide +kernel)
-lemma t256 : SubRefuteFrom 10750528 (inpA 610) 4 := transportA [(20,23),(8,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s141
-lemma t257 : SubRefuteFrom 42960161280 (inpA 610) 4 := transportA [(33,35),(23,33),(21,33),(20,23),(18,35),(11,33),(8,21),(6,33)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s141
-lemma t258 : SubRefuteFrom 35442130944 (inpA 610) 3 := transportA [(23,35),(20,23),(19,30),(18,30),(2,35),(1,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s162
+lemma q314 : RootFree 49404185518 (inpA 2979) 8 [] := prove_rootFreeS (target := 12896438570) (ngoal := 36507746948) (m60 := 0xfffffffffffffff) (guard := 133152) (binit := 145635) (lanes := [(3670030,5),(9961510,5),(45108169344,5)]) (by decide +kernel) (bc t309 (bc t310 (bc t313 ball_nil))) (by decide +kernel)
+lemma s315 : SubRefuteFrom 49404185518 (inpA 2979) 8 := subRefuteFrom_of_rootFree q314
+lemma t316 : SubRefuteFrom 49404185518 (inpA 2983) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s315
+lemma t317 : SubRefuteFrom 49404370990 (inpA 2983) 8 := transportA [(33,35),(21,23),(15,17),(11,33),(9,35),(8,32),(7,31),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
+lemma t318 : SubRefuteFrom 11717420 (inpA 2983) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s215
+lemma t319 : SubRefuteFrom 47256354860 (inpA 2983) 6 := transportA [(33,35),(21,23),(15,17),(11,33),(9,35),(8,32),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s215
+lemma t320 : SubRefuteFrom 3727374 (inpA 2983) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s219
+lemma t321 : SubRefuteFrom 10117158 (inpA 2983) 5 := transportA [(21,23),(15,17),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s219
 set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma q259 : RootFree 44034165312 (inpA 610) 7 [] := prove_rootFreeS (target := 9674164288) (ngoal := 34360001024) (m60 := 262143) (guard := 133152) (binit := 145570) (lanes := [(10750528,5),(42960161280,5),(35442130944,4)]) (by decide +kernel) (bc t256 (bc t257 (bc t258 ball_nil))) (by decide +kernel)
-lemma s260 : SubRefuteFrom 44034165312 (inpA 610) 7 := subRefuteFrom_of_rootFree q259
-lemma t261 : SubRefuteFrom 44034165312 (inpA 995) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s260
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma q262 : RootFree 50478189551 (inpA 995) 10 [4363141380] := prove_rootFreeS (target := 13970180458) (ngoal := 36508009093) (m60 := 0xffffffffffffffffffffffff) (guard := 32) (binit := 34) (lanes := [(44034165312,8)]) (by decide +kernel) (bc t261 ball_nil) (by decide +kernel)
-lemma t263 : SubRefuteFrom 2359872 (inpA 2786) 3 := transportA [(20,21),(18,19),(2,9),(1,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
-lemma t264 : SubRefuteFrom 35442130944 (inpA 2786) 3 := transportA [(23,35),(20,23),(19,30),(18,30),(2,35),(1,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma q265 : RootFree 46182173376 (inpA 2786) 6 [] := prove_rootFreeS (target := 9674164288) (ngoal := 36508009088) (m60 := 68719476735) (guard := 2080) (binit := 2210) (lanes := [(2359872,4),(35442130944,4)]) (by decide +kernel) (bc t263 (bc t264 ball_nil)) (by decide +kernel)
-lemma s266 : SubRefuteFrom 46182173376 (inpA 2786) 6 := subRefuteFrom_of_rootFree q265
-lemma t267 : SubRefuteFrom 46182173376 (inpA 2787) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s266
-lemma t268 : SubRefuteFrom 2359872 (inpA 707) 3 := transportA [(20,21),(18,19),(2,9),(1,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma q269 : RootFree 2884299 (inpA 707) 5 [] := prove_rootFreeS (target := 2097226) (ngoal := 787073) (m60 := 1048575) (guard := 32) (binit := 33) (lanes := [(2359872,4)]) (by decide +kernel) (bc t268 ball_nil) (by decide +kernel)
-lemma s270 : SubRefuteFrom 2884299 (inpA 707) 5 := subRefuteFrom_of_rootFree q269
-lemma t271 : SubRefuteFrom 2884299 (inpA 2787) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s270
-lemma t272 : SubRefuteFrom 37590138915 (inpA 2787) 5 := transportA [(31,35),(30,31),(23,30),(21,23),(9,35),(7,31),(6,30),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s270
-lemma t273 : SubRefuteFrom 10750528 (inpA 2787) 4 := transportA [(20,21),(18,19),(5,11),(2,9),(1,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
-lemma t274 : SubRefuteFrom 2359872 (inpA 610) 3 := transportA [(20,21),(18,19),(2,9),(1,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma q275 : RootFree 9666036288 (inpA 610) 4 [] := prove_rootFreeS (target := 9665773632) (ngoal := 262656) (m60 := 255) (guard := 32) (binit := 32) (lanes := [(2359872,4)]) (by decide +kernel) (bc t274 ball_nil) (by decide +kernel)
-lemma s276 : SubRefuteFrom 9666036288 (inpA 610) 4 := subRefuteFrom_of_rootFree q275
-lemma t277 : SubRefuteFrom 9666036288 (inpA 2787) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s276
-lemma t278 : SubRefuteFrom 35442133056 (inpA 2787) 4 := transportA [(33,35),(21,23),(11,35),(9,35),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s276
-lemma t279 : SubRefuteFrom 44034162688 (inpA 2787) 4 := transportA [(30,33),(23,35),(21,35),(20,23),(19,30),(18,30),(5,33),(2,35),(1,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma q280 : RootFree 46182173419 (inpA 2787) 8 [] := prove_rootFreeS (target := 9674164330) (ngoal := 36508009089) (m60 := 0x7fffffffffffffff) (guard := 0x20820820820) (binit := 0x238e38e28a1) (lanes := [(46182173376,7),(2884299,6),(37590138915,6),(10750528,5),(9666036288,5),(35442133056,5),(44034162688,5)]) (by decide +kernel) (bc t267 (bc t271 (bc t272 (bc t273 (bc t277 (bc t278 (bc t279 ball_nil))))))) (by decide +kernel)
-lemma s281 : SubRefuteFrom 46182173419 (inpA 2787) 8 := subRefuteFrom_of_rootFree q280
-lemma t282 : SubRefuteFrom 46182173419 (inpA 3043) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s281
-lemma t283 : SubRefuteFrom 3408717 (inpA 2915) 5 := transportA [(20,21),(18,19),(9,15),(8,14),(6,13),(3,8),(2,9),(1,6),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s221
-lemma t284 : SubRefuteFrom 10750528 (inpA 2915) 4 := transportA [(20,21),(18,19),(5,11),(2,9),(1,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
-lemma t285 : SubRefuteFrom 9666036288 (inpA 2915) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s276
-lemma t286 : SubRefuteFrom 39738146816 (inpA 2915) 4 := transportA [(30,35),(20,23),(19,30),(18,30),(5,32),(2,35),(1,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
-lemma t287 : SubRefuteFrom 44034162688 (inpA 2915) 4 := transportA [(30,33),(23,35),(21,35),(20,23),(19,30),(18,30),(5,33),(2,35),(1,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma q288 : RootFree 48330181485 (inpA 2915) 8 [] := prove_rootFreeS (target := 13970180456) (ngoal := 34360001029) (m60 := 0x7fffffffffffff) (guard := 545392672) (binit := 596523234) (lanes := [(3408717,6),(10750528,5),(9666036288,5),(39738146816,5),(44034162688,5)]) (by decide +kernel) (bc t283 (bc t284 (bc t285 (bc t286 (bc t287 ball_nil))))) (by decide +kernel)
-lemma s289 : SubRefuteFrom 48330181485 (inpA 2915) 8 := subRefuteFrom_of_rootFree q288
-lemma t290 : SubRefuteFrom 48330181485 (inpA 3043) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s289
-lemma t291 : SubRefuteFrom 49404185518 (inpA 3043) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s241
-lemma t292 : SubRefuteFrom 7518027783 (inpA 2529) 5 := transportA [(31,32),(30,31),(21,30),(20,30),(18,19),(9,32),(7,31),(6,30),(3,32),(2,3),(1,30),(0,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s270
-lemma t293 : SubRefuteFrom 37590138915 (inpA 2529) 5 := transportA [(31,35),(30,31),(23,30),(21,23),(9,35),(7,31),(6,30),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s270
-lemma t294 : SubRefuteFrom 9961510 (inpA 2529) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
-lemma t295 : SubRefuteFrom 39738146816 (inpA 2529) 4 := transportA [(30,35),(20,23),(19,30),(18,30),(5,32),(2,35),(1,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma q296 : RootFree 41886154791 (inpA 2529) 7 [] := prove_rootFreeS (target := 5378146338) (ngoal := 36508008453) (m60 := 68719476735) (guard := 8521760) (binit := 9054305) (lanes := [(7518027783,6),(37590138915,6),(9961510,5),(39738146816,5)]) (by decide +kernel) (bc t292 (bc t293 (bc t294 (bc t295 ball_nil)))) (by decide +kernel)
-lemma s297 : SubRefuteFrom 41886154791 (inpA 2529) 7 := subRefuteFrom_of_rootFree q296
-lemma t298 : SubRefuteFrom 41886154791 (inpA 3041) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s297
-lemma t299 : SubRefuteFrom 3670030 (inpA 3041) 4 := transportA [(21,23),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
-lemma t300 : SubRefuteFrom 44034162688 (inpA 3041) 4 := transportA [(30,33),(23,35),(21,35),(20,23),(19,30),(18,30),(5,33),(2,35),(1,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma q301 : RootFree 50478186543 (inpA 3041) 8 [] := prove_rootFreeS (target := 13970178090) (ngoal := 36508008453) (m60 := 0x3fffffffffffff) (guard := 133152) (binit := 145632) (lanes := [(41886154791,8),(3670030,5),(44034162688,5)]) (by decide +kernel) (bc t298 (bc t299 (bc t300 ball_nil))) (by decide +kernel)
-lemma s302 : SubRefuteFrom 50478186543 (inpA 3041) 8 := subRefuteFrom_of_rootFree q301
-lemma t303 : SubRefuteFrom 50478186543 (inpA 3043) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s302
-lemma t304 : SubRefuteFrom 3933135 (inpA 3043) 7 := transportA [(32,35),(31,35),(30,35),(23,35),(21,35),(9,32),(8,31),(7,30),(6,23),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s297
-lemma t305 : SubRefuteFrom 41886154791 (inpA 3043) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s297
-lemma t306 : SubRefuteFrom 46182173376 (inpA 3043) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s266
-lemma t307 : SubRefuteFrom 1835463 (inpA 3043) 5 := transportA [(20,21),(18,19),(8,9),(3,8),(2,3),(1,6),(0,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s270
-lemma t308 : SubRefuteFrom 2884299 (inpA 3043) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s270
-lemma t309 : SubRefuteFrom 7518027783 (inpA 3043) 5 := transportA [(31,32),(30,31),(21,30),(20,30),(18,19),(9,32),(7,31),(6,30),(3,32),(2,3),(1,30),(0,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s270
-lemma t310 : SubRefuteFrom 3408704 (inpA 866) 4 := transportA [(21,23),(20,21),(18,19),(8,9),(5,8),(2,9),(1,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma q311 : RootFree 13962052416 (inpA 866) 5 [] := prove_rootFreeS (target := 13961789760) (ngoal := 262656) (m60 := 16383) (guard := 32) (binit := 32) (lanes := [(3408704,5)]) (by decide +kernel) (bc t310 ball_nil) (by decide +kernel)
-lemma s312 : SubRefuteFrom 13962052416 (inpA 866) 5 := subRefuteFrom_of_rootFree q311
-lemma t313 : SubRefuteFrom 13962052416 (inpA 3043) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s312
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma q314 : RootFree 50478189551 (inpA 3043) 10 [34905131040, 4363141380] := prove_rootFreeS (target := 13970180458) (ngoal := 36508009093) (m60 := 0xffffffffffffffffffffffff) (guard := 0x20820820820820820) (binit := 0x249249238a2861861) (lanes := [(46182173419,9),(48330181485,9),(49404185518,9),(50478186543,9),(3933135,8),(41886154791,8),(46182173376,7),(1835463,6),(2884299,6),(7518027783,6),(13962052416,6)]) (by decide +kernel) (bc t282 (bc t290 (bc t291 (bc t303 (bc t304 (bc t305 (bc t306 (bc t307 (bc t308 (bc t309 (bc t313 ball_nil))))))))))) (by decide +kernel)
-lemma q315 : RootFree 50478189551 (inpA 3043) 10 [4363141380] := rootFree_split 34905131040 (by decide +kernel) q262 q314
-lemma q316 : RootFree 50478189551 (inpA 3043) 10 [] := rootFree_split 4363141380 (by decide +kernel) q255 q315
-lemma s317 : SubRefuteFrom 50478189551 (inpA 3043) 10 := subRefuteFrom_of_rootFree q316
-lemma t318 : SubRefuteFrom 50478189551 (inpA 3047) 10 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s317
-lemma t319 : SubRefuteFrom 11717420 (inpA 2631) 7 := transportA [(14,21),(9,17),(8,23),(6,18),(5,18),(3,12),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s146
-lemma t320 : SubRefuteFrom 11983680 (inpA 2631) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s146
-lemma t321 : SubRefuteFrom 3408717 (inpA 2631) 6 := transportA [(9,15),(8,14),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s178
-lemma t322 : SubRefuteFrom 3461133 (inpA 2631) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s178
-lemma t323 : SubRefuteFrom 9850917 (inpA 2631) 6 := transportA [(21,23),(15,17),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s178
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma q324 : RootFree 11983725 (inpA 2631) 9 [] := prove_rootFreeS (target := 11557224) (ngoal := 426501) (m60 := 0xfffffffffffffff) (guard := 545392672) (binit := 579479649) (lanes := [(11717420,8),(11983680,8),(3408717,7),(3461133,7),(9850917,7)]) (by decide +kernel) (bc t319 (bc t320 (bc t321 (bc t322 (bc t323 ball_nil))))) (by decide +kernel)
-lemma t325 : SubRefuteFrom 9850917 (inpA 839) 6 := transportA [(21,23),(20,23),(18,19),(9,17),(8,14),(7,12),(5,14),(3,14),(2,17),(1,12),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s165
-lemma t326 : SubRefuteFrom 10918464 (inpA 839) 6 := transportA [(20,23),(19,21),(18,19),(17,21),(11,18),(8,21),(7,15),(6,12),(3,6),(2,18),(1,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s165
-lemma t327 : SubRefuteFrom 9584676 (inpA 839) 4 := transportA [(21,23),(20,23),(17,18),(9,14),(8,20),(6,14),(5,8),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s141
-lemma t328 : SubRefuteFrom 9850880 (inpA 839) 4 := transportA [(21,23),(20,23),(18,19),(14,17),(3,14),(2,17),(1,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s169
-lemma t329 : SubRefuteFrom 10750528 (inpA 839) 4 := transportA [(20,23),(8,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s141
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma q330 : RootFree 11983725 (inpA 839) 9 [4363141380] := prove_rootFreeS (target := 11557224) (ngoal := 426501) (m60 := 0xfffffffffffffff) (guard := 545392672) (binit := 613566626) (lanes := [(9850917,7),(10918464,7),(9584676,5),(9850880,5),(10750528,5)]) (by decide +kernel) (bc t325 (bc t326 (bc t327 (bc t328 (bc t329 ball_nil))))) (by decide +kernel)
-lemma t331 : SubRefuteFrom 10750528 (inpA 2630) 4 := transportA [(20,21),(18,19),(5,11),(2,9),(1,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
-lemma t332 : SubRefuteFrom 2396160 (inpA 2630) 3 := transportA [(20,21),(18,19),(2,15),(1,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
-lemma t333 : SubRefuteFrom 8785920 (inpA 2630) 3 := transportA [(20,23),(18,19),(2,17),(1,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma q334 : RootFree 10918464 (inpA 2630) 6 [] := prove_rootFreeS (target := 10491968) (ngoal := 426496) (m60 := 1048575) (guard := 133152) (binit := 141473) (lanes := [(10750528,5),(2396160,4),(8785920,4)]) (by decide +kernel) (bc t331 (bc t332 (bc t333 ball_nil))) (by decide +kernel)
-lemma s335 : SubRefuteFrom 10918464 (inpA 2630) 6 := subRefuteFrom_of_rootFree q334
-lemma t336 : SubRefuteFrom 10918464 (inpA 2886) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s335
-lemma t337 : SubRefuteFrom 3408704 (inpA 2886) 4 := transportA [(21,23),(20,21),(18,19),(8,9),(5,8),(2,9),(1,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
-lemma t338 : SubRefuteFrom 3461120 (inpA 2886) 4 := transportA [(21,23),(20,21),(18,19),(14,15),(5,14),(2,15),(1,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
-lemma t339 : SubRefuteFrom 9850880 (inpA 2886) 4 := transportA [(20,23),(18,19),(14,17),(5,14),(2,17),(1,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma q340 : RootFree 11983680 (inpA 2886) 7 [] := prove_rootFreeS (target := 11557184) (ngoal := 426496) (m60 := 4294967295) (guard := 8521760) (binit := 9054368) (lanes := [(10918464,7),(3408704,5),(3461120,5),(9850880,5)]) (by decide +kernel) (bc t336 (bc t337 (bc t338 (bc t339 ball_nil)))) (by decide +kernel)
-lemma s341 : SubRefuteFrom 11983680 (inpA 2886) 7 := subRefuteFrom_of_rootFree q340
-lemma t342 : SubRefuteFrom 11983680 (inpA 2887) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s341
-lemma t343 : SubRefuteFrom 10918464 (inpA 2887) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s335
-lemma t344 : SubRefuteFrom 9850917 (inpA 2885) 5 := transportA [(21,23),(20,23),(18,19),(15,17),(12,13),(5,14),(3,14),(2,17),(1,12),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s221
-lemma t345 : SubRefuteFrom 2396160 (inpA 2885) 3 := transportA [(20,21),(18,19),(2,15),(1,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
-lemma t346 : SubRefuteFrom 11714604 (inpA 2885) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s212
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma q347 : RootFree 11980845 (inpA 2885) 6 [] := prove_rootFreeS (target := 11554856) (ngoal := 425989) (m60 := 34359738367) (guard := 133152) (binit := 137376) (lanes := [(9850917,6),(2396160,4),(11714604,5)]) (by decide +kernel) (bc t344 (bc t345 (bc t346 ball_nil))) (by decide +kernel)
-lemma s348 : SubRefuteFrom 11980845 (inpA 2885) 6 := subRefuteFrom_of_rootFree q347
-lemma t349 : SubRefuteFrom 11980845 (inpA 2887) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s348
-lemma t350 : SubRefuteFrom 3408717 (inpA 2887) 5 := transportA [(20,21),(18,19),(9,15),(8,14),(6,13),(3,8),(2,9),(1,6),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s221
-lemma t351 : SubRefuteFrom 3461133 (inpA 2887) 5 := transportA [(20,21),(18,19),(12,13),(3,14),(2,15),(1,12),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s221
-lemma t352 : SubRefuteFrom 9850917 (inpA 2887) 5 := transportA [(21,23),(20,23),(18,19),(15,17),(12,13),(5,14),(3,14),(2,17),(1,12),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s221
-lemma t353 : SubRefuteFrom 2396160 (inpA 582) 3 := transportA [(20,21),(18,19),(2,15),(1,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma q354 : RootFree 2396736 (inpA 582) 4 [] := prove_rootFreeS (target := 2101312) (ngoal := 295424) (m60 := 511) (guard := 32) (binit := 32) (lanes := [(2396160,4)]) (by decide +kernel) (bc t353 ball_nil) (by decide +kernel)
-lemma s355 : SubRefuteFrom 2396736 (inpA 582) 4 := subRefuteFrom_of_rootFree q354
-lemma t356 : SubRefuteFrom 2396736 (inpA 2887) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s355
-lemma t357 : SubRefuteFrom 8788032 (inpA 2887) 4 := transportA [(30,33),(23,33),(21,23),(17,30),(12,21),(11,17),(9,17),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s276
-lemma t358 : SubRefuteFrom 10750528 (inpA 2887) 4 := transportA [(20,21),(18,19),(5,11),(2,9),(1,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
-abbrev L359 : List (ℕ × ℕ) := [(11983680,8),(10918464,7),(11980845,7),(3408717,6),(3461133,6),(9850917,6),(2396736,5),(8788032,5),(10750528,5)]
-abbrev I359 : List W := mkInpwA 11983725 11557224 L359 (inpA 2887)
-abbrev f359 (k : ℕ) (s : St) : Bool := !noptF 11983725 11557224 426501 0xfffffffffffffff 0x20820820820820 k s.ls s.pz s.ws
-abbrev r359 : List St := (I359.sublists.filter (fun l => reqIn 11983725 [34905131040, 4363141380] l && okRoot 0xfffffffffffffff 0x20820820820820 0x249248e38e28a1 9 l)).map (fun l => ⟨0, Nat.sub 0x249248e38e28a1 (sumC l), l⟩)
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma c359 : checkNodeS 11983725 11557224 426501 0xfffffffffffffff 0x20820820820820 0x249248e38e28a1 9 L359 = true := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma o359_0 : ((r359).take 2).all (f359 9) = true := by decide +kernel
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma o359_1 : ((r359).drop 2).all (f359 9) = true := by decide +kernel
-lemma o359 : (r359).all (f359 9) = true := all_first (r359) (f359 9) 2 o359_0 o359_1
-lemma q359 : RootFree 11983725 (inpA 2887) 9 [34905131040, 4363141380] := prove_rootFreeS c359 (bc t342 (bc t343 (bc t349 (bc t350 (bc t351 (bc t352 (bc t356 (bc t357 (bc t358 ball_nil))))))))) o359
-lemma q360 : RootFree 11983725 (inpA 2887) 9 [4363141380] := rootFree_split 34905131040 (by decide +kernel) q330 q359
-lemma q361 : RootFree 11983725 (inpA 2887) 9 [] := rootFree_split 4363141380 (by decide +kernel) q324 q360
-lemma s362 : SubRefuteFrom 11983725 (inpA 2887) 9 := subRefuteFrom_of_rootFree q361
-lemma t363 : SubRefuteFrom 11983725 (inpA 3047) 9 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s362
-lemma t364 : SubRefuteFrom 10918464 (inpA 2662) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s335
-lemma t365 : SubRefuteFrom 44034330624 (inpA 2662) 6 := transportA [(33,35),(21,23),(15,17),(11,33),(9,35),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s335
-lemma t366 : SubRefuteFrom 2359872 (inpA 2662) 3 := transportA [(20,21),(18,19),(2,9),(1,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
-lemma t367 : SubRefuteFrom 2396160 (inpA 2662) 3 := transportA [(20,21),(18,19),(2,15),(1,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
-lemma t368 : SubRefuteFrom 8785920 (inpA 2662) 3 := transportA [(20,23),(18,19),(2,17),(1,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
-lemma t369 : SubRefuteFrom 35442130944 (inpA 2662) 3 := transportA [(23,35),(20,23),(19,30),(18,30),(2,35),(1,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-lemma q370 : RootFree 44034333248 (inpA 2662) 8 [] := prove_rootFreeS (target := 9674168384) (ngoal := 34360164864) (m60 := 34359738367) (guard := 34905131040) (binit := 39268272225) (lanes := [(10918464,7),(44034330624,7),(2359872,4),(2396160,4),(8785920,4),(35442130944,4)]) (by decide +kernel) (bc t364 (bc t365 (bc t366 (bc t367 (bc t368 (bc t369 ball_nil)))))) (by decide +kernel)
-lemma s371 : SubRefuteFrom 44034333248 (inpA 2662) 8 := subRefuteFrom_of_rootFree q370
-lemma t372 : SubRefuteFrom 44034333248 (inpA 2790) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s371
-lemma t373 : SubRefuteFrom 10918464 (inpA 2758) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s335
-set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q374 : RootFree 11451072 (inpA 2758) 7 [] := prove_rootFreeS (target := 10491968) (ngoal := 959104) (m60 := 34359738367) (guard := 32) (binit := 32) (lanes := [(10918464,7)]) (by decide +kernel) (bc t373 ball_nil) (by decide +kernel)
-lemma s375 : SubRefuteFrom 11451072 (inpA 2758) 7 := subRefuteFrom_of_rootFree q374
-lemma t376 : SubRefuteFrom 11451072 (inpA 2790) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s375
-lemma t377 : SubRefuteFrom 46182346752 (inpA 2790) 7 := transportA [(33,35),(21,23),(15,17),(11,33),(9,35),(7,31),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s375
-lemma t378 : SubRefuteFrom 46182173376 (inpA 2790) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s266
+lemma q322 : RootFree 47256357632 (inpA 2854) 5 [] := prove_rootFreeS (target := 12896454912) (ngoal := 34359902720) (m60 := 4294967295) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
+lemma s323 : SubRefuteFrom 47256357632 (inpA 2854) 5 := subRefuteFrom_of_rootFree q322
+lemma t324 : SubRefuteFrom 47256357632 (inpA 2983) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s323
+lemma t325 : SubRefuteFrom 45108169344 (inpA 2983) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s312
+abbrev L326 : List (ℕ × ℕ) := [(12250030,9),(49404185518,9),(49404370990,9),(11717420,7),(47256354860,7),(3727374,6),(10117158,6),(47256357632,6),(45108169344,5)]
+abbrev I326 : List W := mkInpwA 49404373934 12896454954 L326 (inpA 2983)
+abbrev f326 (k : ℕ) (s : St) : Bool := !noptF 49404373934 12896454954 36507918980 0x7ffffffffffffffffffffffff 0x20820820820820 k s.ls s.pz s.ws
+abbrev r326 : List St := (I326.sublists.filter (fun l => reqIn 49404373934 [34905131040, 8726282760] l && okRoot 0x7ffffffffffffffffffffffff 0x20820820820820 0x259249238e1861 10 l)).map (fun l => ⟨0, Nat.sub 0x259249238e1861 (sumC l), l⟩)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q379 : RootFree 46182349504 (inpA 2790) 9 [] := prove_rootFreeS (target := 9674168384) (ngoal := 36508181120) (m60 := 0x7fffffffffffffff) (guard := 8521760) (binit := 9050208) (lanes := [(44034333248,9),(11451072,8),(46182346752,8),(46182173376,7)]) (by decide +kernel) (bc t372 (bc t376 (bc t377 (bc t378 ball_nil)))) (by decide +kernel)
-lemma s380 : SubRefuteFrom 46182349504 (inpA 2790) 9 := subRefuteFrom_of_rootFree q379
-lemma t381 : SubRefuteFrom 46182349504 (inpA 3047) 9 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s380
-lemma t382 : SubRefuteFrom 48330362925 (inpA 3047) 9 := transportA [(33,35),(21,23),(15,17),(11,33),(9,35),(8,32),(6,30),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s362
-lemma t383 : SubRefuteFrom 10918464 (inpA 2759) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s335
-lemma t384 : SubRefuteFrom 2884299 (inpA 2759) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s270
-lemma t385 : SubRefuteFrom 9318435 (inpA 2759) 5 := transportA [(21,23),(9,17),(7,13),(6,12),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s270
+lemma c326 : checkNodeS 49404373934 12896454954 36507918980 0x7ffffffffffffffffffffffff 0x20820820820820 0x259249238e1861 10 L326 = true := by decide +kernel
+def o326_0k : List St := ((r326).take 1).flatMap (kidsL 49404373934 0x7ffffffffffffffffffffffff 0x20820820820820 9)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q386 : RootFree 11451115 (inpA 2759) 8 [] := prove_rootFreeS (target := 10492010) (ngoal := 959105) (m60 := 0xffffffffffffffff) (guard := 133152) (binit := 141473) (lanes := [(10918464,7),(2884299,6),(9318435,6)]) (by decide +kernel) (bc t383 (bc t384 (bc t385 ball_nil))) (by decide +kernel)
-lemma s387 : SubRefuteFrom 11451115 (inpA 2759) 8 := subRefuteFrom_of_rootFree q386
-lemma t388 : SubRefuteFrom 11451115 (inpA 3047) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s387
-lemma t389 : SubRefuteFrom 46182173419 (inpA 3047) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s281
-lemma t390 : SubRefuteFrom 46182346795 (inpA 3047) 8 := transportA [(33,35),(21,23),(15,17),(11,33),(9,35),(7,31),(6,30),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s387
-lemma t391 : SubRefuteFrom 48330181485 (inpA 3047) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s289
-lemma t392 : SubRefuteFrom 3993615 (inpA 3047) 7 := transportA [(32,35),(31,35),(30,35),(23,35),(21,35),(15,32),(14,31),(13,30),(12,23),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s297
-lemma t393 : SubRefuteFrom 10383399 (inpA 3047) 7 := transportA [(17,35),(14,32),(13,31),(12,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s297
-abbrev L394 : List (ℕ × ℕ) := [(49404373934,11),(50478189551,11),(11983725,10),(46182349504,10),(48330362925,10),(11451115,9),(46182173419,9),(46182346795,9),(48330181485,9),(3993615,8),(10383399,8)]
-abbrev I394 : List W := mkInpwA 50478382063 13970200938 L394 (inpA 3047)
-abbrev f394 (k : ℕ) (s : St) : Bool := !noptF 50478382063 13970200938 36508181125 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820 k s.ls s.pz s.ws
-abbrev r394 : List St := (I394.sublists.filter (fun l => reqIn 50478382063 [4363141380, 1090785345] l && okRoot 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820 0x249238e38e28a2861 12 l)).map (fun l => ⟨0, Nat.sub 0x249238e38e28a2861 (sumC l), l⟩)
+lemma o326_0s_0 : ((o326_0k).take 19).all (f326 9) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma c394 : checkNodeS 50478382063 13970200938 36508181125 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820 0x249238e38e28a2861 12 L394 = true := by decide +kernel
-def o394_0k : List St := ((r394).take 1).flatMap (kidsL 50478382063 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820 11)
+lemma o326_0s_1 : ((o326_0k).drop 19).all (f326 9) = true := by decide +kernel
+lemma o326_0s : (o326_0k).all (f326 9) = true := all_first (o326_0k) (f326 9) 19 o326_0s_0 o326_0s_1
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_0s_0 : ((o394_0k).take 2).all (f394 11) = true := by decide +kernel
-def o394_0s_1k : List St := (((o394_0k).drop 2).take 1).flatMap (kidsL 50478382063 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820 10)
+lemma o326_0 : ((r326).take 1).all (f326 10) = true := expand_refute 49404373934 12896454954 36507918980 0x7ffffffffffffffffffffffff 0x20820820820820 7 ((r326).take 1) (by decide +kernel) o326_0s
+def o326_1k : List St := (((r326).drop 1).take 1).flatMap (kidsL 49404373934 0x7ffffffffffffffffffffffff 0x20820820820820 9)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_0s_1s_0 : ((o394_0s_1k).take 7).all (f394 10) = true := by decide +kernel
+lemma o326_1s_0 : ((o326_1k).take 13).all (f326 9) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_0s_1s_1 : ((o394_0s_1k).drop 7).all (f394 10) = true := by decide +kernel
-lemma o394_0s_1s : (o394_0s_1k).all (f394 10) = true := all_first (o394_0s_1k) (f394 10) 7 o394_0s_1s_0 o394_0s_1s_1
+lemma o326_1s_1 : ((o326_1k).drop 13).all (f326 9) = true := by decide +kernel
+lemma o326_1s : (o326_1k).all (f326 9) = true := all_first (o326_1k) (f326 9) 13 o326_1s_0 o326_1s_1
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_0s_1 : (((o394_0k).drop 2).take 1).all (f394 11) = true := expand_refute 50478382063 13970200938 36508181125 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820 8 (((o394_0k).drop 2).take 1) (by decide +kernel) o394_0s_1s
+lemma o326_1 : (((r326).drop 1).take 1).all (f326 10) = true := expand_refute 49404373934 12896454954 36507918980 0x7ffffffffffffffffffffffff 0x20820820820820 7 (((r326).drop 1).take 1) (by decide +kernel) o326_1s
+def o326_2k : List St := ((r326).drop 2).flatMap (kidsL 49404373934 0x7ffffffffffffffffffffffff 0x20820820820820 9)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_0s_2 : ((o394_0k).drop 3).all (f394 11) = true := by decide +kernel
-lemma o394_0s : (o394_0k).all (f394 11) = true := all_first (o394_0k) (f394 11) 2 o394_0s_0 (all_next (o394_0k) (f394 11) 2 1 o394_0s_1 o394_0s_2)
+lemma o326_2s_0 : ((o326_2k).take 20).all (f326 9) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_0 : ((r394).take 1).all (f394 12) = true := expand_refute 50478382063 13970200938 36508181125 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820 9 ((r394).take 1) (by decide +kernel) o394_0s
-def o394_1k : List St := (((r394).drop 1).take 1).flatMap (kidsL 50478382063 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820 11)
+lemma o326_2s_1 : (((o326_2k).drop 20).take 8).all (f326 9) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_1s_0 : ((o394_1k).take 2).all (f394 11) = true := by decide +kernel
+lemma o326_2s_2 : ((o326_2k).drop 28).all (f326 9) = true := by decide +kernel
+lemma o326_2s : (o326_2k).all (f326 9) = true := all_first (o326_2k) (f326 9) 20 o326_2s_0 (all_next (o326_2k) (f326 9) 20 8 o326_2s_1 o326_2s_2)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_1s_1 : (((o394_1k).drop 2).take 3).all (f394 11) = true := by decide +kernel
+lemma o326_2 : ((r326).drop 2).all (f326 10) = true := expand_refute 49404373934 12896454954 36507918980 0x7ffffffffffffffffffffffff 0x20820820820820 7 ((r326).drop 2) (by decide +kernel) o326_2s
+lemma o326 : (r326).all (f326 10) = true := all_first (r326) (f326 10) 1 o326_0 (all_next (r326) (f326 10) 1 1 o326_1 o326_2)
+lemma q326 : RootFree 49404373934 (inpA 2983) 10 [34905131040, 8726282760] := prove_rootFreeS c326 (bc t308 (bc t316 (bc t317 (bc t318 (bc t319 (bc t320 (bc t321 (bc t324 (bc t325 ball_nil))))))))) o326
+lemma q327 : RootFree 49404373934 (inpA 2983) 10 [8726282760] := rootFree_split 34905131040 (by decide +kernel) q307 q326
+lemma q328 : RootFree 49404373934 (inpA 2983) 10 [] := rootFree_split 8726282760 (by decide +kernel) q299 q327
+lemma s329 : SubRefuteFrom 49404373934 (inpA 2983) 10 := subRefuteFrom_of_rootFree q328
+lemma t330 : SubRefuteFrom 49404373934 (inpA 3047) 10 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s329
+lemma t331 : SubRefuteFrom 49404185518 (inpA 2787) 9 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s177
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_1s_2 : (((o394_1k).drop 5).take 3).all (f394 11) = true := by decide +kernel
+lemma q332 : RootFree 50478189551 (inpA 2787) 10 [] := prove_rootFreeS (target := 13970180458) (ngoal := 36508009093) (m60 := 0xffffffffffffffffffffffff) (guard := 32) (binit := 32) (lanes := [(49404185518,10)]) (by decide +kernel) (bc t331 ball_nil) (by decide +kernel)
+lemma t333 : SubRefuteFrom 42960161280 (inpA 2146) 4 := transportA [(33,35),(21,33),(20,21),(18,35),(9,35),(8,23),(6,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s145
+lemma t334 : SubRefuteFrom 44034162688 (inpA 2146) 4 := transportA [(33,35),(30,33),(23,30),(21,23),(20,21),(9,35),(8,33),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s145
+lemma t335 : SubRefuteFrom 2359872 (inpA 2146) 3 := transportA [(20,21),(18,19),(2,9),(1,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s166
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_1s_3 : ((o394_1k).drop 8).all (f394 11) = true := by decide +kernel
-lemma o394_1s : (o394_1k).all (f394 11) = true := all_first (o394_1k) (f394 11) 2 o394_1s_0 (all_next (o394_1k) (f394 11) 2 3 o394_1s_1 (all_next (o394_1k) (f394 11) 5 3 o394_1s_2 o394_1s_3))
+lemma q336 : RootFree 44034165312 (inpA 2146) 7 [] := prove_rootFreeS (target := 9674164288) (ngoal := 34360001024) (m60 := 262143) (guard := 133152) (binit := 145570) (lanes := [(42960161280,5),(44034162688,5),(2359872,4)]) (by decide +kernel) (bc t333 (bc t334 (bc t335 ball_nil))) (by decide +kernel)
+lemma s337 : SubRefuteFrom 44034165312 (inpA 2146) 7 := subRefuteFrom_of_rootFree q336
+lemma t338 : SubRefuteFrom 44034165312 (inpA 2531) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s337
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_1 : (((r394).drop 1).take 1).all (f394 12) = true := expand_refute 50478382063 13970200938 36508181125 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820 9 (((r394).drop 1).take 1) (by decide +kernel) o394_1s
-def o394_2k : List St := (((r394).drop 2).take 1).flatMap (kidsL 50478382063 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820 11)
+lemma q339 : RootFree 50478189551 (inpA 2531) 10 [4363141380] := prove_rootFreeS (target := 13970180458) (ngoal := 36508009093) (m60 := 0xffffffffffffffffffffffff) (guard := 32) (binit := 34) (lanes := [(44034165312,8)]) (by decide +kernel) (bc t338 ball_nil) (by decide +kernel)
+lemma t340 : SubRefuteFrom 2359872 (inpA 2786) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193
+lemma t341 : SubRefuteFrom 35442130944 (inpA 2786) 3 := transportA [(30,35),(23,30),(21,23),(9,35),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_2s_0 : ((o394_2k).take 4).all (f394 11) = true := by decide +kernel
+lemma q342 : RootFree 46182173376 (inpA 2786) 6 [] := prove_rootFreeS (target := 9674164288) (ngoal := 36508009088) (m60 := 68719476735) (guard := 2080) (binit := 2210) (lanes := [(2359872,4),(35442130944,4)]) (by decide +kernel) (bc t340 (bc t341 ball_nil)) (by decide +kernel)
+lemma s343 : SubRefuteFrom 46182173376 (inpA 2786) 6 := subRefuteFrom_of_rootFree q342
+lemma t344 : SubRefuteFrom 46182173376 (inpA 2787) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s343
+lemma t345 : SubRefuteFrom 2884299 (inpA 2787) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s205
+lemma t346 : SubRefuteFrom 37590138915 (inpA 2787) 5 := transportA [(31,35),(30,31),(23,30),(21,23),(9,35),(7,31),(6,30),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s205
+lemma t347 : SubRefuteFrom 10750528 (inpA 2787) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
+lemma t348 : SubRefuteFrom 2359872 (inpA 610) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_2s_1 : (((o394_2k).drop 4).take 10).all (f394 11) = true := by decide +kernel
+lemma q349 : RootFree 9666036288 (inpA 610) 4 [] := prove_rootFreeS (target := 9665773632) (ngoal := 262656) (m60 := 255) (guard := 32) (binit := 32) (lanes := [(2359872,4)]) (by decide +kernel) (bc t348 ball_nil) (by decide +kernel)
+lemma s350 : SubRefuteFrom 9666036288 (inpA 610) 4 := subRefuteFrom_of_rootFree q349
+lemma t351 : SubRefuteFrom 9666036288 (inpA 2787) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s350
+lemma t352 : SubRefuteFrom 35442133056 (inpA 2787) 4 := transportA [(33,35),(21,23),(11,35),(9,35),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s350
+lemma t353 : SubRefuteFrom 44034162688 (inpA 2787) 4 := transportA [(33,35),(21,23),(11,33),(9,35),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_2s_2 : (((o394_2k).drop 14).take 2).all (f394 11) = true := by decide +kernel
+lemma q354 : RootFree 46182173419 (inpA 2787) 8 [] := prove_rootFreeS (target := 9674164330) (ngoal := 36508009089) (m60 := 0x7fffffffffffffff) (guard := 0x20820820820) (binit := 0x238e38e28a1) (lanes := [(46182173376,7),(2884299,6),(37590138915,6),(10750528,5),(9666036288,5),(35442133056,5),(44034162688,5)]) (by decide +kernel) (bc t344 (bc t345 (bc t346 (bc t347 (bc t351 (bc t352 (bc t353 ball_nil))))))) (by decide +kernel)
+lemma s355 : SubRefuteFrom 46182173419 (inpA 2787) 8 := subRefuteFrom_of_rootFree q354
+lemma t356 : SubRefuteFrom 46182173419 (inpA 3043) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s355
+lemma t357 : SubRefuteFrom 3408717 (inpA 2915) 5 := transportA [(20,21),(18,19),(9,15),(8,14),(6,13),(3,8),(2,9),(1,6),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s219
+lemma t358 : SubRefuteFrom 10750528 (inpA 2915) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
+lemma t359 : SubRefuteFrom 9666036288 (inpA 2915) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s350
+lemma t360 : SubRefuteFrom 39738146816 (inpA 2915) 4 := transportA [(30,35),(23,30),(21,23),(20,30),(11,32),(9,35),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
+lemma t361 : SubRefuteFrom 44034162688 (inpA 2915) 4 := transportA [(33,35),(21,23),(11,33),(9,35),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_2s_3 : ((o394_2k).drop 16).all (f394 11) = true := by decide +kernel
-lemma o394_2s : (o394_2k).all (f394 11) = true := all_first (o394_2k) (f394 11) 4 o394_2s_0 (all_next (o394_2k) (f394 11) 4 10 o394_2s_1 (all_next (o394_2k) (f394 11) 14 2 o394_2s_2 o394_2s_3))
+lemma q362 : RootFree 48330181485 (inpA 2915) 8 [] := prove_rootFreeS (target := 13970180456) (ngoal := 34360001029) (m60 := 0x7fffffffffffff) (guard := 545392672) (binit := 596523234) (lanes := [(3408717,6),(10750528,5),(9666036288,5),(39738146816,5),(44034162688,5)]) (by decide +kernel) (bc t357 (bc t358 (bc t359 (bc t360 (bc t361 ball_nil))))) (by decide +kernel)
+lemma s363 : SubRefuteFrom 48330181485 (inpA 2915) 8 := subRefuteFrom_of_rootFree q362
+lemma t364 : SubRefuteFrom 48330181485 (inpA 3043) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s363
+lemma t365 : SubRefuteFrom 49404185518 (inpA 3043) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s315
+lemma t366 : SubRefuteFrom 12323823 (inpA 3043) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s242
+lemma t367 : SubRefuteFrom 3933135 (inpA 3043) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s237
+lemma t368 : SubRefuteFrom 41886154791 (inpA 3043) 7 := transportA [(32,35),(31,32),(30,31),(23,30),(21,23),(9,35),(8,32),(7,31),(6,30),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s237
+lemma t369 : SubRefuteFrom 11799405 (inpA 3043) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s256
+lemma t370 : SubRefuteFrom 46182173376 (inpA 3043) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s343
+lemma t371 : SubRefuteFrom 1835463 (inpA 3043) 5 := transportA [(20,21),(18,19),(8,9),(3,8),(2,3),(1,6),(0,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s205
+lemma t372 : SubRefuteFrom 2884299 (inpA 3043) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s205
+lemma t373 : SubRefuteFrom 7518027783 (inpA 3043) 5 := transportA [(31,32),(30,31),(21,30),(20,30),(18,19),(9,32),(7,31),(6,30),(3,32),(2,3),(1,30),(0,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s205
+lemma t374 : SubRefuteFrom 13962052416 (inpA 3043) 5 := transportA [(32,33),(30,32),(23,30),(21,30),(17,33),(14,32),(12,30),(11,33),(9,11),(8,32),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s270
+lemma t375 : SubRefuteFrom 37590138915 (inpA 3043) 5 := transportA [(31,35),(30,31),(23,30),(21,23),(9,35),(7,31),(6,30),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s205
+lemma t376 : SubRefuteFrom 39738146853 (inpA 3043) 5 := transportA [(32,35),(30,35),(23,32),(21,23),(20,23),(19,30),(18,30),(15,35),(14,32),(13,30),(5,32),(3,32),(2,35),(1,30),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s219
+lemma t377 : SubRefuteFrom 39738149184 (inpA 3043) 5 := transportA [(17,35),(14,32),(12,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s270
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_2 : (((r394).drop 2).take 1).all (f394 12) = true := expand_refute 50478382063 13970200938 36508181125 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820 9 (((r394).drop 2).take 1) (by decide +kernel) o394_2s
-def o394_3k : List St := ((r394).drop 3).flatMap (kidsL 50478382063 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820 11)
-def o394_3s_0k : List St := ((o394_3k).take 1).flatMap (kidsL 50478382063 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820 10)
+lemma q378 : RootFree 11799360 (inpA 2882) 4 [] := prove_rootFreeS (target := 11536704) (ngoal := 262656) (m60 := 4095) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
+lemma s379 : SubRefuteFrom 11799360 (inpA 2882) 4 := subRefuteFrom_of_rootFree q378
+lemma t380 : SubRefuteFrom 11799360 (inpA 3043) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s379
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_3s_0s_0 : ((o394_3s_0k).take 5).all (f394 10) = true := by decide +kernel
+lemma q381 : RootFree 50478189551 (inpA 3043) 10 [8726282760, 4363141380] := prove_rootFreeS (target := 13970180458) (ngoal := 36508009093) (m60 := 0xffffffffffffffffffffffff) (guard := 0x820820820820820820820820) (binit := 0x9649249249248e38a2861861) (lanes := [(46182173419,9),(48330181485,9),(49404185518,9),(12323823,9),(3933135,8),(41886154791,8),(11799405,7),(46182173376,7),(1835463,6),(2884299,6),(7518027783,6),(13962052416,6),(37590138915,6),(39738146853,6),(39738149184,6),(11799360,5)]) (by decide +kernel) (bc t356 (bc t364 (bc t365 (bc t366 (bc t367 (bc t368 (bc t369 (bc t370 (bc t371 (bc t372 (bc t373 (bc t374 (bc t375 (bc t376 (bc t377 (bc t380 ball_nil)))))))))))))))) (by decide +kernel)
+lemma q382 : RootFree 50478189551 (inpA 3043) 10 [4363141380] := rootFree_split 8726282760 (by decide +kernel) q339 q381
+lemma q383 : RootFree 50478189551 (inpA 3043) 10 [] := rootFree_split 4363141380 (by decide +kernel) q332 q382
+lemma s384 : SubRefuteFrom 50478189551 (inpA 3043) 10 := subRefuteFrom_of_rootFree q383
+lemma t385 : SubRefuteFrom 50478189551 (inpA 3047) 10 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s384
+lemma t386 : SubRefuteFrom 50478379055 (inpA 3047) 10 := transportA [(33,35),(21,23),(15,17),(11,33),(9,35),(8,32),(7,31),(6,30),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s273
+lemma t387 : SubRefuteFrom 11717420 (inpA 2631) 7 := transportA [(14,21),(9,17),(8,23),(6,18),(5,18),(3,12),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s150
+lemma t388 : SubRefuteFrom 11983680 (inpA 2631) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s150
+lemma t389 : SubRefuteFrom 3408717 (inpA 2631) 6 := transportA [(9,15),(8,14),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s182
+lemma t390 : SubRefuteFrom 3461133 (inpA 2631) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s182
+lemma t391 : SubRefuteFrom 9850917 (inpA 2631) 6 := transportA [(21,23),(15,17),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s182
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_3s_0s_1 : (((o394_3s_0k).drop 5).take 5).all (f394 10) = true := by decide +kernel
+lemma q392 : RootFree 11983725 (inpA 2631) 9 [] := prove_rootFreeS (target := 11557224) (ngoal := 426501) (m60 := 0xfffffffffffffff) (guard := 545392672) (binit := 579479649) (lanes := [(11717420,8),(11983680,8),(3408717,7),(3461133,7),(9850917,7)]) (by decide +kernel) (bc t387 (bc t388 (bc t389 (bc t390 (bc t391 ball_nil))))) (by decide +kernel)
+lemma t393 : SubRefuteFrom 10918464 (inpA 2823) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s138
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_3s_0s_2 : (((o394_3s_0k).drop 10).take 2).all (f394 10) = true := by decide +kernel
+lemma q394 : RootFree 11983725 (inpA 2823) 9 [4363141380] := prove_rootFreeS (target := 11557224) (ngoal := 426501) (m60 := 0xfffffffffffffff) (guard := 32) (binit := 33) (lanes := [(10918464,8)]) (by decide +kernel) (bc t393 ball_nil) (by decide +kernel)
+lemma t395 : SubRefuteFrom 11983680 (inpA 2887) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s251
+lemma t396 : SubRefuteFrom 10918464 (inpA 2887) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s201
+lemma t397 : SubRefuteFrom 11717420 (inpA 2887) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s215
+lemma t398 : SubRefuteFrom 9850917 (inpA 2885) 5 := transportA [(21,23),(20,23),(18,19),(15,17),(12,13),(5,14),(3,14),(2,17),(1,12),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s219
+lemma t399 : SubRefuteFrom 2396160 (inpA 2885) 3 := transportA [(9,15),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193
+lemma t400 : SubRefuteFrom 11714604 (inpA 2885) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s212
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_3s_0s_3 : ((o394_3s_0k).drop 12).all (f394 10) = true := by decide +kernel
-lemma o394_3s_0s : (o394_3s_0k).all (f394 10) = true := all_first (o394_3s_0k) (f394 10) 5 o394_3s_0s_0 (all_next (o394_3s_0k) (f394 10) 5 5 o394_3s_0s_1 (all_next (o394_3s_0k) (f394 10) 10 2 o394_3s_0s_2 o394_3s_0s_3))
+lemma q401 : RootFree 11980845 (inpA 2885) 6 [] := prove_rootFreeS (target := 11554856) (ngoal := 425989) (m60 := 34359738367) (guard := 133152) (binit := 137376) (lanes := [(9850917,6),(2396160,4),(11714604,5)]) (by decide +kernel) (bc t398 (bc t399 (bc t400 ball_nil))) (by decide +kernel)
+lemma s402 : SubRefuteFrom 11980845 (inpA 2885) 6 := subRefuteFrom_of_rootFree q401
+lemma t403 : SubRefuteFrom 11980845 (inpA 2887) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s402
+lemma t404 : SubRefuteFrom 2396160 (inpA 582) 3 := transportA [(9,15),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_3s_0 : ((o394_3k).take 1).all (f394 11) = true := expand_refute 50478382063 13970200938 36508181125 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820 8 ((o394_3k).take 1) (by decide +kernel) o394_3s_0s
+lemma q405 : RootFree 2396736 (inpA 582) 4 [] := prove_rootFreeS (target := 2101312) (ngoal := 295424) (m60 := 511) (guard := 32) (binit := 32) (lanes := [(2396160,4)]) (by decide +kernel) (bc t404 ball_nil) (by decide +kernel)
+lemma s406 : SubRefuteFrom 2396736 (inpA 582) 4 := subRefuteFrom_of_rootFree q405
+lemma t407 : SubRefuteFrom 2396736 (inpA 2887) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s406
+lemma t408 : SubRefuteFrom 3408704 (inpA 2887) 4 := transportA [(20,23),(8,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
+lemma t409 : SubRefuteFrom 3461120 (inpA 2887) 4 := transportA [(20,23),(14,15),(11,14),(9,15),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
+lemma t410 : SubRefuteFrom 8788032 (inpA 2887) 4 := transportA [(30,33),(23,33),(21,23),(17,30),(12,21),(11,17),(9,17),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s350
+lemma t411 : SubRefuteFrom 9850880 (inpA 2887) 4 := transportA [(21,23),(20,21),(14,17),(11,14),(9,17),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
+lemma t412 : SubRefuteFrom 10750528 (inpA 2887) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
+lemma t413 : SubRefuteFrom 11714604 (inpA 2887) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s212
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_3s_1 : (((o394_3k).drop 1).take 1).all (f394 11) = true := by decide +kernel
+lemma q414 : RootFree 8785953 (inpA 2117) 3 [] := prove_rootFreeS (target := 8392736) (ngoal := 393217) (m60 := 511) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
+lemma s415 : SubRefuteFrom 8785953 (inpA 2117) 3 := subRefuteFrom_of_rootFree q414
+lemma t416 : SubRefuteFrom 8785953 (inpA 2887) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s415
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_3s_2 : (((o394_3k).drop 2).take 1).all (f394 11) = true := by decide +kernel
+lemma q417 : RootFree 10915840 (inpA 2628) 3 [] := prove_rootFreeS (target := 10489856) (ngoal := 425984) (m60 := 511) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
+lemma s418 : SubRefuteFrom 10915840 (inpA 2628) 3 := subRefuteFrom_of_rootFree q417
+lemma t419 : SubRefuteFrom 10915840 (inpA 2887) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s418
+abbrev L420 : List (ℕ × ℕ) := [(11983680,8),(10918464,7),(11717420,7),(11980845,7),(2396736,5),(3408704,5),(3461120,5),(8788032,5),(9850880,5),(10750528,5),(11714604,5),(8785953,4),(10915840,4)]
+abbrev I420 : List W := mkInpwA 11983725 11557224 L420 (inpA 2887)
+abbrev f420 (k : ℕ) (s : St) : Bool := !noptF 11983725 11557224 426501 0xfffffffffffffff 0x20820820820820820820 k s.ls s.pz s.ws
+abbrev r420 : List St := (I420.sublists.filter (fun l => reqIn 11983725 [1090785345, 4363141380] l && okRoot 0xfffffffffffffff 0x20820820820820820820 0x259649249249248a28a1 9 l)).map (fun l => ⟨0, Nat.sub 0x259649249249248a28a1 (sumC l), l⟩)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_3s_3 : (((o394_3k).drop 3).take 1).all (f394 11) = true := by decide +kernel
+lemma c420 : checkNodeS 11983725 11557224 426501 0xfffffffffffffff 0x20820820820820820820 0x259649249249248a28a1 9 L420 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_3s_4 : (((o394_3k).drop 4).take 1).all (f394 11) = true := by decide +kernel
+lemma o420_0 : ((r420).take 2).all (f420 9) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_3s_5 : (((o394_3k).drop 5).take 1).all (f394 11) = true := by decide +kernel
+lemma o420_1 : ((r420).drop 2).all (f420 9) = true := by decide +kernel
+lemma o420 : (r420).all (f420 9) = true := all_first (r420) (f420 9) 2 o420_0 o420_1
+lemma q420 : RootFree 11983725 (inpA 2887) 9 [1090785345, 4363141380] := prove_rootFreeS c420 (bc t395 (bc t396 (bc t397 (bc t403 (bc t407 (bc t408 (bc t409 (bc t410 (bc t411 (bc t412 (bc t413 (bc t416 (bc t419 ball_nil))))))))))))) o420
+lemma q421 : RootFree 11983725 (inpA 2887) 9 [4363141380] := rootFree_split 1090785345 (by decide +kernel) q394 q420
+lemma q422 : RootFree 11983725 (inpA 2887) 9 [] := rootFree_split 4363141380 (by decide +kernel) q392 q421
+lemma s423 : SubRefuteFrom 11983725 (inpA 2887) 9 := subRefuteFrom_of_rootFree q422
+lemma t424 : SubRefuteFrom 11983725 (inpA 3047) 9 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s423
+lemma t425 : SubRefuteFrom 10918464 (inpA 2662) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s201
+lemma t426 : SubRefuteFrom 44034330624 (inpA 2662) 6 := transportA [(33,35),(21,23),(15,17),(11,33),(9,35),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s201
+lemma t427 : SubRefuteFrom 10750528 (inpA 2662) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
+lemma t428 : SubRefuteFrom 44034162688 (inpA 2662) 4 := transportA [(33,35),(21,23),(11,33),(9,35),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
+lemma t429 : SubRefuteFrom 2359872 (inpA 2662) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193
+lemma t430 : SubRefuteFrom 2396160 (inpA 2662) 3 := transportA [(9,15),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193
+lemma t431 : SubRefuteFrom 8785920 (inpA 2662) 3 := transportA [(21,23),(9,17),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193
+lemma t432 : SubRefuteFrom 35442130944 (inpA 2662) 3 := transportA [(30,35),(23,30),(21,23),(9,35),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_3s_6 : (((o394_3k).drop 6).take 1).all (f394 11) = true := by decide +kernel
+lemma q433 : RootFree 44034333248 (inpA 2662) 8 [] := prove_rootFreeS (target := 9674168384) (ngoal := 34360164864) (m60 := 34359738367) (guard := 0x820820820820) (binit := 0x9249248e3861) (lanes := [(10918464,7),(44034330624,7),(10750528,5),(44034162688,5),(2359872,4),(2396160,4),(8785920,4),(35442130944,4)]) (by decide +kernel) (bc t425 (bc t426 (bc t427 (bc t428 (bc t429 (bc t430 (bc t431 (bc t432 ball_nil)))))))) (by decide +kernel)
+lemma s434 : SubRefuteFrom 44034333248 (inpA 2662) 8 := subRefuteFrom_of_rootFree q433
+lemma t435 : SubRefuteFrom 44034333248 (inpA 2790) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s434
+lemma t436 : SubRefuteFrom 10918464 (inpA 2758) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s201
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_3s_7 : (((o394_3k).drop 7).take 2).all (f394 11) = true := by decide +kernel
-def o394_3s_8k : List St := (((o394_3k).drop 9).take 1).flatMap (kidsL 50478382063 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820 10)
+lemma q437 : RootFree 11451072 (inpA 2758) 7 [] := prove_rootFreeS (target := 10491968) (ngoal := 959104) (m60 := 34359738367) (guard := 32) (binit := 32) (lanes := [(10918464,7)]) (by decide +kernel) (bc t436 ball_nil) (by decide +kernel)
+lemma s438 : SubRefuteFrom 11451072 (inpA 2758) 7 := subRefuteFrom_of_rootFree q437
+lemma t439 : SubRefuteFrom 11451072 (inpA 2790) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s438
+lemma t440 : SubRefuteFrom 46182346752 (inpA 2790) 7 := transportA [(33,35),(21,23),(15,17),(11,33),(9,35),(7,31),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s438
+lemma t441 : SubRefuteFrom 46182173376 (inpA 2790) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s343
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_3s_8s_0 : ((o394_3s_8k).take 8).all (f394 10) = true := by decide +kernel
+lemma q442 : RootFree 46182349504 (inpA 2790) 9 [] := prove_rootFreeS (target := 9674168384) (ngoal := 36508181120) (m60 := 0x7fffffffffffffff) (guard := 8521760) (binit := 9050208) (lanes := [(44034333248,9),(11451072,8),(46182346752,8),(46182173376,7)]) (by decide +kernel) (bc t435 (bc t439 (bc t440 (bc t441 ball_nil)))) (by decide +kernel)
+lemma s443 : SubRefuteFrom 46182349504 (inpA 2790) 9 := subRefuteFrom_of_rootFree q442
+lemma t444 : SubRefuteFrom 46182349504 (inpA 3047) 9 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s443
+lemma t445 : SubRefuteFrom 48330362925 (inpA 3047) 9 := transportA [(33,35),(21,23),(15,17),(11,33),(9,35),(8,32),(6,30),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s423
+lemma t446 : SubRefuteFrom 11451115 (inpA 3047) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s209
+lemma t447 : SubRefuteFrom 46182173419 (inpA 3047) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s355
+lemma t448 : SubRefuteFrom 46182346795 (inpA 3047) 8 := transportA [(33,35),(21,23),(15,17),(11,33),(9,35),(7,31),(6,30),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s209
+lemma t449 : SubRefuteFrom 48330181485 (inpA 3047) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s363
+lemma t450 : SubRefuteFrom 3933135 (inpA 3047) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s237
+lemma t451 : SubRefuteFrom 3993615 (inpA 3047) 7 := transportA [(9,15),(8,14),(7,13),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s237
+lemma t452 : SubRefuteFrom 10383399 (inpA 3047) 7 := transportA [(21,23),(9,17),(8,14),(7,13),(6,12),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s237
+lemma t453 : SubRefuteFrom 41886154791 (inpA 3047) 7 := transportA [(32,35),(31,32),(30,31),(23,30),(21,23),(9,35),(8,32),(7,31),(6,30),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s237
+lemma t454 : SubRefuteFrom 2884299 (inpA 2755) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s205
+lemma t455 : SubRefuteFrom 10750528 (inpA 2755) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_3s_8s_1 : ((o394_3s_8k).drop 8).all (f394 10) = true := by decide +kernel
-lemma o394_3s_8s : (o394_3s_8k).all (f394 10) = true := all_first (o394_3s_8k) (f394 10) 8 o394_3s_8s_0 o394_3s_8s_1
+lemma q456 : RootFree 11274987 (inpA 2755) 6 [] := prove_rootFreeS (target := 10487914) (ngoal := 787073) (m60 := 34359738367) (guard := 2080) (binit := 2144) (lanes := [(2884299,6),(10750528,5)]) (by decide +kernel) (bc t454 (bc t455 ball_nil)) (by decide +kernel)
+lemma s457 : SubRefuteFrom 11274987 (inpA 2755) 6 := subRefuteFrom_of_rootFree q456
+lemma t458 : SubRefuteFrom 11274987 (inpA 3047) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s457
+lemma t459 : SubRefuteFrom 11799405 (inpA 3047) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s256
+lemma t460 : SubRefuteFrom 35442130944 (inpA 2275) 3 := transportA [(30,35),(23,30),(21,23),(9,35),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_3s_8 : (((o394_3k).drop 9).take 1).all (f394 11) = true := expand_refute 50478382063 13970200938 36508181125 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820 8 (((o394_3k).drop 9).take 1) (by decide +kernel) o394_3s_8s
-def o394_3s_9k : List St := (((o394_3k).drop 10).take 1).flatMap (kidsL 50478382063 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820 10)
+lemma q461 : RootFree 37590141155 (inpA 2275) 6 [] := prove_rootFreeS (target := 1082132578) (ngoal := 36508008577) (m60 := 68719476735) (guard := 32) (binit := 34) (lanes := [(35442130944,4)]) (by decide +kernel) (bc t460 ball_nil) (by decide +kernel)
+lemma s462 : SubRefuteFrom 37590141155 (inpA 2275) 6 := subRefuteFrom_of_rootFree q461
+lemma t463 : SubRefuteFrom 37590141155 (inpA 3047) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s462
+lemma t464 : SubRefuteFrom 39738146853 (inpA 2403) 5 := transportA [(32,35),(30,35),(23,32),(21,23),(20,23),(19,30),(18,30),(15,35),(14,32),(13,30),(5,32),(3,32),(2,35),(1,30),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s219
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_3s_9s_0 : ((o394_3s_9k).take 13).all (f394 10) = true := by decide +kernel
+lemma q465 : RootFree 39738149221 (inpA 2403) 6 [] := prove_rootFreeS (target := 5378148704) (ngoal := 34360000517) (m60 := 4294967295) (guard := 32) (binit := 32) (lanes := [(39738146853,6)]) (by decide +kernel) (bc t464 ball_nil) (by decide +kernel)
+lemma s466 : SubRefuteFrom 39738149221 (inpA 2403) 6 := subRefuteFrom_of_rootFree q465
+lemma t467 : SubRefuteFrom 39738149221 (inpA 3047) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s466
+lemma t468 : SubRefuteFrom 46182170667 (inpA 3047) 6 := transportA [(33,35),(21,23),(11,33),(9,35),(7,31),(6,30),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s457
+lemma t469 : SubRefuteFrom 48330178605 (inpA 3047) 6 := transportA [(33,35),(21,23),(11,33),(9,35),(8,32),(6,30),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s256
+lemma t470 : SubRefuteFrom 1863687 (inpA 3047) 5 := transportA [(20,21),(18,19),(9,14),(7,13),(6,12),(3,14),(2,3),(1,12),(0,13)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s205
+lemma t471 : SubRefuteFrom 2884299 (inpA 3047) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s205
+lemma t472 : SubRefuteFrom 2928651 (inpA 3047) 5 := transportA [(9,15),(7,13),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s205
+lemma t473 : SubRefuteFrom 3408717 (inpA 3047) 5 := transportA [(20,21),(18,19),(9,15),(8,14),(6,13),(3,8),(2,9),(1,6),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s219
+lemma t474 : SubRefuteFrom 3461133 (inpA 3047) 5 := transportA [(20,21),(18,19),(12,13),(3,14),(2,15),(1,12),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s219
+lemma t475 : SubRefuteFrom 3727374 (inpA 3047) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s219
+lemma t476 : SubRefuteFrom 9318435 (inpA 3047) 5 := transportA [(21,23),(9,17),(7,13),(6,12),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s205
+lemma t477 : SubRefuteFrom 9853248 (inpA 3047) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s270
+lemma t478 : SubRefuteFrom 10117158 (inpA 3047) 5 := transportA [(21,23),(15,17),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s219
+lemma t479 : SubRefuteFrom 13962052416 (inpA 3047) 5 := transportA [(32,33),(30,32),(23,30),(21,30),(17,33),(14,32),(12,30),(11,33),(9,11),(8,32),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s270
+abbrev L480 : List (ℕ × ℕ) := [(12516335,11),(49404373934,11),(50478189551,11),(50478379055,11),(11983725,10),(46182349504,10),(48330362925,10),(11451115,9),(46182173419,9),(46182346795,9),(48330181485,9),(3933135,8),(3993615,8),(10383399,8),(41886154791,8),(11274987,7),(11799405,7),(37590141155,7),(39738149221,7),(46182170667,7),(48330178605,7),(1863687,6),(2884299,6),(2928651,6),(3408717,6),(3461133,6),(3727374,6),(9318435,6),(9853248,6),(10117158,6),(13962052416,6)]
+abbrev I480 : List W := mkInpwA 50478382063 13970200938 L480 (inpA 3047)
+abbrev f480 (k : ℕ) (s : St) : Bool := !noptF 50478382063 13970200938 36508181125 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820820820820820820820820820820820 k s.ls s.pz s.ws
+abbrev r480 : List St := (I480.sublists.filter (fun l => reqIn 50478382063 [4363141380, 1090785345] l && okRoot 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820820820820820820820820820820820 0x269a69a69a69a69a59659659649249238e38e28a2861861 12 l)).map (fun l => ⟨0, Nat.sub 0x269a69a69a69a69a59659659649249238e38e28a2861861 (sumC l), l⟩)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_3s_9s_1 : ((o394_3s_9k).drop 13).all (f394 10) = true := by decide +kernel
-lemma o394_3s_9s : (o394_3s_9k).all (f394 10) = true := all_first (o394_3s_9k) (f394 10) 13 o394_3s_9s_0 o394_3s_9s_1
+lemma c480 : checkNodeS 50478382063 13970200938 36508181125 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820820820820820820820820820820820 0x269a69a69a69a69a59659659649249238e38e28a2861861 12 L480 = true := by decide +kernel
+def o480_0k : List St := ((r480).take 1).flatMap (kidsL 50478382063 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820820820820820820820820820820820 11)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_3s_9 : (((o394_3k).drop 10).take 1).all (f394 11) = true := expand_refute 50478382063 13970200938 36508181125 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820 8 (((o394_3k).drop 10).take 1) (by decide +kernel) o394_3s_9s
+lemma o480_0s_0 : ((o480_0k).take 3).all (f480 11) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_3s_10 : (((o394_3k).drop 11).take 4).all (f394 11) = true := by decide +kernel
+lemma o480_0s_1 : ((o480_0k).drop 3).all (f480 11) = true := by decide +kernel
+lemma o480_0s : (o480_0k).all (f480 11) = true := all_first (o480_0k) (f480 11) 3 o480_0s_0 o480_0s_1
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_3s_11 : (((o394_3k).drop 15).take 1).all (f394 11) = true := by decide +kernel
+lemma o480_0 : ((r480).take 1).all (f480 12) = true := expand_refute 50478382063 13970200938 36508181125 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820820820820820820820820820820820 9 ((r480).take 1) (by decide +kernel) o480_0s
+def o480_1k : List St := (((r480).drop 1).take 1).flatMap (kidsL 50478382063 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820820820820820820820820820820820 11)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_3s_12 : (((o394_3k).drop 16).take 2).all (f394 11) = true := by decide +kernel
+lemma o480_1s_0 : ((o480_1k).take 5).all (f480 11) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_3s_13 : ((o394_3k).drop 18).all (f394 11) = true := by decide +kernel
-lemma o394_3s : (o394_3k).all (f394 11) = true := all_first (o394_3k) (f394 11) 1 o394_3s_0 (all_next (o394_3k) (f394 11) 1 1 o394_3s_1 (all_next (o394_3k) (f394 11) 2 1 o394_3s_2 (all_next (o394_3k) (f394 11) 3 1 o394_3s_3 (all_next (o394_3k) (f394 11) 4 1 o394_3s_4 (all_next (o394_3k) (f394 11) 5 1 o394_3s_5 (all_next (o394_3k) (f394 11) 6 1 o394_3s_6 (all_next (o394_3k) (f394 11) 7 2 o394_3s_7 (all_next (o394_3k) (f394 11) 9 1 o394_3s_8 (all_next (o394_3k) (f394 11) 10 1 o394_3s_9 (all_next (o394_3k) (f394 11) 11 4 o394_3s_10 (all_next (o394_3k) (f394 11) 15 1 o394_3s_11 (all_next (o394_3k) (f394 11) 16 2 o394_3s_12 o394_3s_13))))))))))))
+lemma o480_1s_1 : ((o480_1k).drop 5).all (f480 11) = true := by decide +kernel
+lemma o480_1s : (o480_1k).all (f480 11) = true := all_first (o480_1k) (f480 11) 5 o480_1s_0 o480_1s_1
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o394_3 : ((r394).drop 3).all (f394 12) = true := expand_refute 50478382063 13970200938 36508181125 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820 9 ((r394).drop 3) (by decide +kernel) o394_3s
-lemma o394 : (r394).all (f394 12) = true := all_first (r394) (f394 12) 1 o394_0 (all_next (r394) (f394 12) 1 1 o394_1 (all_next (r394) (f394 12) 2 1 o394_2 o394_3))
-lemma q394 : RootFree 50478382063 (inpA 3047) 12 [4363141380, 1090785345] := prove_rootFreeS c394 (bc t253 (bc t318 (bc t363 (bc t381 (bc t382 (bc t388 (bc t389 (bc t390 (bc t391 (bc t392 (bc t393 ball_nil))))))))))) o394
-lemma q395 : RootFree 50478382063 (inpA 3047) 12 [1090785345] := rootFree_split 4363141380 (by decide +kernel) q187 q394
-lemma q396 : RootFree 50478382063 (inpA 3047) 12 [] := rootFree_split 1090785345 (by decide +kernel) q139 q395
-lemma s397 : SubRefuteFrom 50478382063 (inpA 3047) 12 := subRefuteFrom_of_rootFree q396
-lemma t398 : SubRefuteFrom 50478382063 (inpA 4071) 12 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s397
+lemma o480_1 : (((r480).drop 1).take 1).all (f480 12) = true := expand_refute 50478382063 13970200938 36508181125 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820820820820820820820820820820820 9 (((r480).drop 1).take 1) (by decide +kernel) o480_1s
+def o480_2k : List St := (((r480).drop 2).take 1).flatMap (kidsL 50478382063 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820820820820820820820820820820820 11)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q399 : RootFree 67662512127 (inpA 4071) 13 [17452565520] := prove_rootFreeS (target := 13970201962) (ngoal := 53692310165) (m60 := 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff) (guard := 32) (binit := 32) (lanes := [(50478382063,13)]) (by decide +kernel) (bc t398 ball_nil) (by decide +kernel)
-lemma q400 : RootFree 67662512127 (inpA 4071) 13 [] := rootFree_split 17452565520 (by decide +kernel) q124 q399
-lemma s401 : SubRefuteFrom 67662512127 (inpA 4071) 13 := subRefuteFrom_of_rootFree q400
-lemma t402 : SubRefuteFrom 67662512127 (inpA 4087) 13 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s401
+lemma o480_2s_0 : ((o480_2k).take 7).all (f480 11) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q403 : RootFree 68719476735 (inpA 4087) 13 [] := prove_rootFreeS (target := 14708399466) (ngoal := 54011077269) (m60 := 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff) (guard := 32) (binit := 31) (lanes := [(67662512127,14)]) (by decide +kernel) (bc t402 ball_nil) (by decide +kernel)
+lemma o480_2s_1 : ((o480_2k).drop 7).all (f480 11) = true := by decide +kernel
+lemma o480_2s : (o480_2k).all (f480 11) = true := all_first (o480_2k) (f480 11) 7 o480_2s_0 o480_2s_1
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q404 : RootFree 68719476735 (inpA 4090) 13 [16515072] := prove_rootFreeS (target := 14708399466) (ngoal := 54011077269) (m60 := 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
+lemma o480_2 : (((r480).drop 2).take 1).all (f480 12) = true := expand_refute 50478382063 13970200938 36508181125 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820820820820820820820820820820820 9 (((r480).drop 2).take 1) (by decide +kernel) o480_2s
+def o480_3k : List St := ((r480).drop 3).flatMap (kidsL 50478382063 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820820820820820820820820820820820 11)
+def o480_3s_0k : List St := ((o480_3k).take 1).flatMap (kidsL 50478382063 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820820820820820820820820820820820 10)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q405 : RootFree 68719476735 (inpA 4089) 13 [63, 16515072] := prove_rootFreeS (target := 14708399466) (ngoal := 54011077269) (m60 := 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
+lemma o480_3s_0s_0 : ((o480_3s_0k).take 5).all (f480 10) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q406 : RootFree 68719476735 (inpA 4075) 13 [4032, 63, 16515072] := prove_rootFreeS (target := 14708399466) (ngoal := 54011077269) (m60 := 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
-lemma t407 : SubRefuteFrom 79059 (inpA 1363) 6 := transportA [(18,21),(15,18),(13,22),(10,12),(7,21),(4,18),(1,15),(0,9)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s50
-lemma t408 : SubRefuteFrom 91542 (inpA 1363) 6 := transportA [(21,22),(18,22),(15,22),(14,22),(13,21),(12,14),(10,14),(8,18),(7,15),(6,8),(4,12),(2,9),(1,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s50
-lemma t409 : SubRefuteFrom 12291 (inpA 337) 3 := transportA [(13,22),(12,21),(1,10),(0,9)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s38
-lemma t410 : SubRefuteFrom 24582 (inpA 337) 3 := transportA [(21,22),(14,22),(13,21),(9,10),(2,10),(1,9)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s38
+lemma o480_3s_0s_1 : (((o480_3s_0k).drop 5).take 5).all (f480 10) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q411 : RootFree 117469191 (inpA 337) 6 [] := prove_rootFreeS (target := 67129346) (ngoal := 50339845) (m60 := 1048575) (guard := 2080) (binit := 2210) (lanes := [(12291,4),(24582,4)]) (by decide +kernel) (bc t409 (bc t410 ball_nil)) (by decide +kernel)
-lemma s412 : SubRefuteFrom 117469191 (inpA 337) 6 := subRefuteFrom_of_rootFree q411
-lemma t413 : SubRefuteFrom 117469191 (inpA 1363) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s412
-lemma t414 : SubRefuteFrom 24582 (inpA 321) 3 := transportA [(21,22),(14,22),(13,21),(9,10),(2,10),(1,9)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s38
+lemma o480_3s_0s_2 : (((o480_3s_0k).drop 10).take 2).all (f480 10) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q415 : RootFree 28679 (inpA 321) 4 [] := prove_rootFreeS (target := 20482) (ngoal := 8197) (m60 := 511) (guard := 32) (binit := 32) (lanes := [(24582,4)]) (by decide +kernel) (bc t414 ball_nil) (by decide +kernel)
-lemma s416 : SubRefuteFrom 28679 (inpA 321) 4 := subRefuteFrom_of_rootFree q415
-lemma t417 : SubRefuteFrom 28679 (inpA 1363) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s416
+lemma o480_3s_0s_3 : ((o480_3s_0k).drop 12).all (f480 10) = true := by decide +kernel
+lemma o480_3s_0s : (o480_3s_0k).all (f480 10) = true := all_first (o480_3s_0k) (f480 10) 5 o480_3s_0s_0 (all_next (o480_3s_0k) (f480 10) 5 5 o480_3s_0s_1 (all_next (o480_3s_0k) (f480 10) 10 2 o480_3s_0s_2 o480_3s_0s_3))
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q418 : RootFree 385971671 (inpA 1363) 9 [] := prove_rootFreeS (target := 67130690) (ngoal := 318840981) (m60 := 0x7fffffffffffffff) (guard := 8521760) (binit := 9578658) (lanes := [(79059,7),(91542,7),(117469191,7),(28679,5)]) (by decide +kernel) (bc t407 (bc t408 (bc t413 (bc t417 ball_nil)))) (by decide +kernel)
-lemma s419 : SubRefuteFrom 385971671 (inpA 1363) 9 := subRefuteFrom_of_rootFree q418
-lemma t420 : SubRefuteFrom 385971671 (inpA 3411) 9 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s419
+lemma o480_3s_0 : ((o480_3k).take 1).all (f480 11) = true := expand_refute 50478382063 13970200938 36508181125 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820820820820820820820820820820820 8 ((o480_3k).take 1) (by decide +kernel) o480_3s_0s
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q421 : RootFree 922975735 (inpA 3411) 10 [] := prove_rootFreeS (target := 604003682) (ngoal := 318972053) (m60 := 0xfffffffffffffffffffffffff) (guard := 32) (binit := 32) (lanes := [(385971671,10)]) (by decide +kernel) (bc t420 ball_nil) (by decide +kernel)
-lemma s422 : SubRefuteFrom 922975735 (inpA 3411) 10 := subRefuteFrom_of_rootFree q421
-lemma t423 : SubRefuteFrom 922975735 (inpA 3923) 10 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s422
+lemma o480_3s_1 : (((o480_3k).drop 1).take 2).all (f480 11) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q424 : RootFree 1057226751 (inpA 3923) 11 [] := prove_rootFreeS (target := 738221418) (ngoal := 319005333) (m60 := 0xffffffffffffffffffffffffffffffffffff) (guard := 32) (binit := 32) (lanes := [(922975735,11)]) (by decide +kernel) (bc t423 ball_nil) (by decide +kernel)
-lemma s425 : SubRefuteFrom 1057226751 (inpA 3923) 11 := subRefuteFrom_of_rootFree q424
-lemma t426 : SubRefuteFrom 1057226751 (inpA 3955) 11 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s425
+lemma o480_3s_2 : (((o480_3k).drop 3).take 2).all (f480 11) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q427 : RootFree 68702961663 (inpA 3955) 12 [] := prove_rootFreeS (target := 14696865130) (ngoal := 54006096533) (m60 := 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff) (guard := 32) (binit := 32) (lanes := [(1057226751,12)]) (by decide +kernel) (bc t426 ball_nil) (by decide +kernel)
-lemma s428 : SubRefuteFrom 68702961663 (inpA 3955) 12 := subRefuteFrom_of_rootFree q427
-lemma t429 : SubRefuteFrom 68702961663 (inpA 3963) 12 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s428
+lemma o480_3s_3 : (((o480_3k).drop 5).take 1).all (f480 11) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q430 : RootFree 68719476735 (inpA 3963) 13 [1056964608, 4032, 63, 16515072] := prove_rootFreeS (target := 14708399466) (ngoal := 54011077269) (m60 := 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff) (guard := 32) (binit := 32) (lanes := [(68702961663,13)]) (by decide +kernel) (bc t429 ball_nil) (by decide +kernel)
-lemma t431 : SubRefuteFrom 151031808 (inpA 2674) 3 := transportA [(20,27),(19,24),(15,24),(12,27),(2,24),(1,27)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
-lemma t432 : SubRefuteFrom 553783296 (inpA 2674) 3 := transportA [(20,29),(19,24),(17,24),(12,29),(2,24),(1,29)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
+lemma o480_3s_4 : (((o480_3k).drop 6).take 1).all (f480 11) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q433 : RootFree 44711451200 (inpA 2674) 7 [] := prove_rootFreeS (target := 10334771264) (ngoal := 34376679936) (m60 := 34359738367) (guard := 2080) (binit := 2275) (lanes := [(151031808,4),(553783296,4)]) (by decide +kernel) (bc t431 (bc t432 ball_nil)) (by decide +kernel)
-lemma s434 : SubRefuteFrom 44711451200 (inpA 2674) 7 := subRefuteFrom_of_rootFree q433
-lemma t435 : SubRefuteFrom 44711451200 (inpA 2930) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s434
-lemma t436 : SubRefuteFrom 218157056 (inpA 2930) 4 := transportA [(26,27),(24,26),(23,24),(20,27),(19,26),(15,26),(14,24),(12,27),(5,26),(2,24),(1,27)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
-lemma t437 : SubRefuteFrom 620908544 (inpA 2930) 4 := transportA [(26,29),(24,26),(23,24),(20,29),(19,26),(17,26),(14,24),(12,29),(5,26),(2,24),(1,29)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
+lemma o480_3s_5 : (((o480_3k).drop 7).take 2).all (f480 11) = true := by decide +kernel
+def o480_3s_6k : List St := (((o480_3k).drop 9).take 1).flatMap (kidsL 50478382063 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820820820820820820820820820820820 10)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q438 : RootFree 49073544000 (inpA 2930) 8 [] := prove_rootFreeS (target := 14696864064) (ngoal := 34376679936) (m60 := 0x7fffffffffffff) (guard := 133152) (binit := 145632) (lanes := [(44711451200,8),(218157056,5),(620908544,5)]) (by decide +kernel) (bc t435 (bc t436 (bc t437 ball_nil))) (by decide +kernel)
-lemma s439 : SubRefuteFrom 49073544000 (inpA 2930) 8 := subRefuteFrom_of_rootFree q438
-lemma t440 : SubRefuteFrom 49073544000 (inpA 2931) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s439
-lemma t441 : SubRefuteFrom 44023585385 (inpA 2931) 7 := transportA [(5,29),(3,27),(0,24)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s434
-lemma t442 : SubRefuteFrom 47244823340 (inpA 2931) 7 := transportA [(30,32),(27,29),(24,27),(14,29),(12,14),(8,27),(6,8),(5,24),(3,12),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s434
-lemma t443 : SubRefuteFrom 218157069 (inpA 2931) 6 := transportA [(24,27),(23,24),(21,26),(18,27),(17,24),(15,27),(14,17),(12,26),(11,26),(9,24),(6,27),(3,11),(2,9),(0,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s335
-lemma t444 : SubRefuteFrom 620908581 (inpA 2931) 6 := transportA [(23,29),(21,26),(18,24),(17,24),(15,29),(14,15),(12,26),(11,26),(9,24),(6,29),(5,11),(2,9),(0,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s335
-lemma t445 : SubRefuteFrom 36873 (inpA 2627) 3 := transportA [(19,20),(15,20),(12,19),(2,3),(1,3),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
-lemma t446 : SubRefuteFrom 135201 (inpA 2627) 3 := transportA [(19,20),(17,20),(12,19),(2,5),(1,5),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
+lemma o480_3s_6s_0 : ((o480_3s_6k).take 9).all (f480 10) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q447 : RootFree 170601 (inpA 2627) 5 [] := prove_rootFreeS (target := 6248) (ngoal := 164353) (m60 := 1048575) (guard := 2080) (binit := 2145) (lanes := [(36873,4),(135201,4)]) (by decide +kernel) (bc t445 (bc t446 ball_nil)) (by decide +kernel)
-lemma s448 : SubRefuteFrom 170601 (inpA 2627) 5 := subRefuteFrom_of_rootFree q447
-lemma t449 : SubRefuteFrom 170601 (inpA 2931) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s448
-lemma t450 : SubRefuteFrom 183084 (inpA 2931) 5 := transportA [(12,14),(6,8),(0,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s448
-lemma t451 : SubRefuteFrom 44023582761 (inpA 2931) 5 := transportA [(33,35),(15,17),(11,33),(9,35),(6,30),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s448
-lemma t452 : SubRefuteFrom 47244820524 (inpA 2931) 5 := transportA [(32,35),(15,17),(14,32),(12,14),(11,33),(9,35),(6,32),(3,5),(0,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s448
+lemma o480_3s_6s_1 : ((o480_3s_6k).drop 9).all (f480 10) = true := by decide +kernel
+lemma o480_3s_6s : (o480_3s_6k).all (f480 10) = true := all_first (o480_3s_6k) (f480 10) 9 o480_3s_6s_0 o480_3s_6s_1
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q453 : RootFree 49073544045 (inpA 2931) 10 [] := prove_rootFreeS (target := 14696864104) (ngoal := 34376679941) (m60 := 0x7ffffffffffffffffffffff) (guard := 0x20820820820820) (binit := 0x249249238e28a1) (lanes := [(49073544000,9),(44023585385,8),(47244823340,8),(218157069,7),(620908581,7),(170601,6),(183084,6),(44023582761,6),(47244820524,6)]) (by decide +kernel) (bc t440 (bc t441 (bc t442 (bc t443 (bc t444 (bc t449 (bc t450 (bc t451 (bc t452 ball_nil))))))))) (by decide +kernel)
-lemma s454 : SubRefuteFrom 49073544045 (inpA 2931) 10 := subRefuteFrom_of_rootFree q453
-lemma t455 : SubRefuteFrom 49073544045 (inpA 3955) 10 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s454
-lemma t456 : SubRefuteFrom 486659933 (inpA 3955) 8 := transportA [(23,28),(21,27),(19,26),(18,24),(17,26),(16,17),(15,24),(14,28),(13,28),(12,27),(11,26),(10,11),(9,24),(8,28),(7,28),(6,27),(5,8),(4,5),(3,6),(2,10),(1,10),(0,9)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s387
-lemma t457 : SubRefuteFrom 44711451200 (inpA 3698) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s434
-lemma t458 : SubRefuteFrom 151031808 (inpA 3696) 3 := transportA [(20,27),(19,24),(15,24),(12,27),(2,24),(1,27)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
-lemma t459 : SubRefuteFrom 553783296 (inpA 3696) 3 := transportA [(20,29),(19,24),(17,24),(12,29),(2,24),(1,29)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
+lemma o480_3s_6 : (((o480_3k).drop 9).take 1).all (f480 11) = true := expand_refute 50478382063 13970200938 36508181125 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820820820820820820820820820820820 8 (((o480_3k).drop 9).take 1) (by decide +kernel) o480_3s_6s
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q460 : RootFree 62159818752 (inpA 3696) 6 [] := prove_rootFreeS (target := 10334769152) (ngoal := 51825049600) (m60 := 34359738367) (guard := 2080) (binit := 2210) (lanes := [(151031808,4),(553783296,4)]) (by decide +kernel) (bc t458 (bc t459 ball_nil)) (by decide +kernel)
-lemma s461 : SubRefuteFrom 62159818752 (inpA 3696) 6 := subRefuteFrom_of_rootFree q460
-lemma t462 : SubRefuteFrom 62159818752 (inpA 3698) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s461
-lemma t463 : SubRefuteFrom 419534400 (inpA 3698) 5 := transportA [(27,28),(24,27),(21,24),(19,28),(18,27),(16,28),(15,27),(12,24),(10,24),(9,24),(7,28),(6,27),(3,6),(1,10),(0,9)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s270
+lemma o480_3s_7 : (((o480_3k).drop 10).take 2).all (f480 11) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q464 : RootFree 62159822400 (inpA 3698) 8 [] := prove_rootFreeS (target := 10334772288) (ngoal := 51825050112) (m60 := 0xffffffffffffffff) (guard := 133152) (binit := 141408) (lanes := [(44711451200,8),(62159818752,7),(419534400,6)]) (by decide +kernel) (bc t457 (bc t462 (bc t463 ball_nil))) (by decide +kernel)
-lemma s465 : SubRefuteFrom 62159822400 (inpA 3698) 8 := subRefuteFrom_of_rootFree q464
-lemma t466 : SubRefuteFrom 62159822400 (inpA 3955) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s465
-lemma t467 : SubRefuteFrom 64424759100 (inpA 3955) 8 := transportA [(30,32),(27,29),(24,28),(14,29),(12,14),(8,28),(6,8),(5,27),(4,24),(3,12),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s465
-lemma t468 : SubRefuteFrom 889409589 (inpA 3955) 7 := transportA [(28,29),(26,29),(24,28),(23,24),(21,26),(19,29),(18,28),(17,28),(16,29),(15,29),(14,24),(13,24),(12,26),(11,26),(9,24),(7,28),(6,29),(5,11),(4,9),(2,7),(0,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s375
-lemma t469 : SubRefuteFrom 62159818752 (inpA 3697) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s461
+lemma o480_3s_8 : (((o480_3k).drop 12).take 3).all (f480 11) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q470 : RootFree 62159818809 (inpA 3697) 7 [] := prove_rootFreeS (target := 10334769192) (ngoal := 51825049617) (m60 := 0x7fffffffffffffff) (guard := 32) (binit := 32) (lanes := [(62159818752,7)]) (by decide +kernel) (bc t469 ball_nil) (by decide +kernel)
-lemma s471 : SubRefuteFrom 62159818809 (inpA 3697) 7 := subRefuteFrom_of_rootFree q470
-lemma t472 : SubRefuteFrom 62159818809 (inpA 3955) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s471
-lemma t473 : SubRefuteFrom 604127268 (inpA 3889) 4 := transportA [(30,33),(29,33),(26,30),(18,21),(17,21),(14,18),(6,9),(5,9),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s276
-lemma t474 : SubRefuteFrom 12884951052 (inpA 3889) 4 := transportA [(32,33),(30,33),(18,21),(15,21),(14,18),(6,9),(3,9),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s276
+lemma o480_3s_9 : (((o480_3k).drop 15).take 1).all (f480 11) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q475 : RootFree 61069295616 (inpA 3632) 3 [] := prove_rootFreeS (target := 9261023232) (ngoal := 51808272384) (m60 := 262143) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
-lemma s476 : SubRefuteFrom 61069295616 (inpA 3632) 3 := subRefuteFrom_of_rootFree q475
-lemma t477 : SubRefuteFrom 61069295616 (inpA 3889) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s476
+lemma o480_3s_10 : (((o480_3k).drop 16).take 3).all (f480 11) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q478 : RootFree 65431388220 (inpA 3889) 7 [] := prove_rootFreeS (target := 13623115816) (ngoal := 51808272404) (m60 := 0xffffffffffffffff) (guard := 133152) (binit := 145570) (lanes := [(604127268,5),(12884951052,5),(61069295616,4)]) (by decide +kernel) (bc t473 (bc t474 (bc t477 ball_nil))) (by decide +kernel)
-lemma s479 : SubRefuteFrom 65431388220 (inpA 3889) 7 := subRefuteFrom_of_rootFree q478
-lemma t480 : SubRefuteFrom 65431388220 (inpA 3955) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s479
+lemma o480_3s_11 : ((o480_3k).drop 19).all (f480 11) = true := by decide +kernel
+lemma o480_3s : (o480_3k).all (f480 11) = true := all_first (o480_3k) (f480 11) 1 o480_3s_0 (all_next (o480_3k) (f480 11) 1 2 o480_3s_1 (all_next (o480_3k) (f480 11) 3 2 o480_3s_2 (all_next (o480_3k) (f480 11) 5 1 o480_3s_3 (all_next (o480_3k) (f480 11) 6 1 o480_3s_4 (all_next (o480_3k) (f480 11) 7 2 o480_3s_5 (all_next (o480_3k) (f480 11) 9 1 o480_3s_6 (all_next (o480_3k) (f480 11) 10 2 o480_3s_7 (all_next (o480_3k) (f480 11) 12 3 o480_3s_8 (all_next (o480_3k) (f480 11) 15 1 o480_3s_9 (all_next (o480_3k) (f480 11) 16 3 o480_3s_10 o480_3s_11))))))))))
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q481 : RootFree 66521915261 (inpA 3955) 11 [] := prove_rootFreeS (target := 14696865128) (ngoal := 51825050133) (m60 := 0x3ffffffffffffffffffffffffffffffffffffff) (guard := 0x20820820820) (binit := 0x238e38a28a0) (lanes := [(49073544045,11),(486659933,9),(62159822400,9),(64424759100,9),(889409589,8),(62159818809,8),(65431388220,8)]) (by decide +kernel) (bc t455 (bc t456 (bc t466 (bc t467 (bc t468 (bc t472 (bc t480 ball_nil))))))) (by decide +kernel)
-lemma s482 : SubRefuteFrom 66521915261 (inpA 3955) 11 := subRefuteFrom_of_rootFree q481
-lemma t483 : SubRefuteFrom 66521915261 (inpA 4091) 11 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s482
+lemma o480_3 : ((r480).drop 3).all (f480 12) = true := expand_refute 50478382063 13970200938 36508181125 0x3ffffffffffffffffffffffffffffffffffffff 0x20820820820820820820820820820820820820820820820 9 ((r480).drop 3) (by decide +kernel) o480_3s
+lemma o480 : (r480).all (f480 12) = true := all_first (r480) (f480 12) 1 o480_0 (all_next (r480) (f480 12) 1 1 o480_1 (all_next (r480) (f480 12) 2 1 o480_2 o480_3))
+lemma q480 : RootFree 50478382063 (inpA 3047) 12 [4363141380, 1090785345] := prove_rootFreeS c480 (bc t274 (bc t330 (bc t385 (bc t386 (bc t424 (bc t444 (bc t445 (bc t446 (bc t447 (bc t448 (bc t449 (bc t450 (bc t451 (bc t452 (bc t453 (bc t458 (bc t459 (bc t463 (bc t467 (bc t468 (bc t469 (bc t470 (bc t471 (bc t472 (bc t473 (bc t474 (bc t475 (bc t476 (bc t477 (bc t478 (bc t479 ball_nil))))))))))))))))))))))))))))))) o480
+lemma q481 : RootFree 50478382063 (inpA 3047) 12 [1090785345] := rootFree_split 4363141380 (by decide +kernel) q191 q480
+lemma q482 : RootFree 50478382063 (inpA 3047) 12 [] := rootFree_split 1090785345 (by decide +kernel) q143 q481
+lemma s483 : SubRefuteFrom 50478382063 (inpA 3047) 12 := subRefuteFrom_of_rootFree q482
+lemma t484 : SubRefuteFrom 50478382063 (inpA 4071) 12 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s483
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q484 : RootFree 68719476735 (inpA 4091) 13 [2181570690, 1056964608, 4032, 63, 16515072] := prove_rootFreeS (target := 14708399466) (ngoal := 54011077269) (m60 := 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff) (guard := 32) (binit := 33) (lanes := [(66521915261,12)]) (by decide +kernel) (bc t483 ball_nil) (by decide +kernel)
-lemma q485 : RootFree 68719476735 (inpA 4091) 13 [1056964608, 4032, 63, 16515072] := rootFree_split 2181570690 (by decide +kernel) q430 q484
-lemma q486 : RootFree 68719476735 (inpA 4091) 13 [4032, 63, 16515072] := rootFree_split 1056964608 (by decide +kernel) q406 q485
-lemma q487 : RootFree 68719476735 (inpA 4091) 13 [63, 16515072] := rootFree_split 4032 (by decide +kernel) q405 q486
-lemma q488 : RootFree 68719476735 (inpA 4091) 13 [16515072] := rootFree_split 63 (by decide +kernel) q404 q487
-lemma t489 : SubRefuteFrom 51254397935 (inpA 4067) 10 := transportA [(23,29),(21,27),(20,26),(19,25),(18,24)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s317
-lemma t490 : SubRefuteFrom 49073359725 (inpA 3939) 8 := transportA [(23,29),(21,27),(20,26),(18,24)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s289
-lemma t491 : SubRefuteFrom 40349204517 (inpA 3425) 5 := transportA [(32,35),(29,35),(26,32),(24,30),(21,26),(20,29),(19,24),(15,35),(14,32),(13,30),(5,32),(3,32),(2,35),(1,30),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s221
-lemma t492 : SubRefuteFrom 56706990132 (inpA 3425) 4 := transportA [(33,34),(32,34),(31,34),(26,28),(23,29),(21,26),(19,28),(7,9),(5,11),(4,9),(2,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s238
+lemma q485 : RootFree 67662512127 (inpA 4071) 13 [17452565520] := prove_rootFreeS (target := 13970201962) (ngoal := 53692310165) (m60 := 0x1ffffffffffffffffffffffffffffffffffffffffffffffffffffffff) (guard := 32) (binit := 32) (lanes := [(50478382063,13)]) (by decide +kernel) (bc t484 ball_nil) (by decide +kernel)
+lemma q486 : RootFree 67662512127 (inpA 4071) 13 [] := rootFree_split 17452565520 (by decide +kernel) q130 q485
+lemma s487 : SubRefuteFrom 67662512127 (inpA 4071) 13 := subRefuteFrom_of_rootFree q486
+lemma t488 : SubRefuteFrom 67662512127 (inpA 4087) 13 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s487
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q493 : RootFree 57797509173 (inpA 3425) 6 [] := prove_rootFreeS (target := 5972688928) (ngoal := 51824820245) (m60 := 34359738367) (guard := 2080) (binit := 2144) (lanes := [(40349204517,6),(56706990132,5)]) (by decide +kernel) (bc t491 (bc t492 ball_nil)) (by decide +kernel)
-lemma s494 : SubRefuteFrom 57797509173 (inpA 3425) 6 := subRefuteFrom_of_rootFree q493
-lemma t495 : SubRefuteFrom 57797509173 (inpA 3939) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s494
-lemma t496 : SubRefuteFrom 469763868 (inpA 3939) 5 := transportA [(26,28),(21,26),(20,27),(19,28),(14,15),(13,15),(10,15),(9,14),(8,13),(4,10),(3,8),(2,9),(1,10)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s221
-lemma t497 : SubRefuteFrom 61069069824 (inpA 3939) 5 := transportA [(29,35),(28,33),(27,34),(21,29),(20,27),(19,28),(15,35),(14,33),(13,34),(9,10),(3,11),(2,9),(1,10)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s221
+lemma q489 : RootFree 68719476735 (inpA 4087) 13 [] := prove_rootFreeS (target := 14708399466) (ngoal := 54011077269) (m60 := 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff) (guard := 32) (binit := 31) (lanes := [(67662512127,14)]) (by decide +kernel) (bc t488 ball_nil) (by decide +kernel)
+lemma t490 : SubRefuteFrom 49164 (inpA 2851) 3 := transportA [(18,21),(15,21),(14,18),(6,9),(3,9),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193
+lemma t491 : SubRefuteFrom 147492 (inpA 2851) 3 := transportA [(18,21),(17,21),(14,18),(6,9),(5,9),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q498 : RootFree 66521665405 (inpA 3939) 9 [] := prove_rootFreeS (target := 14696844648) (ngoal := 51824820757) (m60 := 0xffffffffffffffffffffffff) (guard := 8521760) (binit := 9320608) (lanes := [(49073359725,9),(57797509173,7),(469763868,6),(61069069824,6)]) (by decide +kernel) (bc t490 (bc t495 (bc t496 (bc t497 ball_nil)))) (by decide +kernel)
-lemma s499 : SubRefuteFrom 66521665405 (inpA 3939) 9 := subRefuteFrom_of_rootFree q498
-lemma t500 : SubRefuteFrom 66521665405 (inpA 4067) 9 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s499
-lemma t501 : SubRefuteFrom 436209306 (inpA 1731) 5 := transportA [(27,28),(25,28),(21,27),(19,25),(18,28),(6,10),(0,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s270
-lemma t502 : SubRefuteFrom 150995520 (inpA 1731) 3 := transportA [(20,27),(19,24),(2,9),(1,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
+lemma q492 : RootFree 47244823340 (inpA 2851) 7 [] := prove_rootFreeS (target := 12884920616) (ngoal := 34359902724) (m60 := 34359738367) (guard := 2080) (binit := 2275) (lanes := [(49164,4),(147492,4)]) (by decide +kernel) (bc t490 (bc t491 ball_nil)) (by decide +kernel)
+lemma s493 : SubRefuteFrom 47244823340 (inpA 2851) 7 := subRefuteFrom_of_rootFree q492
+lemma t494 : SubRefuteFrom 47244823340 (inpA 2995) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s493
+lemma t495 : SubRefuteFrom 24582 (inpA 913) 3 := transportA [(14,21),(13,18),(2,9),(1,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193
+lemma t496 : SubRefuteFrom 49164 (inpA 913) 3 := transportA [(18,21),(15,21),(14,18),(6,9),(3,9),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q503 : RootFree 452986587 (inpA 1731) 6 [] := prove_rootFreeS (target := 134218826) (ngoal := 318767761) (m60 := 34359738367) (guard := 2080) (binit := 2208) (lanes := [(436209306,6),(150995520,4)]) (by decide +kernel) (bc t501 (bc t502 ball_nil)) (by decide +kernel)
-lemma s504 : SubRefuteFrom 452986587 (inpA 1731) 6 := subRefuteFrom_of_rootFree q503
-lemma t505 : SubRefuteFrom 452986587 (inpA 1763) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s504
-lemma t506 : SubRefuteFrom 29444015808 (inpA 1763) 6 := transportA [(34,35),(31,35),(30,33),(28,29),(25,29),(24,25),(17,28),(16,25),(15,24),(12,27),(10,17),(9,16),(7,15),(6,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s461
-lemma t507 : SubRefuteFrom 184550091 (inpA 1763) 5 := transportA [(21,27),(19,25),(18,24)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s270
-lemma t508 : SubRefuteFrom 436209306 (inpA 1763) 5 := transportA [(27,28),(25,28),(21,27),(19,25),(18,28),(6,10),(0,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s270
-lemma t509 : SubRefuteFrom 27262977600 (inpA 1763) 5 := transportA [(30,33),(28,30),(27,33),(24,34),(17,24),(15,28),(12,27),(11,30),(10,34),(9,34),(6,33),(5,6),(3,10),(0,9)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s448
+lemma q497 : RootFree 234938382 (inpA 913) 5 [] := prove_rootFreeS (target := 201342986) (ngoal := 33595396) (m60 := 1048575) (guard := 2080) (binit := 2145) (lanes := [(24582,4),(49164,4)]) (by decide +kernel) (bc t495 (bc t496 ball_nil)) (by decide +kernel)
+lemma s498 : SubRefuteFrom 234938382 (inpA 913) 5 := subRefuteFrom_of_rootFree q497
+lemma t499 : SubRefuteFrom 234938382 (inpA 2995) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s498
+lemma t500 : SubRefuteFrom 637689894 (inpA 2995) 5 := transportA [(27,29),(15,17),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s498
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q510 : RootFree 419432000 (inpA 1602) 3 [] := prove_rootFreeS (target := 134218816) (ngoal := 285213184) (m60 := 511) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
-lemma s511 : SubRefuteFrom 419432000 (inpA 1602) 3 := subRefuteFrom_of_rootFree q510
-lemma t512 : SubRefuteFrom 419432000 (inpA 1763) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s511
+lemma q501 : RootFree 45801971712 (inpA 2736) 3 [] := prove_rootFreeS (target := 9261023232) (ngoal := 36540948480) (m60 := 262143) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
+lemma s502 : SubRefuteFrom 45801971712 (inpA 2736) 3 := subRefuteFrom_of_rootFree q501
+lemma t503 : SubRefuteFrom 45801971712 (inpA 2995) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s502
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q513 : RootFree 29444015835 (inpA 1763) 8 [] := prove_rootFreeS (target := 9797895242) (ngoal := 19646120593) (m60 := 0x7fffffffffffffff) (guard := 34905131040) (binit := 39234185313) (lanes := [(452986587,7),(29444015808,7),(184550091,6),(436209306,6),(27262977600,6),(419432000,4)]) (by decide +kernel) (bc t505 (bc t506 (bc t507 (bc t508 (bc t509 (bc t512 ball_nil)))))) (by decide +kernel)
-lemma s514 : SubRefuteFrom 29444015835 (inpA 1763) 8 := subRefuteFrom_of_rootFree q513
-lemma t515 : SubRefuteFrom 29444015835 (inpA 4067) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s514
-lemma t516 : SubRefuteFrom 42530242599 (inpA 3553) 7 := transportA [(23,29),(20,26),(19,25),(18,24)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s297
-lemma t517 : SubRefuteFrom 57797509173 (inpA 3553) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s494
-lemma t518 : SubRefuteFrom 58888028214 (inpA 3553) 6 := transportA [(30,31),(26,29),(24,25),(5,32),(4,34),(2,35),(1,31),(0,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s494
+lemma q504 : RootFree 50164067246 (inpA 2995) 9 [] := prove_rootFreeS (target := 13623118122) (ngoal := 36540949124) (m60 := 0x7ffffffffffffffffffffffff) (guard := 8521760) (binit := 9844961) (lanes := [(47244823340,8),(234938382,6),(637689894,6),(45801971712,4)]) (by decide +kernel) (bc t494 (bc t499 (bc t500 (bc t503 ball_nil)))) (by decide +kernel)
+lemma s505 : SubRefuteFrom 50164067246 (inpA 2995) 9 := subRefuteFrom_of_rootFree q504
+lemma t506 : SubRefuteFrom 50164067246 (inpA 3059) 9 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s505
+lemma t507 : SubRefuteFrom 44711451200 (inpA 2930) 7 := transportA [(30,32),(27,29),(24,29),(14,27),(12,27),(8,24),(6,24),(5,29),(3,27),(2,24)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s493
+lemma t508 : SubRefuteFrom 218157056 (inpA 2930) 4 := transportA [(26,27),(24,26),(23,24),(21,27),(18,26),(15,26),(14,24),(12,27),(11,26),(9,24),(6,27)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
+lemma t509 : SubRefuteFrom 620908544 (inpA 2930) 4 := transportA [(26,29),(24,26),(23,24),(21,29),(18,26),(17,26),(14,24),(12,29),(11,26),(9,24),(6,29)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s196
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q519 : RootFree 59978547255 (inpA 3553) 8 [] := prove_rootFreeS (target := 5972688930) (ngoal := 54005858325) (m60 := 0x3fffffffffffff) (guard := 133152) (binit := 137312) (lanes := [(42530242599,8),(57797509173,7),(58888028214,7)]) (by decide +kernel) (bc t516 (bc t517 (bc t518 ball_nil))) (by decide +kernel)
-lemma s520 : SubRefuteFrom 59978547255 (inpA 3553) 8 := subRefuteFrom_of_rootFree q519
-lemma t521 : SubRefuteFrom 59978547255 (inpA 4067) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s520
-lemma t522 : SubRefuteFrom 503318430 (inpA 4067) 7 := transportA [(31,35),(30,32),(28,35),(27,32),(26,31),(25,30),(23,27),(20,26),(19,25),(18,28),(10,23),(9,20),(8,19),(7,18),(4,5),(3,4),(0,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s297
-lemma t523 : SubRefuteFrom 46892321472 (inpA 3810) 6 := transportA [(23,29),(21,27),(19,25),(18,24)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s266
-lemma t524 : SubRefuteFrom 27262977600 (inpA 3810) 5 := transportA [(30,33),(28,30),(27,33),(24,34),(17,24),(15,28),(12,27),(11,30),(10,34),(9,34),(6,33),(5,6),(3,10),(0,9)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s448
+lemma q510 : RootFree 48318569280 (inpA 2914) 4 [] := prove_rootFreeS (target := 13958666560) (ngoal := 34359902720) (m60 := 4294967295) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
+lemma s511 : SubRefuteFrom 48318569280 (inpA 2914) 4 := subRefuteFrom_of_rootFree q510
+lemma t512 : SubRefuteFrom 48318569280 (inpA 2930) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s511
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q525 : RootFree 64340627136 (inpA 3810) 7 [] := prove_rootFreeS (target := 10334768192) (ngoal := 54005858944) (m60 := 0xffffffffffffff) (guard := 2080) (binit := 2144) (lanes := [(46892321472,7),(27262977600,6)]) (by decide +kernel) (bc t523 (bc t524 ball_nil)) (by decide +kernel)
-lemma s526 : SubRefuteFrom 64340627136 (inpA 3810) 7 := subRefuteFrom_of_rootFree q525
-lemma t527 : SubRefuteFrom 64340627136 (inpA 4067) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s526
-lemma t528 : SubRefuteFrom 61069069824 (inpA 4002) 5 := transportA [(29,35),(28,33),(27,34),(21,29),(20,27),(19,28),(15,35),(14,33),(13,34),(9,10),(3,11),(2,9),(1,10)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s221
-lemma t529 : SubRefuteFrom 469763840 (inpA 4002) 4 := transportA [(26,28),(23,26),(20,27),(19,28),(8,10),(5,8),(2,9),(1,10)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
-lemma t530 : SubRefuteFrom 45801802368 (inpA 4002) 4 := transportA [(23,29),(21,27),(19,25)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s238
+lemma q513 : RootFree 49073544000 (inpA 2930) 8 [] := prove_rootFreeS (target := 14696864064) (ngoal := 34376679936) (m60 := 0x7fffffffffffff) (guard := 8521760) (binit := 9320672) (lanes := [(44711451200,8),(218157056,5),(620908544,5),(48318569280,5)]) (by decide +kernel) (bc t507 (bc t508 (bc t509 (bc t512 ball_nil)))) (by decide +kernel)
+lemma s514 : SubRefuteFrom 49073544000 (inpA 2930) 8 := subRefuteFrom_of_rootFree q513
+lemma t515 : SubRefuteFrom 49073544000 (inpA 3059) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s514
+lemma t516 : SubRefuteFrom 44023585385 (inpA 3059) 7 := transportA [(30,32),(12,14),(6,8),(0,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s493
+lemma t517 : SubRefuteFrom 47244823340 (inpA 3059) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s493
+lemma t518 : SubRefuteFrom 12291 (inpA 721) 3 := transportA [(18,21),(13,21),(12,18),(6,9),(1,9),(0,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193
+lemma t519 : SubRefuteFrom 36873 (inpA 721) 3 := transportA [(18,21),(15,21),(12,18),(6,9),(3,9),(0,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193
+lemma t520 : SubRefuteFrom 151031808 (inpA 721) 3 := transportA [(21,27),(18,24),(15,24),(12,27),(9,24),(6,27)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q531 : RootFree 67612184448 (inpA 4002) 7 [] := prove_rootFreeS (target := 13623102720) (ngoal := 53989081728) (m60 := 0xffffffffffffff) (guard := 133152) (binit := 141473) (lanes := [(61069069824,6),(469763840,5),(45801802368,5)]) (by decide +kernel) (bc t528 (bc t529 (bc t530 ball_nil))) (by decide +kernel)
-lemma s532 : SubRefuteFrom 67612184448 (inpA 4002) 7 := subRefuteFrom_of_rootFree q531
-lemma t533 : SubRefuteFrom 67612184448 (inpA 4067) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s532
+lemma q521 : RootFree 184594443 (inpA 721) 6 [] := prove_rootFreeS (target := 134221834) (ngoal := 50372609) (m60 := 1048575) (guard := 133152) (binit := 141474) (lanes := [(12291,4),(36873,4),(151031808,4)]) (by decide +kernel) (bc t518 (bc t519 (bc t520 ball_nil))) (by decide +kernel)
+lemma s522 : SubRefuteFrom 184594443 (inpA 721) 6 := subRefuteFrom_of_rootFree q521
+lemma t523 : SubRefuteFrom 184594443 (inpA 3059) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s522
+lemma t524 : SubRefuteFrom 218157069 (inpA 3059) 6 := transportA [(24,27),(23,24),(21,26),(18,27),(17,24),(15,27),(14,17),(12,26),(11,26),(9,24),(6,27),(3,11),(2,9),(0,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s201
+lemma t525 : SubRefuteFrom 587345955 (inpA 3059) 6 := transportA [(27,29),(15,17),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s522
+lemma t526 : SubRefuteFrom 620908581 (inpA 3059) 6 := transportA [(23,29),(21,26),(18,24),(17,24),(15,29),(14,15),(12,26),(11,26),(9,24),(6,29),(5,11),(2,9),(0,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s201
+lemma t527 : SubRefuteFrom 151031808 (inpA 2770) 3 := transportA [(21,27),(18,24),(15,24),(12,27),(9,24),(6,27)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193
+lemma t528 : SubRefuteFrom 553783296 (inpA 2770) 3 := transportA [(21,29),(18,24),(17,24),(12,29),(9,24),(6,29)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q534 : RootFree 68702703615 (inpA 4067) 11 [] := prove_rootFreeS (target := 14696844650) (ngoal := 54005858965) (m60 := 0x7fffffffffffffffffffffffffffffffffff) (guard := 0x20820820820) (binit := 0x238e38a2860) (lanes := [(51254397935,11),(66521665405,10),(29444015835,9),(59978547255,9),(503318430,8),(64340627136,8),(67612184448,8)]) (by decide +kernel) (bc t489 (bc t500 (bc t515 (bc t521 (bc t522 (bc t527 (bc t533 ball_nil))))))) (by decide +kernel)
-lemma t535 : SubRefuteFrom 26843547200 (inpA 851) 4 := transportA [(22,34),(21,33),(20,30),(6,8)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s41
-lemma t536 : SubRefuteFrom 30064772864 (inpA 851) 4 := transportA [(22,34),(21,33),(20,32)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s41
-lemma t537 : SubRefuteFrom 22900899861 (inpA 851) 4 := transportA [(33,34),(32,35),(30,33),(28,30),(26,34),(24,32),(23,30),(22,34),(21,32),(16,17),(15,16),(4,17),(2,16),(0,15)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s6
+lemma q529 : RootFree 721599168 (inpA 2770) 6 [] := prove_rootFreeS (target := 671094848) (ngoal := 50504320) (m60 := 34359738367) (guard := 2080) (binit := 2210) (lanes := [(151031808,4),(553783296,4)]) (by decide +kernel) (bc t527 (bc t528 ball_nil)) (by decide +kernel)
+lemma s530 : SubRefuteFrom 721599168 (inpA 2770) 6 := subRefuteFrom_of_rootFree q529
+lemma t531 : SubRefuteFrom 721599168 (inpA 3059) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s530
+lemma t532 : SubRefuteFrom 46892494848 (inpA 3059) 6 := transportA [(33,35),(27,29),(15,17),(11,33),(9,35),(7,31),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s530
+lemma t533 : SubRefuteFrom 158118 (inpA 3059) 5 := transportA [(26,27),(25,27),(17,27),(15,17),(11,26),(8,25),(7,15),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s498
+lemma t534 : SubRefuteFrom 234938382 (inpA 3059) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s498
+lemma t535 : SubRefuteFrom 637689894 (inpA 3059) 5 := transportA [(27,29),(15,17),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s498
+lemma t536 : SubRefuteFrom 15032442894 (inpA 3059) 5 := transportA [(27,33),(26,32),(25,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s498
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q538 : RootFree 31625054045 (inpA 851) 8 [] := prove_rootFreeS (target := 14159971656) (ngoal := 17465082389) (m60 := 0x7fffffffffffffff) (guard := 133152) (binit := 145635) (lanes := [(26843547200,5),(30064772864,5),(22900899861,5)]) (by decide +kernel) (bc t535 (bc t536 (bc t537 ball_nil))) (by decide +kernel)
-lemma s539 : SubRefuteFrom 31625054045 (inpA 851) 8 := subRefuteFrom_of_rootFree q538
-lemma t540 : SubRefuteFrom 31625054045 (inpA 2899) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s539
-lemma t541 : SubRefuteFrom 57797509173 (inpA 2899) 7 := transportA [(32,33),(29,30),(28,34),(26,32),(24,35),(23,30),(22,34),(21,32),(18,35),(12,17),(5,17),(4,16),(2,15),(0,12)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s27
-lemma t542 : SubRefuteFrom 62159588928 (inpA 2899) 7 := transportA [(29,30),(28,34),(27,33),(24,35),(23,30),(22,34),(21,33),(18,35),(6,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s73
-lemma t543 : SubRefuteFrom 64424513340 (inpA 2899) 7 := transportA [(34,35),(33,35),(32,34),(30,34),(23,32),(22,34),(21,33),(18,35),(11,23),(8,23),(6,11),(5,22),(4,21),(3,18),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s73
+lemma q537 : RootFree 51254590447 (inpA 3059) 11 [] := prove_rootFreeS (target := 14696864106) (ngoal := 36557726341) (m60 := 0x3ffffffffffffffffffffffffffffffffffffff) (guard := 0x820820820820820820820) (binit := 0x9659659249249248e38a1) (lanes := [(50164067246,10),(49073544000,9),(44023585385,8),(47244823340,8),(184594443,7),(218157069,7),(587345955,7),(620908581,7),(721599168,7),(46892494848,7),(158118,6),(234938382,6),(637689894,6),(15032442894,6)]) (by decide +kernel) (bc t506 (bc t515 (bc t516 (bc t517 (bc t523 (bc t524 (bc t525 (bc t526 (bc t531 (bc t532 (bc t533 (bc t534 (bc t535 (bc t536 ball_nil)))))))))))))) (by decide +kernel)
+lemma s538 : SubRefuteFrom 51254590447 (inpA 3059) 11 := subRefuteFrom_of_rootFree q537
+lemma t539 : SubRefuteFrom 51254590447 (inpA 4091) 11 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s538
+lemma t540 : SubRefuteFrom 49073544000 (inpA 2931) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s514
+lemma t541 : SubRefuteFrom 44023585385 (inpA 2931) 7 := transportA [(30,32),(12,14),(6,8),(0,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s493
+lemma t542 : SubRefuteFrom 47244823340 (inpA 2931) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s493
+lemma t543 : SubRefuteFrom 218157069 (inpA 2931) 6 := transportA [(24,27),(23,24),(21,26),(18,27),(17,24),(15,27),(14,17),(12,26),(11,26),(9,24),(6,27),(3,11),(2,9),(0,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s201
+lemma t544 : SubRefuteFrom 620908581 (inpA 2931) 6 := transportA [(23,29),(21,26),(18,24),(17,24),(15,29),(14,15),(12,26),(11,26),(9,24),(6,29),(5,11),(2,9),(0,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s201
+lemma t545 : SubRefuteFrom 170601 (inpA 2931) 5 := transportA [(26,27),(25,26),(17,27),(15,17),(14,26),(13,15),(12,26),(11,25),(9,14),(6,13),(3,5),(2,3),(1,3),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s498
+lemma t546 : SubRefuteFrom 183084 (inpA 2931) 5 := transportA [(26,27),(17,27),(15,17),(13,15),(11,26),(9,25),(8,13),(3,5),(1,3)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s498
+lemma t547 : SubRefuteFrom 44023582761 (inpA 2931) 5 := transportA [(33,35),(30,35),(27,33),(26,30),(25,35),(14,17),(13,17),(12,13),(2,5),(1,5),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s498
+lemma t548 : SubRefuteFrom 47244820524 (inpA 2931) 5 := transportA [(33,35),(32,35),(27,33),(26,32),(25,35),(13,17),(1,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s498
+lemma t549 : SubRefuteFrom 553783296 (inpA 2131) 3 := transportA [(21,29),(18,24),(17,24),(12,29),(9,24),(6,29)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q544 : RootFree 66521665405 (inpA 2899) 10 [] := prove_rootFreeS (target := 14696844648) (ngoal := 51824820757) (m60 := 0xffffffffffffffffffffffff) (guard := 8521760) (binit := 9054369) (lanes := [(31625054045,9),(57797509173,8),(62159588928,8),(64424513340,8)]) (by decide +kernel) (bc t540 (bc t541 (bc t542 (bc t543 ball_nil)))) (by decide +kernel)
-lemma t545 : SubRefuteFrom 47244643116 (inpA 2643) 7 := transportA [(33,35),(32,33),(30,33),(23,32),(21,33),(18,35),(11,23),(8,23),(6,11),(5,21),(3,18),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s260
+lemma q550 : RootFree 553785441 (inpA 2131) 5 [] := prove_rootFreeS (target := 536877152) (ngoal := 16908289) (m60 := 32767) (guard := 32) (binit := 33) (lanes := [(553783296,4)]) (by decide +kernel) (bc t549 ball_nil) (by decide +kernel)
+lemma s551 : SubRefuteFrom 553785441 (inpA 2131) 5 := subRefuteFrom_of_rootFree q550
+lemma t552 : SubRefuteFrom 553785441 (inpA 2931) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s551
+lemma t553 : SubRefuteFrom 147492 (inpA 2323) 3 := transportA [(18,21),(17,21),(14,18),(6,9),(5,9),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q546 : RootFree 49073359725 (inpA 2643) 9 [] := prove_rootFreeS (target := 14696843624) (ngoal := 34376516101) (m60 := 0x7fffffffffffff) (guard := 32) (binit := 33) (lanes := [(47244643116,8)]) (by decide +kernel) (bc t545 ball_nil) (by decide +kernel)
-lemma t547 : SubRefuteFrom 49073356845 (inpA 2899) 7 := transportA [(33,35),(32,33),(30,35),(27,29),(24,26),(23,32),(21,30),(20,33),(18,35),(17,27),(15,29),(14,24),(12,26),(11,26),(9,24),(8,27),(6,29),(5,11),(3,9),(2,8),(0,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s341
-lemma t548 : SubRefuteFrom 40349204517 (inpA 2899) 6 := transportA [(32,35),(30,35),(26,29),(24,26),(23,32),(21,30),(18,35),(17,24),(15,29),(12,26),(11,26),(9,24),(6,29),(5,11),(2,9),(0,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s335
-lemma t549 : SubRefuteFrom 35433480225 (inpA 2883) 3 := transportA [(30,35),(20,30),(19,35),(2,5),(1,5),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
-lemma t550 : SubRefuteFrom 38654705700 (inpA 2883) 3 := transportA [(32,35),(20,32),(19,35),(1,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
-lemma t551 : SubRefuteFrom 42949675520 (inpA 2883) 3 := transportA [(33,35),(20,33),(19,35),(9,11),(2,9),(1,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
+lemma q554 : RootFree 604129572 (inpA 2323) 5 [] := prove_rootFreeS (target := 603998496) (ngoal := 131076) (m60 := 4095) (guard := 32) (binit := 33) (lanes := [(147492,4)]) (by decide +kernel) (bc t553 ball_nil) (by decide +kernel)
+lemma s555 : SubRefuteFrom 604129572 (inpA 2323) 5 := subRefuteFrom_of_rootFree q554
+lemma t556 : SubRefuteFrom 604129572 (inpA 2931) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s555
+lemma t557 : SubRefuteFrom 9814708233 (inpA 2931) 5 := transportA [(29,33),(27,33),(17,30),(15,30),(11,33),(6,30),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s551
+lemma t558 : SubRefuteFrom 13086277644 (inpA 2931) 5 := transportA [(29,33),(26,32),(17,26),(15,26),(11,27),(8,26),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s555
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q552 : RootFree 48318385005 (inpA 2883) 6 [] := prove_rootFreeS (target := 13958646120) (ngoal := 34359738885) (m60 := 4294967295) (guard := 133152) (binit := 141474) (lanes := [(35433480225,4),(38654705700,4),(42949675520,4)]) (by decide +kernel) (bc t549 (bc t550 (bc t551 ball_nil))) (by decide +kernel)
-lemma s553 : SubRefuteFrom 48318385005 (inpA 2883) 6 := subRefuteFrom_of_rootFree q552
-lemma t554 : SubRefuteFrom 48318385005 (inpA 2899) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s553
-lemma t555 : SubRefuteFrom 35433482337 (inpA 2899) 4 := transportA [(33,35),(21,30),(18,35),(11,21),(6,18),(5,18),(0,9)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s276
-lemma t556 : SubRefuteFrom 35987130432 (inpA 2899) 4 := transportA [(33,35),(30,35),(29,30),(24,35),(21,30),(18,35),(11,24),(9,24),(6,29)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s276
-lemma t557 : SubRefuteFrom 38654708004 (inpA 2899) 4 := transportA [(33,35),(30,32),(21,32),(18,35),(11,21),(8,18),(6,9),(5,9),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s276
-lemma t558 : SubRefuteFrom 42949675560 (inpA 2899) 4 := transportA [(30,35),(21,33),(18,35),(11,21),(6,11),(5,18),(3,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s276
-lemma t559 : SubRefuteFrom 44023414825 (inpA 2899) 4 := transportA [(33,35),(30,35),(23,33),(20,30),(19,35),(3,5),(2,5),(1,5),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
-lemma t560 : SubRefuteFrom 44023417408 (inpA 2899) 4 := transportA [(30,35),(23,30),(20,33),(19,35),(6,11),(5,6),(2,9),(1,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
-lemma t561 : SubRefuteFrom 44711280640 (inpA 2899) 4 := transportA [(33,35),(30,35),(27,29),(24,29),(23,33),(20,30),(19,35),(5,27),(2,24),(1,29)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
-lemma t562 : SubRefuteFrom 47244640300 (inpA 2899) 4 := transportA [(33,35),(32,35),(23,33),(20,32),(19,35),(3,5),(1,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
-lemma t563 : SubRefuteFrom 47244643072 (inpA 2899) 4 := transportA [(32,35),(23,32),(20,33),(19,35),(8,11),(5,8),(2,9),(1,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
+lemma q559 : RootFree 49073544045 (inpA 2931) 10 [] := prove_rootFreeS (target := 14696864104) (ngoal := 34376679941) (m60 := 0x7ffffffffffffffffffffff) (guard := 0x20820820820820820820) (binit := 0x249249249249238e28a1) (lanes := [(49073544000,9),(44023585385,8),(47244823340,8),(218157069,7),(620908581,7),(170601,6),(183084,6),(44023582761,6),(47244820524,6),(553785441,6),(604129572,6),(9814708233,6),(13086277644,6)]) (by decide +kernel) (bc t540 (bc t541 (bc t542 (bc t543 (bc t544 (bc t545 (bc t546 (bc t547 (bc t548 (bc t552 (bc t556 (bc t557 (bc t558 ball_nil))))))))))))) (by decide +kernel)
+lemma s560 : SubRefuteFrom 49073544045 (inpA 2931) 10 := subRefuteFrom_of_rootFree q559
+lemma t561 : SubRefuteFrom 49073544045 (inpA 3955) 10 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s560
+lemma t562 : SubRefuteFrom 486659933 (inpA 3955) 8 := transportA [(23,28),(21,27),(19,26),(18,24),(17,26),(16,17),(15,24),(14,28),(13,28),(12,27),(11,26),(10,11),(9,24),(8,28),(7,28),(6,27),(5,8),(4,5),(3,6),(2,10),(1,10),(0,9)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s209
+lemma t563 : SubRefuteFrom 44711451200 (inpA 3698) 7 := transportA [(30,32),(27,29),(24,29),(14,27),(12,27),(8,24),(6,24),(5,29),(3,27),(2,24)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s493
+lemma t564 : SubRefuteFrom 62159818752 (inpA 3698) 6 := transportA [(34,35),(30,35),(28,34),(27,29),(25,28),(16,30),(15,17),(13,16),(11,33),(9,35),(7,34),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s530
+lemma t565 : SubRefuteFrom 419534400 (inpA 3698) 5 := transportA [(27,28),(24,27),(21,24),(19,28),(18,27),(16,28),(15,27),(12,24),(10,24),(9,24),(7,28),(6,27),(3,6),(1,10),(0,9)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s205
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q564 : RootFree 49073359725 (inpA 2899) 9 [4363141380] := prove_rootFreeS (target := 14696843624) (ngoal := 34376516101) (m60 := 0x7fffffffffffff) (guard := 0x820820820820820820) (binit := 0x9249249249249228a1) (lanes := [(49073356845,8),(40349204517,7),(48318385005,7),(35433482337,5),(35987130432,5),(38654708004,5),(42949675560,5),(44023414825,5),(44023417408,5),(44711280640,5),(47244640300,5),(47244643072,5)]) (by decide +kernel) (bc t547 (bc t548 (bc t554 (bc t555 (bc t556 (bc t557 (bc t558 (bc t559 (bc t560 (bc t561 (bc t562 (bc t563 ball_nil)))))))))))) (by decide +kernel)
-lemma q565 : RootFree 49073359725 (inpA 2899) 9 [] := rootFree_split 4363141380 (by decide +kernel) q546 q564
-lemma s566 : SubRefuteFrom 49073359725 (inpA 2899) 9 := subRefuteFrom_of_rootFree q565
-lemma t567 : SubRefuteFrom 49073359725 (inpA 3923) 9 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s566
+lemma q566 : RootFree 62159822400 (inpA 3698) 8 [] := prove_rootFreeS (target := 10334772288) (ngoal := 51825050112) (m60 := 0xffffffffffffffff) (guard := 133152) (binit := 141408) (lanes := [(44711451200,8),(62159818752,7),(419534400,6)]) (by decide +kernel) (bc t563 (bc t564 (bc t565 ball_nil))) (by decide +kernel)
+lemma s567 : SubRefuteFrom 62159822400 (inpA 3698) 8 := subRefuteFrom_of_rootFree q566
+lemma t568 : SubRefuteFrom 62159822400 (inpA 3955) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s567
+lemma t569 : SubRefuteFrom 64424759100 (inpA 3955) 8 := transportA [(30,32),(27,29),(24,28),(14,29),(12,14),(8,28),(6,8),(5,27),(4,24),(3,12),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s567
+lemma t570 : SubRefuteFrom 889409589 (inpA 3955) 7 := transportA [(28,29),(26,29),(24,28),(23,24),(21,26),(19,29),(18,28),(17,28),(16,29),(15,29),(14,24),(13,24),(12,26),(11,26),(9,24),(7,28),(6,29),(5,11),(4,9),(2,7),(0,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s438
+lemma t571 : SubRefuteFrom 604127268 (inpA 3889) 4 := transportA [(30,33),(29,33),(26,30),(18,21),(17,21),(14,18),(6,9),(5,9),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s350
+lemma t572 : SubRefuteFrom 12884951052 (inpA 3889) 4 := transportA [(32,33),(30,33),(18,21),(15,21),(14,18),(6,9),(3,9),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s350
+lemma t573 : SubRefuteFrom 61069295616 (inpA 3889) 3 := transportA [(31,34),(25,28),(13,16)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s502
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q568 : RootFree 66521665405 (inpA 3923) 10 [17452565520] := prove_rootFreeS (target := 14696844648) (ngoal := 51824820757) (m60 := 0xffffffffffffffffffffffff) (guard := 32) (binit := 32) (lanes := [(49073359725,10)]) (by decide +kernel) (bc t567 ball_nil) (by decide +kernel)
-lemma q569 : RootFree 66521665405 (inpA 3923) 10 [] := rootFree_split 17452565520 (by decide +kernel) q544 q568
-lemma s570 : SubRefuteFrom 66521665405 (inpA 3923) 10 := subRefuteFrom_of_rootFree q569
-lemma t571 : SubRefuteFrom 66521665405 (inpA 4051) 10 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s570
-lemma t572 : SubRefuteFrom 32212256670 (inpA 4051) 7 := transportA [(34,35),(32,34),(31,34),(30,33),(23,33),(20,32),(19,31),(18,34),(10,23),(9,20),(8,19),(7,18),(4,5),(3,4),(0,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s297
-lemma t573 : SubRefuteFrom 3221225475 (inpA 2257) 3 := transportA [(30,31),(20,30),(19,31),(0,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
-lemma t574 : SubRefuteFrom 35433480225 (inpA 2257) 3 := transportA [(30,35),(20,30),(19,35),(2,5),(1,5),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
-lemma t575 : SubRefuteFrom 35987128320 (inpA 2257) 3 := transportA [(30,35),(24,29),(20,30),(19,35),(2,24),(1,29)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
+lemma q574 : RootFree 65431388220 (inpA 3889) 7 [] := prove_rootFreeS (target := 13623115816) (ngoal := 51808272404) (m60 := 0xffffffffffffffff) (guard := 133152) (binit := 145570) (lanes := [(604127268,5),(12884951052,5),(61069295616,4)]) (by decide +kernel) (bc t571 (bc t572 (bc t573 ball_nil))) (by decide +kernel)
+lemma s575 : SubRefuteFrom 65431388220 (inpA 3889) 7 := subRefuteFrom_of_rootFree q574
+lemma t576 : SubRefuteFrom 65431388220 (inpA 3955) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s575
+lemma t577 : SubRefuteFrom 61203517497 (inpA 3955) 6 := transportA [(34,35),(33,35),(29,34),(27,33),(25,35),(24,30),(15,17),(13,16),(11,33),(9,35),(7,34),(6,30),(5,11),(4,9),(3,7),(0,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s530
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q576 : RootFree 38168166435 (inpA 2257) 6 [] := prove_rootFreeS (target := 1610612770) (ngoal := 36557553665) (m60 := 1048575) (guard := 133152) (binit := 141474) (lanes := [(3221225475,4),(35433480225,4),(35987128320,4)]) (by decide +kernel) (bc t573 (bc t574 (bc t575 ball_nil))) (by decide +kernel)
-lemma s577 : SubRefuteFrom 38168166435 (inpA 2257) 6 := subRefuteFrom_of_rootFree q576
-lemma t578 : SubRefuteFrom 38168166435 (inpA 2259) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s577
+lemma q578 : RootFree 66521915261 (inpA 3955) 11 [] := prove_rootFreeS (target := 14696865128) (ngoal := 51825050133) (m60 := 0x3ffffffffffffffffffffffffffffffffffffff) (guard := 0x20820820820) (binit := 0x248e38a28a0) (lanes := [(49073544045,11),(486659933,9),(62159822400,9),(64424759100,9),(889409589,8),(65431388220,8),(61203517497,7)]) (by decide +kernel) (bc t561 (bc t562 (bc t568 (bc t569 (bc t570 (bc t576 (bc t577 ball_nil))))))) (by decide +kernel)
+lemma s579 : SubRefuteFrom 66521915261 (inpA 3955) 11 := subRefuteFrom_of_rootFree q578
+lemma t580 : SubRefuteFrom 66521915261 (inpA 4091) 11 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s579
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q579 : RootFree 38168168675 (inpA 2259) 7 [] := prove_rootFreeS (target := 1610614882) (ngoal := 36557553793) (m60 := 68719476735) (guard := 32) (binit := 32) (lanes := [(38168166435,7)]) (by decide +kernel) (bc t578 ball_nil) (by decide +kernel)
-lemma s580 : SubRefuteFrom 38168168675 (inpA 2259) 7 := subRefuteFrom_of_rootFree q579
-lemma t581 : SubRefuteFrom 38168168675 (inpA 4051) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s580
-lemma t582 : SubRefuteFrom 40349204480 (inpA 2513) 4 := transportA [(32,35),(30,35),(26,29),(24,29),(23,32),(20,30),(19,35),(5,26),(2,24),(1,29)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s230
-lemma t583 : SubRefuteFrom 3221225475 (inpA 2513) 3 := transportA [(30,31),(20,30),(19,31),(0,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
-lemma t584 : SubRefuteFrom 6442450950 (inpA 2513) 3 := transportA [(20,32),(19,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
-lemma t585 : SubRefuteFrom 35433480225 (inpA 2513) 3 := transportA [(30,35),(20,30),(19,35),(2,5),(1,5),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
-lemma t586 : SubRefuteFrom 38654705700 (inpA 2513) 3 := transportA [(32,35),(20,32),(19,35),(1,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s218
+lemma q581 : RootFree 68719476735 (inpA 4091) 13 [16515072] := prove_rootFreeS (target := 14708399466) (ngoal := 54011077269) (m60 := 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff) (guard := 2080) (binit := 2145) (lanes := [(51254590447,12),(66521915261,12)]) (by decide +kernel) (bc t539 (bc t580 ball_nil)) (by decide +kernel)
+lemma t582 : SubRefuteFrom 503318430 (inpA 2979) 8 := transportA [(22,28),(21,27),(20,26),(19,25)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s108
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q587 : RootFree 42530242599 (inpA 2513) 7 [] := prove_rootFreeS (target := 5972688930) (ngoal := 36557553669) (m60 := 68719476735) (guard := 545392672) (binit := 596523234) (lanes := [(40349204480,5),(3221225475,4),(6442450950,4),(35433480225,4),(38654705700,4)]) (by decide +kernel) (bc t582 (bc t583 (bc t584 (bc t585 (bc t586 ball_nil))))) (by decide +kernel)
-lemma s588 : SubRefuteFrom 42530242599 (inpA 2513) 7 := subRefuteFrom_of_rootFree q587
-lemma t589 : SubRefuteFrom 42530242599 (inpA 4051) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s588
-lemma t590 : SubRefuteFrom 33806092224 (inpA 4051) 7 := transportA [(30,35),(29,30),(28,34),(27,33),(26,32),(25,31),(24,29),(6,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s532
+lemma q583 : RootFree 67612184510 (inpA 2979) 10 [] := prove_rootFreeS (target := 13623102762) (ngoal := 53989081748) (m60 := 0x7ffffffffffffffffffffffff) (guard := 32) (binit := 33) (lanes := [(503318430,9)]) (by decide +kernel) (bc t582 ball_nil) (by decide +kernel)
+lemma t584 : SubRefuteFrom 32212256670 (inpA 2963) 8 := transportA [(22,34),(21,33),(20,32),(19,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s108
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q591 : RootFree 68702703615 (inpA 4051) 11 [1056964608] := prove_rootFreeS (target := 14696844650) (ngoal := 54005858965) (m60 := 0x7fffffffffffffffffffffffffffffffffff) (guard := 545392672) (binit := 596523232) (lanes := [(66521665405,11),(32212256670,8),(38168168675,8),(42530242599,8),(33806092224,8)]) (by decide +kernel) (bc t571 (bc t572 (bc t581 (bc t589 (bc t590 ball_nil))))) (by decide +kernel)
+lemma q585 : RootFree 67612184510 (inpA 2963) 10 [1056964608] := prove_rootFreeS (target := 13623102762) (ngoal := 53989081748) (m60 := 0x7ffffffffffffffffffffffff) (guard := 32) (binit := 33) (lanes := [(32212256670,9)]) (by decide +kernel) (bc t584 ball_nil) (by decide +kernel)
+lemma t586 : SubRefuteFrom 64424513340 (inpA 2995) 7 := transportA [(17,34),(14,15),(11,32),(10,15),(5,33),(4,14),(2,9)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s493
+lemma t587 : SubRefuteFrom 436209306 (inpA 2995) 6 := transportA [(24,28),(15,28),(13,28),(12,15),(10,15),(9,13),(7,12),(4,9),(1,27),(0,9)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s522
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q592 : RootFree 7516192775 (inpA 481) 3 [] := prove_rootFreeS (target := 5368709122) (ngoal := 2147483653) (m60 := 511) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
-lemma s593 : SubRefuteFrom 7516192775 (inpA 481) 3 := subRefuteFrom_of_rootFree q592
-lemma t594 : SubRefuteFrom 7516192775 (inpA 497) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s593
+lemma q588 : RootFree 56706990132 (inpA 2353) 4 [] := prove_rootFreeS (target := 4898947104) (ngoal := 51808043028) (m60 := 1048575) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
+lemma s589 : SubRefuteFrom 56706990132 (inpA 2353) 4 := subRefuteFrom_of_rootFree q588
+lemma t590 : SubRefuteFrom 56706990132 (inpA 2481) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s589
+lemma t591 : SubRefuteFrom 54525952050 (inpA 2481) 3 := transportA [(33,34),(27,28),(25,35),(17,28),(13,34),(5,17),(4,15),(1,13)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s502
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q595 : RootFree 7633633287 (inpA 497) 5 [] := prove_rootFreeS (target := 5435817986) (ngoal := 2197815301) (m60 := 1048575) (guard := 32) (binit := 33) (lanes := [(7516192775,4)]) (by decide +kernel) (bc t594 ball_nil) (by decide +kernel)
-lemma s596 : SubRefuteFrom 7633633287 (inpA 497) 5 := subRefuteFrom_of_rootFree q595
-lemma t597 : SubRefuteFrom 7633633287 (inpA 2545) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s596
-lemma t598 : SubRefuteFrom 38168166435 (inpA 2545) 5 := transportA [(32,35),(26,29),(24,25),(5,35),(2,35),(1,30),(0,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s596
-lemma t599 : SubRefuteFrom 39728447525 (inpA 2417) 3 := transportA [(31,35),(1,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s593
+lemma q592 : RootFree 58888028214 (inpA 2481) 6 [] := prove_rootFreeS (target := 4898947106) (ngoal := 53989081108) (m60 := 34359738367) (guard := 2080) (binit := 2209) (lanes := [(56706990132,5),(54525952050,4)]) (by decide +kernel) (bc t590 (bc t591 ball_nil)) (by decide +kernel)
+lemma s593 : SubRefuteFrom 58888028214 (inpA 2481) 6 := subRefuteFrom_of_rootFree q592
+lemma t594 : SubRefuteFrom 58888028214 (inpA 2995) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s593
+lemma t595 : SubRefuteFrom 369100182 (inpA 2995) 5 := transportA [(26,28),(25,26),(21,25),(19,28),(18,26),(10,25),(9,25),(8,26),(7,25),(6,26),(4,8),(3,8),(1,26),(0,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s205
+lemma t596 : SubRefuteFrom 469763868 (inpA 2995) 5 := transportA [(26,27),(25,28),(15,28),(14,15),(13,27),(10,15),(9,14),(8,13),(4,27),(3,27),(2,9),(1,3)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s498
+lemma t597 : SubRefuteFrom 23622321558 (inpA 2995) 5 := transportA [(32,34),(31,32),(21,31),(19,34),(18,32),(10,31),(9,31),(8,32),(7,31),(6,32),(4,8),(3,8),(1,32),(0,2)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s205
+lemma t598 : SubRefuteFrom 402654720 (inpA 2706) 3 := transportA [(27,28),(21,27),(18,28),(10,27),(6,27)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s193
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q600 : RootFree 40349204517 (inpA 2417) 5 [] := prove_rootFreeS (target := 5972688928) (ngoal := 34376515589) (m60 := 1048575) (guard := 32) (binit := 33) (lanes := [(39728447525,4)]) (by decide +kernel) (bc t599 ball_nil) (by decide +kernel)
-lemma s601 : SubRefuteFrom 40349204517 (inpA 2417) 5 := subRefuteFrom_of_rootFree q600
-lemma t602 : SubRefuteFrom 40349204517 (inpA 2545) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s601
-lemma t603 : SubRefuteFrom 41439723558 (inpA 2545) 5 := transportA [(30,31),(26,29),(24,25),(5,32),(2,35),(1,31),(0,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s601
+lemma q599 : RootFree 973082240 (inpA 2706) 5 [] := prove_rootFreeS (target := 671091712) (ngoal := 301990528) (m60 := 65535) (guard := 32) (binit := 33) (lanes := [(402654720,4)]) (by decide +kernel) (bc t598 ball_nil) (by decide +kernel)
+lemma s600 : SubRefuteFrom 973082240 (inpA 2706) 5 := subRefuteFrom_of_rootFree q599
+lemma t601 : SubRefuteFrom 973082240 (inpA 2995) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s600
+lemma t602 : SubRefuteFrom 1006636800 (inpA 2995) 5 := transportA [(17,28),(14,27),(11,26),(10,27),(5,27),(2,9)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s555
+lemma t603 : SubRefuteFrom 32212256640 (inpA 2995) 5 := transportA [(33,34),(32,33),(29,32),(28,34),(27,33),(25,31),(8,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s600
+lemma t604 : SubRefuteFrom 56706990132 (inpA 2995) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s589
+lemma t605 : SubRefuteFrom 3640 (inpA 2819) 4 := transportA [(21,30),(11,33),(10,30),(5,21),(4,18),(3,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s350
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q604 : RootFree 42530242599 (inpA 2545) 7 [] := prove_rootFreeS (target := 5972688930) (ngoal := 36557553669) (m60 := 68719476735) (guard := 8521760) (binit := 8788065) (lanes := [(7633633287,6),(38168166435,6),(40349204517,6),(41439723558,6)]) (by decide +kernel) (bc t597 (bc t598 (bc t602 (bc t603 ball_nil)))) (by decide +kernel)
-lemma s605 : SubRefuteFrom 42530242599 (inpA 2545) 7 := subRefuteFrom_of_rootFree q604
-lemma t606 : SubRefuteFrom 42530242599 (inpA 2547) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s605
-lemma t607 : SubRefuteFrom 117440967 (inpA 2515) 5 := transportA [(8,32),(7,31),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s596
+lemma q606 : RootFree 3900 (inpA 2819) 4 [] := prove_rootFreeS (target := 3368) (ngoal := 532) (m60 := 32767) (guard := 32) (binit := 31) (lanes := [(3640,5)]) (by decide +kernel) (bc t605 ball_nil) (by decide +kernel)
+lemma s607 : SubRefuteFrom 3900 (inpA 2819) 4 := subRefuteFrom_of_rootFree q606
+lemma t608 : SubRefuteFrom 3900 (inpA 2995) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s607
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q608 : RootFree 654313959 (inpA 2515) 6 [] := prove_rootFreeS (target := 603982178) (ngoal := 50331781) (m60 := 34359738367) (guard := 32) (binit := 32) (lanes := [(117440967,6)]) (by decide +kernel) (bc t607 ball_nil) (by decide +kernel)
-lemma s609 : SubRefuteFrom 654313959 (inpA 2515) 6 := subRefuteFrom_of_rootFree q608
-lemma t610 : SubRefuteFrom 654313959 (inpA 2547) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s609
-lemma t611 : SubRefuteFrom 40349204517 (inpA 2419) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s601
-lemma t612 : SubRefuteFrom 39728447525 (inpA 2403) 3 := transportA [(31,35),(1,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s593
+lemma q609 : RootFree 67612184510 (inpA 2995) 10 [67645734912, 1056964608] := prove_rootFreeS (target := 13623102762) (ngoal := 53989081748) (m60 := 0x7ffffffffffffffffffffffff) (guard := 0x20820820820820820) (binit := 0x259649249249238e2) (lanes := [(64424513340,8),(436209306,7),(58888028214,7),(369100182,6),(469763868,6),(23622321558,6),(973082240,6),(1006636800,6),(32212256640,6),(56706990132,5),(3900,5)]) (by decide +kernel) (bc t586 (bc t587 (bc t594 (bc t595 (bc t596 (bc t597 (bc t601 (bc t602 (bc t603 (bc t604 (bc t608 ball_nil))))))))))) (by decide +kernel)
+lemma q610 : RootFree 67612184510 (inpA 2995) 10 [1056964608] := rootFree_split 67645734912 (by decide +kernel) q585 q609
+lemma q611 : RootFree 67612184510 (inpA 2995) 10 [] := rootFree_split 1056964608 (by decide +kernel) q583 q610
+lemma s612 : SubRefuteFrom 67612184510 (inpA 2995) 10 := subRefuteFrom_of_rootFree q611
+lemma t613 : SubRefuteFrom 67612184510 (inpA 3059) 10 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s612
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q613 : RootFree 39728449893 (inpA 2403) 4 [] := prove_rootFreeS (target := 5368711520) (ngoal := 34359738373) (m60 := 262143) (guard := 32) (binit := 32) (lanes := [(39728447525,4)]) (by decide +kernel) (bc t612 ball_nil) (by decide +kernel)
-lemma s614 : SubRefuteFrom 39728449893 (inpA 2403) 4 := subRefuteFrom_of_rootFree q613
-lemma t615 : SubRefuteFrom 39728449893 (inpA 2419) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s614
+lemma q614 : RootFree 68702703615 (inpA 3059) 11 [] := prove_rootFreeS (target := 14696844650) (ngoal := 54005858965) (m60 := 0x7fffffffffffffffffffffffffffffffffff) (guard := 32) (binit := 32) (lanes := [(67612184510,11)]) (by decide +kernel) (bc t613 ball_nil) (by decide +kernel)
+lemma t615 : SubRefuteFrom 51254397935 (inpA 4067) 10 := transportA [(23,29),(21,27),(20,26),(19,25),(18,24)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s384
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q616 : RootFree 40349206885 (inpA 2419) 6 [] := prove_rootFreeS (target := 5972691296) (ngoal := 34376515589) (m60 := 4294967295) (guard := 2080) (binit := 2144) (lanes := [(40349204517,6),(39728449893,5)]) (by decide +kernel) (bc t611 (bc t615 ball_nil)) (by decide +kernel)
-lemma s617 : SubRefuteFrom 40349206885 (inpA 2419) 6 := subRefuteFrom_of_rootFree q616
-lemma t618 : SubRefuteFrom 40349206885 (inpA 2547) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s617
-lemma t619 : SubRefuteFrom 37580966115 (inpA 2531) 5 := transportA [(32,35),(31,32),(30,35),(26,29),(24,26),(11,29),(7,26),(6,24),(5,30),(2,35),(1,2),(0,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s601
-lemma t620 : SubRefuteFrom 40802191782 (inpA 2531) 5 := transportA [(30,31),(26,29),(11,29),(8,26),(7,24),(5,32),(2,35),(1,31),(0,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s601
-lemma t621 : SubRefuteFrom 39728449893 (inpA 2531) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s614
-lemma t622 : SubRefuteFrom 455 (inpA 2531) 3 := transportA [(8,32),(7,31),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s593
-lemma t623 : SubRefuteFrom 7516192775 (inpA 2531) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s593
+lemma q616 : RootFree 68702703615 (inpA 4067) 11 [17452565520] := prove_rootFreeS (target := 14696844650) (ngoal := 54005858965) (m60 := 0x7fffffffffffffffffffffffffffffffffff) (guard := 32) (binit := 32) (lanes := [(51254397935,11)]) (by decide +kernel) (bc t615 ball_nil) (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q624 : RootFree 41875933671 (inpA 2531) 6 [] := prove_rootFreeS (target := 5368711522) (ngoal := 36507222149) (m60 := 34359738367) (guard := 545392672) (binit := 579475488) (lanes := [(37580966115,6),(40802191782,6),(39728449893,5),(455,4),(7516192775,4)]) (by decide +kernel) (bc t619 (bc t620 (bc t621 (bc t622 (bc t623 ball_nil))))) (by decide +kernel)
-lemma s625 : SubRefuteFrom 41875933671 (inpA 2531) 6 := subRefuteFrom_of_rootFree q624
-lemma t626 : SubRefuteFrom 41875933671 (inpA 2547) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s625
-lemma t627 : SubRefuteFrom 117440967 (inpA 2547) 5 := transportA [(8,32),(7,31),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s596
-lemma t628 : SubRefuteFrom 37580966115 (inpA 2547) 5 := transportA [(32,35),(31,32),(30,35),(26,29),(24,26),(11,29),(7,26),(6,24),(5,30),(2,35),(1,2),(0,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s601
-lemma t629 : SubRefuteFrom 40802191782 (inpA 2547) 5 := transportA [(30,31),(26,29),(11,29),(8,26),(7,24),(5,32),(2,35),(1,31),(0,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s601
+lemma q617 : RootFree 7516192775 (inpA 481) 3 [] := prove_rootFreeS (target := 5368709122) (ngoal := 2147483653) (m60 := 511) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
+lemma s618 : SubRefuteFrom 7516192775 (inpA 481) 3 := subRefuteFrom_of_rootFree q617
+lemma t619 : SubRefuteFrom 7516192775 (inpA 497) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s618
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q630 : RootFree 42530245095 (inpA 2547) 8 [] := prove_rootFreeS (target := 5972691298) (ngoal := 36557553797) (m60 := 0x7fffffffffffffff) (guard := 0x20820820820) (binit := 0x228a2861860) (lanes := [(42530242599,8),(654313959,7),(40349206885,7),(41875933671,7),(117440967,6),(37580966115,6),(40802191782,6)]) (by decide +kernel) (bc t606 (bc t610 (bc t618 (bc t626 (bc t627 (bc t628 (bc t629 ball_nil))))))) (by decide +kernel)
-lemma s631 : SubRefuteFrom 42530245095 (inpA 2547) 8 := subRefuteFrom_of_rootFree q630
-lemma t632 : SubRefuteFrom 42530245095 (inpA 3571) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s631
-lemma t633 : SubRefuteFrom 40349204517 (inpA 3441) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s601
+lemma q620 : RootFree 7633633287 (inpA 497) 5 [] := prove_rootFreeS (target := 5435817986) (ngoal := 2197815301) (m60 := 1048575) (guard := 32) (binit := 33) (lanes := [(7516192775,4)]) (by decide +kernel) (bc t619 ball_nil) (by decide +kernel)
+lemma s621 : SubRefuteFrom 7633633287 (inpA 497) 5 := subRefuteFrom_of_rootFree q620
+lemma t622 : SubRefuteFrom 7633633287 (inpA 2545) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s621
+lemma t623 : SubRefuteFrom 38168166435 (inpA 2545) 5 := transportA [(32,35),(26,29),(24,25),(5,35),(2,35),(1,30),(0,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s621
+lemma t624 : SubRefuteFrom 39728447525 (inpA 2417) 3 := transportA [(31,35),(1,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s618
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q634 : RootFree 56706990132 (inpA 3377) 4 [] := prove_rootFreeS (target := 4898947104) (ngoal := 51808043028) (m60 := 1048575) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
-lemma s635 : SubRefuteFrom 56706990132 (inpA 3377) 4 := subRefuteFrom_of_rootFree q634
-lemma t636 : SubRefuteFrom 56706990132 (inpA 3441) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s635
+lemma q625 : RootFree 40349204517 (inpA 2417) 5 [] := prove_rootFreeS (target := 5972688928) (ngoal := 34376515589) (m60 := 1048575) (guard := 32) (binit := 33) (lanes := [(39728447525,4)]) (by decide +kernel) (bc t624 ball_nil) (by decide +kernel)
+lemma s626 : SubRefuteFrom 40349204517 (inpA 2417) 5 := subRefuteFrom_of_rootFree q625
+lemma t627 : SubRefuteFrom 40349204517 (inpA 2545) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s626
+lemma t628 : SubRefuteFrom 41439723558 (inpA 2545) 5 := transportA [(30,31),(26,29),(24,25),(5,32),(2,35),(1,31),(0,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s626
+lemma t629 : SubRefuteFrom 7516192775 (inpA 2545) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s618
+lemma t630 : SubRefuteFrom 37580963875 (inpA 2545) 3 := transportA [(32,35),(5,35),(2,35),(1,30),(0,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s618
+lemma t631 : SubRefuteFrom 39728447525 (inpA 2545) 3 := transportA [(31,35),(1,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s618
+lemma t632 : SubRefuteFrom 40802189350 (inpA 2545) 3 := transportA [(32,35),(31,35),(30,32),(5,31),(2,35),(1,32),(0,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s618
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q637 : RootFree 22900899861 (inpA 1393) 3 [] := prove_rootFreeS (target := 5435817984) (ngoal := 17465081877) (m60 := 262143) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
-lemma s638 : SubRefuteFrom 22900899861 (inpA 1393) 3 := subRefuteFrom_of_rootFree q637
-lemma t639 : SubRefuteFrom 22900899861 (inpA 3441) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s638
+lemma q633 : RootFree 42530242599 (inpA 2545) 7 [] := prove_rootFreeS (target := 5972688930) (ngoal := 36557553669) (m60 := 68719476735) (guard := 0x820820820820) (binit := 0x8e38e3861861) (lanes := [(7633633287,6),(38168166435,6),(40349204517,6),(41439723558,6),(7516192775,4),(37580963875,4),(39728447525,4),(40802189350,4)]) (by decide +kernel) (bc t622 (bc t623 (bc t627 (bc t628 (bc t629 (bc t630 (bc t631 (bc t632 ball_nil)))))))) (by decide +kernel)
+lemma s634 : SubRefuteFrom 42530242599 (inpA 2545) 7 := subRefuteFrom_of_rootFree q633
+lemma t635 : SubRefuteFrom 42530242599 (inpA 2547) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s634
+lemma t636 : SubRefuteFrom 117440967 (inpA 2515) 5 := transportA [(8,32),(7,31),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s621
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q640 : RootFree 57797509173 (inpA 3441) 6 [] := prove_rootFreeS (target := 5972688928) (ngoal := 51824820245) (m60 := 34359738367) (guard := 133152) (binit := 141408) (lanes := [(40349204517,6),(56706990132,5),(22900899861,4)]) (by decide +kernel) (bc t633 (bc t636 (bc t639 ball_nil))) (by decide +kernel)
-lemma s641 : SubRefuteFrom 57797509173 (inpA 3441) 6 := subRefuteFrom_of_rootFree q640
-lemma t642 : SubRefuteFrom 57797509173 (inpA 3571) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s641
-lemma t643 : SubRefuteFrom 369100182 (inpA 3571) 5 := transportA [(31,32),(30,31),(28,32),(24,28),(10,31),(8,30),(7,24),(0,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s596
-lemma t644 : SubRefuteFrom 20401095891 (inpA 3571) 5 := transportA [(32,34),(26,30),(25,31),(24,34),(10,26),(7,25),(6,24),(2,4),(0,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s596
-lemma t645 : SubRefuteFrom 23622321558 (inpA 3571) 5 := transportA [(32,34),(31,34),(30,32),(26,32),(25,31),(24,34),(10,26),(8,25),(7,24),(0,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s596
+lemma q637 : RootFree 654313959 (inpA 2515) 6 [] := prove_rootFreeS (target := 603982178) (ngoal := 50331781) (m60 := 34359738367) (guard := 32) (binit := 32) (lanes := [(117440967,6)]) (by decide +kernel) (bc t636 ball_nil) (by decide +kernel)
+lemma s638 : SubRefuteFrom 654313959 (inpA 2515) 6 := subRefuteFrom_of_rootFree q637
+lemma t639 : SubRefuteFrom 654313959 (inpA 2547) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s638
+lemma t640 : SubRefuteFrom 40349204517 (inpA 2419) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s626
+lemma t641 : SubRefuteFrom 39728447525 (inpA 2403) 3 := transportA [(31,35),(1,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s618
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q646 : RootFree 59978550775 (inpA 3571) 9 [] := prove_rootFreeS (target := 5972692322) (ngoal := 54005858453) (m60 := 0xfffffffffffffffffffffffff) (guard := 545392672) (binit := 596523168) (lanes := [(42530245095,9),(57797509173,7),(369100182,6),(20401095891,6),(23622321558,6)]) (by decide +kernel) (bc t632 (bc t642 (bc t643 (bc t644 (bc t645 ball_nil))))) (by decide +kernel)
-lemma s647 : SubRefuteFrom 59978550775 (inpA 3571) 9 := subRefuteFrom_of_rootFree q646
-lemma t648 : SubRefuteFrom 59978550775 (inpA 4083) 9 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s647
-lemma t649 : SubRefuteFrom 721423083 (inpA 2803) 6 := transportA [(26,27),(24,25),(8,9),(5,11),(3,9),(2,9),(1,6),(0,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s609
-lemma t650 : SubRefuteFrom 46892318763 (inpA 2803) 6 := transportA [(33,35),(31,33),(30,31),(29,30),(27,30),(26,29),(24,25),(11,35),(8,33),(7,31),(6,30),(5,33),(3,35),(2,35),(1,30),(0,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s609
+lemma q642 : RootFree 39728449893 (inpA 2403) 4 [] := prove_rootFreeS (target := 5368711520) (ngoal := 34359738373) (m60 := 262143) (guard := 32) (binit := 32) (lanes := [(39728447525,4)]) (by decide +kernel) (bc t641 ball_nil) (by decide +kernel)
+lemma s643 : SubRefuteFrom 39728449893 (inpA 2403) 4 := subRefuteFrom_of_rootFree q642
+lemma t644 : SubRefuteFrom 39728449893 (inpA 2419) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s643
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q651 : RootFree 44711283264 (inpA 2674) 5 [] := prove_rootFreeS (target := 10334767168) (ngoal := 34376516096) (m60 := 262143) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
-lemma s652 : SubRefuteFrom 44711283264 (inpA 2674) 5 := subRefuteFrom_of_rootFree q651
-lemma t653 : SubRefuteFrom 44711283264 (inpA 2802) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s652
-lemma t654 : SubRefuteFrom 11995710144 (inpA 2802) 4 := transportA [(33,35),(31,34),(30,32),(29,33),(28,31),(27,29),(26,30),(25,28),(24,26),(9,27),(7,25),(6,24),(5,27),(4,25),(2,24)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s635
-lemma t655 : SubRefuteFrom 38168168640 (inpA 2802) 4 := transportA [(31,34),(30,32),(25,28),(24,26),(11,29),(7,25),(6,24),(5,29),(4,25),(2,24)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s635
-lemma t656 : SubRefuteFrom 45801802368 (inpA 2802) 4 := transportA [(33,34),(32,33),(31,32),(27,28),(26,27),(25,26),(7,9),(5,11),(4,7),(2,9)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s635
+lemma q645 : RootFree 40349206885 (inpA 2419) 6 [] := prove_rootFreeS (target := 5972691296) (ngoal := 34376515589) (m60 := 4294967295) (guard := 2080) (binit := 2144) (lanes := [(40349204517,6),(39728449893,5)]) (by decide +kernel) (bc t640 (bc t644 ball_nil)) (by decide +kernel)
+lemma s646 : SubRefuteFrom 40349206885 (inpA 2419) 6 := subRefuteFrom_of_rootFree q645
+lemma t647 : SubRefuteFrom 40349206885 (inpA 2547) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s646
+lemma t648 : SubRefuteFrom 37580966115 (inpA 2531) 5 := transportA [(32,35),(31,32),(30,35),(26,29),(24,26),(11,29),(7,26),(6,24),(5,30),(2,35),(1,2),(0,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s626
+lemma t649 : SubRefuteFrom 40802191782 (inpA 2531) 5 := transportA [(30,31),(26,29),(11,29),(8,26),(7,24),(5,32),(2,35),(1,31),(0,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s626
+lemma t650 : SubRefuteFrom 39728449893 (inpA 2531) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s643
+lemma t651 : SubRefuteFrom 455 (inpA 2531) 3 := transportA [(8,32),(7,31),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s618
+lemma t652 : SubRefuteFrom 7516192775 (inpA 2531) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s618
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q657 : RootFree 46892321472 (inpA 2802) 6 [] := prove_rootFreeS (target := 10334767168) (ngoal := 36557554304) (m60 := 68719476735) (guard := 8521760) (binit := 8788064) (lanes := [(44711283264,6),(11995710144,5),(38168168640,5),(45801802368,5)]) (by decide +kernel) (bc t653 (bc t654 (bc t655 (bc t656 ball_nil)))) (by decide +kernel)
-lemma s658 : SubRefuteFrom 46892321472 (inpA 2802) 6 := subRefuteFrom_of_rootFree q657
-lemma t659 : SubRefuteFrom 46892321472 (inpA 2803) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s658
-lemma t660 : SubRefuteFrom 184550091 (inpA 2803) 5 := transportA [(31,32),(30,32),(27,32),(26,27),(24,25),(9,31),(7,30),(6,26),(3,9),(2,9),(1,6),(0,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s596
-lemma t661 : SubRefuteFrom 11811160779 (inpA 2803) 5 := transportA [(33,35),(31,32),(29,30),(26,33),(24,31),(9,29),(7,26),(6,24),(5,6),(3,5),(2,9),(1,2),(0,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s601
-lemma t662 : SubRefuteFrom 37580966115 (inpA 2803) 5 := transportA [(32,35),(31,32),(30,35),(26,29),(24,26),(11,29),(7,26),(6,24),(5,30),(2,35),(1,2),(0,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s601
-lemma t663 : SubRefuteFrom 38168166435 (inpA 2803) 5 := transportA [(32,35),(26,29),(24,25),(5,35),(2,35),(1,30),(0,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s596
-lemma t664 : SubRefuteFrom 44023417449 (inpA 2803) 5 := transportA [(30,33),(11,29),(9,24),(6,27),(5,29),(3,27),(0,24)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s652
-lemma t665 : SubRefuteFrom 44711283264 (inpA 2803) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s652
-lemma t666 : SubRefuteFrom 45801802368 (inpA 2803) 4 := transportA [(33,34),(32,33),(31,32),(27,28),(26,27),(25,26),(7,9),(5,11),(4,7),(2,9)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s635
+lemma q653 : RootFree 41875933671 (inpA 2531) 6 [] := prove_rootFreeS (target := 5368711522) (ngoal := 36507222149) (m60 := 34359738367) (guard := 545392672) (binit := 579475488) (lanes := [(37580966115,6),(40802191782,6),(39728449893,5),(455,4),(7516192775,4)]) (by decide +kernel) (bc t648 (bc t649 (bc t650 (bc t651 (bc t652 ball_nil))))) (by decide +kernel)
+lemma s654 : SubRefuteFrom 41875933671 (inpA 2531) 6 := subRefuteFrom_of_rootFree q653
+lemma t655 : SubRefuteFrom 41875933671 (inpA 2547) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s654
+lemma t656 : SubRefuteFrom 117440967 (inpA 2547) 5 := transportA [(8,32),(7,31),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s621
+lemma t657 : SubRefuteFrom 37580966115 (inpA 2547) 5 := transportA [(32,35),(31,32),(30,35),(26,29),(24,26),(11,29),(7,26),(6,24),(5,30),(2,35),(1,2),(0,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s626
+lemma t658 : SubRefuteFrom 40802191782 (inpA 2547) 5 := transportA [(30,31),(26,29),(11,29),(8,26),(7,24),(5,32),(2,35),(1,31),(0,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s626
+lemma t659 : SubRefuteFrom 39728449893 (inpA 2547) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s643
+lemma t660 : SubRefuteFrom 6442451334 (inpA 2547) 3 := transportA [(8,30),(2,31),(0,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s618
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q667 : RootFree 46892321515 (inpA 2803) 8 [] := prove_rootFreeS (target := 10334767210) (ngoal := 36557554305) (m60 := 0x7fffffffffffffff) (guard := 0x820820820820820) (binit := 0x8e28a28a28a1861) (lanes := [(721423083,7),(46892318763,7),(46892321472,7),(184550091,6),(11811160779,6),(37580966115,6),(38168166435,6),(44023417449,6),(44711283264,6),(45801802368,5)]) (by decide +kernel) (bc t649 (bc t650 (bc t659 (bc t660 (bc t661 (bc t662 (bc t663 (bc t664 (bc t665 (bc t666 ball_nil)))))))))) (by decide +kernel)
-lemma s668 : SubRefuteFrom 46892321515 (inpA 2803) 8 := subRefuteFrom_of_rootFree q667
-lemma t669 : SubRefuteFrom 46892321515 (inpA 4083) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s668
-lemma t670 : SubRefuteFrom 1006636860 (inpA 3891) 6 := transportA [(28,35),(27,32),(24,28),(10,30),(9,24),(8,29),(6,10),(5,10),(4,6),(3,4),(2,28),(0,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s617
-lemma t671 : SubRefuteFrom 65431146240 (inpA 3891) 6 := transportA [(34,35),(33,35),(30,33),(28,32),(27,28),(26,29),(24,35),(11,26),(10,28),(9,34),(8,26),(6,32),(5,10),(2,28),(0,34)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s617
-lemma t672 : SubRefuteFrom 469763868 (inpA 3891) 5 := transportA [(32,35),(29,32),(28,35),(27,32),(24,28),(10,30),(9,29),(8,24),(4,5),(3,4),(0,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s601
-lemma t673 : SubRefuteFrom 30064772892 (inpA 3891) 5 := transportA [(34,35),(32,34),(30,33),(29,33),(26,32),(24,34),(10,29),(9,26),(8,24),(4,5),(3,4),(0,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s601
-lemma t674 : SubRefuteFrom 47244643116 (inpA 3891) 5 := transportA [(32,33),(30,33),(27,29),(11,27),(9,24),(8,29),(6,24),(5,27),(3,24),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s652
-lemma t675 : SubRefuteFrom 60129545784 (inpA 3891) 5 := transportA [(32,34),(30,33),(29,34),(26,33),(24,35),(11,29),(10,26),(9,24),(5,33),(4,35),(3,34),(2,35),(0,34)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s601
-lemma t676 : SubRefuteFrom 61069069824 (inpA 3891) 5 := transportA [(34,35),(33,35),(32,33),(30,35),(28,29),(27,28),(26,29),(24,28),(11,33),(10,35),(9,34),(5,33),(2,35),(0,34)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s601
-lemma t677 : SubRefuteFrom 56706990132 (inpA 3891) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s635
+lemma q661 : RootFree 42530245095 (inpA 2547) 8 [] := prove_rootFreeS (target := 5972691298) (ngoal := 36557553797) (m60 := 0x7fffffffffffffff) (guard := 0x20820820820820) (binit := 0x248e28a2861860) (lanes := [(42530242599,8),(654313959,7),(40349206885,7),(41875933671,7),(117440967,6),(37580966115,6),(40802191782,6),(39728449893,5),(6442451334,4)]) (by decide +kernel) (bc t635 (bc t639 (bc t647 (bc t655 (bc t656 (bc t657 (bc t658 (bc t659 (bc t660 ball_nil))))))))) (by decide +kernel)
+lemma s662 : SubRefuteFrom 42530245095 (inpA 2547) 8 := subRefuteFrom_of_rootFree q661
+lemma t663 : SubRefuteFrom 42530245095 (inpA 4083) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s662
+lemma t664 : SubRefuteFrom 721423083 (inpA 2803) 6 := transportA [(26,27),(24,25),(8,9),(5,11),(3,9),(2,9),(1,6),(0,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s638
+lemma t665 : SubRefuteFrom 46892318763 (inpA 2803) 6 := transportA [(33,35),(31,33),(30,31),(29,30),(27,30),(26,29),(24,25),(11,35),(8,33),(7,31),(6,30),(5,33),(3,35),(2,35),(1,30),(0,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s638
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q678 : RootFree 65431146300 (inpA 3891) 8 [] := prove_rootFreeS (target := 13623102760) (ngoal := 51808043540) (m60 := 0xfffffffffffffff) (guard := 0x820820820820) (binit := 0x8e28a28a2861) (lanes := [(1006636860,7),(65431146240,7),(469763868,6),(30064772892,6),(47244643116,6),(60129545784,6),(61069069824,6),(56706990132,5)]) (by decide +kernel) (bc t670 (bc t671 (bc t672 (bc t673 (bc t674 (bc t675 (bc t676 (bc t677 ball_nil)))))))) (by decide +kernel)
-lemma s679 : SubRefuteFrom 65431146300 (inpA 3891) 8 := subRefuteFrom_of_rootFree q678
-lemma t680 : SubRefuteFrom 65431146300 (inpA 4083) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s679
-lemma t681 : SubRefuteFrom 503318430 (inpA 3987) 7 := transportA [(31,35),(30,31),(29,32),(28,35),(27,32),(24,28),(10,31),(9,30),(8,29),(7,24),(4,5),(3,4),(0,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s605
-lemma t682 : SubRefuteFrom 771754926 (inpA 3987) 6 := transportA [(32,35),(29,30),(27,35),(26,27),(25,32),(24,30),(11,24),(9,30),(8,29),(7,24),(6,11),(5,7),(3,6),(2,25),(1,7),(0,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s617
-lemma t683 : SubRefuteFrom 905973174 (inpA 3987) 6 := transportA [(24,28),(6,10),(0,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s609
-lemma t684 : SubRefuteFrom 973082298 (inpA 3987) 6 := transportA [(27,28),(26,27),(25,28),(24,25),(9,10),(8,9),(7,9),(6,10),(5,11),(4,9),(3,7),(2,9),(1,10),(0,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s609
-lemma t685 : SubRefuteFrom 1006636860 (inpA 3987) 6 := transportA [(28,35),(27,32),(24,28),(10,30),(9,24),(8,29),(6,10),(5,10),(4,6),(3,4),(2,28),(0,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s617
+lemma q666 : RootFree 44711283264 (inpA 2674) 5 [] := prove_rootFreeS (target := 10334767168) (ngoal := 34376516096) (m60 := 262143) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
+lemma s667 : SubRefuteFrom 44711283264 (inpA 2674) 5 := subRefuteFrom_of_rootFree q666
+lemma t668 : SubRefuteFrom 44711283264 (inpA 2802) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s667
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q686 : RootFree 1040191422 (inpA 3987) 8 [] := prove_rootFreeS (target := 738200874) (ngoal := 301990548) (m60 := 0x3fffffffffffff) (guard := 545392672) (binit := 562436192) (lanes := [(503318430,8),(771754926,7),(905973174,7),(973082298,7),(1006636860,7)]) (by decide +kernel) (bc t681 (bc t682 (bc t683 (bc t684 (bc t685 ball_nil))))) (by decide +kernel)
-lemma s687 : SubRefuteFrom 1040191422 (inpA 3987) 8 := subRefuteFrom_of_rootFree q686
-lemma t688 : SubRefuteFrom 1040191422 (inpA 4083) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s687
-lemma t689 : SubRefuteFrom 51254394927 (inpA 4083) 8 := transportA [(31,35),(30,32),(28,31),(27,29),(24,31),(11,33),(10,30),(9,35),(8,32),(7,31),(3,5),(0,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s687
-lemma t690 : SubRefuteFrom 251659215 (inpA 4083) 7 := transportA [(32,35),(31,35),(30,35),(29,35),(27,35),(9,32),(8,31),(7,30),(6,29),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s605
-lemma t691 : SubRefuteFrom 28991031003 (inpA 4083) 7 := transportA [(34,35),(33,34),(32,34),(30,33),(29,33),(26,30),(25,31),(24,34),(10,29),(9,26),(7,25),(6,24),(4,5),(3,4),(2,4),(0,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s605
-lemma t692 : SubRefuteFrom 32212256670 (inpA 4083) 7 := transportA [(34,35),(32,34),(31,34),(30,33),(29,33),(26,32),(25,31),(24,34),(10,29),(9,26),(8,25),(7,24),(4,5),(3,4),(0,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s605
-lemma t693 : SubRefuteFrom 42530242599 (inpA 4083) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s605
-lemma t694 : SubRefuteFrom 46892321472 (inpA 4082) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s658
-lemma t695 : SubRefuteFrom 38168168640 (inpA 3570) 4 := transportA [(31,34),(30,32),(25,28),(24,26),(11,29),(7,25),(6,24),(5,29),(4,25),(2,24)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s635
+lemma q669 : RootFree 11995710144 (inpA 754) 4 [] := prove_rootFreeS (target := 9797894208) (ngoal := 2197815936) (m60 := 1048575) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
+lemma s670 : SubRefuteFrom 11995710144 (inpA 754) 4 := subRefuteFrom_of_rootFree q669
+lemma t671 : SubRefuteFrom 11995710144 (inpA 2802) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s670
+lemma t672 : SubRefuteFrom 38168168640 (inpA 2802) 4 := transportA [(33,35),(27,29),(11,35),(9,35),(7,31),(6,30)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s670
+lemma t673 : SubRefuteFrom 45801802368 (inpA 2802) 4 := transportA [(33,35),(30,33),(29,35),(27,33),(25,31),(24,35),(11,33),(9,35),(7,31),(6,33)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s670
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q696 : RootFree 59978550720 (inpA 3570) 6 [] := prove_rootFreeS (target := 5972692288) (ngoal := 54005858432) (m60 := 0xffffffffffffff) (guard := 32) (binit := 33) (lanes := [(38168168640,5)]) (by decide +kernel) (bc t695 ball_nil) (by decide +kernel)
-lemma s697 : SubRefuteFrom 59978550720 (inpA 3570) 6 := subRefuteFrom_of_rootFree q696
-lemma t698 : SubRefuteFrom 59978550720 (inpA 4082) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s697
+lemma q674 : RootFree 46892321472 (inpA 2802) 6 [] := prove_rootFreeS (target := 10334767168) (ngoal := 36557554304) (m60 := 68719476735) (guard := 8521760) (binit := 8788064) (lanes := [(44711283264,6),(11995710144,5),(38168168640,5),(45801802368,5)]) (by decide +kernel) (bc t668 (bc t671 (bc t672 (bc t673 ball_nil)))) (by decide +kernel)
+lemma s675 : SubRefuteFrom 46892321472 (inpA 2802) 6 := subRefuteFrom_of_rootFree q674
+lemma t676 : SubRefuteFrom 46892321472 (inpA 2803) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s675
+lemma t677 : SubRefuteFrom 184550091 (inpA 2803) 5 := transportA [(31,32),(30,32),(27,32),(26,27),(24,25),(9,31),(7,30),(6,26),(3,9),(2,9),(1,6),(0,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s621
+lemma t678 : SubRefuteFrom 11811160779 (inpA 2803) 5 := transportA [(33,35),(31,32),(29,30),(26,33),(24,31),(9,29),(7,26),(6,24),(5,6),(3,5),(2,9),(1,2),(0,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s626
+lemma t679 : SubRefuteFrom 37580966115 (inpA 2803) 5 := transportA [(32,35),(31,32),(30,35),(26,29),(24,26),(11,29),(7,26),(6,24),(5,30),(2,35),(1,2),(0,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s626
+lemma t680 : SubRefuteFrom 38168166435 (inpA 2803) 5 := transportA [(32,35),(26,29),(24,25),(5,35),(2,35),(1,30),(0,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s621
+lemma t681 : SubRefuteFrom 44023417449 (inpA 2803) 5 := transportA [(30,33),(11,29),(9,24),(6,27),(5,29),(3,27),(0,24)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s667
+lemma t682 : SubRefuteFrom 44711283264 (inpA 2803) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s667
+lemma t683 : SubRefuteFrom 687868521 (inpA 2803) 4 := transportA [(29,35),(27,32),(24,30),(9,29),(8,29),(5,6),(3,24),(2,24)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s643
+lemma t684 : SubRefuteFrom 44711280681 (inpA 2803) 4 := transportA [(32,33),(29,33),(11,33),(8,27),(6,24),(5,30),(3,24),(2,24)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s643
+lemma t685 : SubRefuteFrom 45801802368 (inpA 2803) 4 := transportA [(33,35),(30,33),(29,35),(27,33),(25,31),(24,35),(11,33),(9,35),(7,31),(6,33)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s670
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q699 : RootFree 68702703552 (inpA 4082) 8 [] := prove_rootFreeS (target := 14696844608) (ngoal := 54005858944) (m60 := 0xffffffffffffffffffff) (guard := 2080) (binit := 2145) (lanes := [(46892321472,7),(59978550720,7)]) (by decide +kernel) (bc t694 (bc t698 ball_nil)) (by decide +kernel)
-lemma s700 : SubRefuteFrom 68702703552 (inpA 4082) 8 := subRefuteFrom_of_rootFree q699
-lemma t701 : SubRefuteFrom 68702703552 (inpA 4083) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s700
-lemma t702 : SubRefuteFrom 218104653 (inpA 2931) 5 := transportA [(32,35),(30,35),(29,35),(27,35),(9,32),(8,30),(6,29),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s601
-lemma t703 : SubRefuteFrom 40349204517 (inpA 2931) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s601
+lemma q686 : RootFree 46892321515 (inpA 2803) 8 [] := prove_rootFreeS (target := 10334767210) (ngoal := 36557554305) (m60 := 0x7fffffffffffffff) (guard := 0x820820820820820820) (binit := 0x8e38e28a28a28a1861) (lanes := [(721423083,7),(46892318763,7),(46892321472,7),(184550091,6),(11811160779,6),(37580966115,6),(38168166435,6),(44023417449,6),(44711283264,6),(687868521,5),(44711280681,5),(45801802368,5)]) (by decide +kernel) (bc t664 (bc t665 (bc t676 (bc t677 (bc t678 (bc t679 (bc t680 (bc t681 (bc t682 (bc t683 (bc t684 (bc t685 ball_nil)))))))))))) (by decide +kernel)
+lemma s687 : SubRefuteFrom 46892321515 (inpA 2803) 8 := subRefuteFrom_of_rootFree q686
+lemma t688 : SubRefuteFrom 46892321515 (inpA 4083) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s687
+lemma t689 : SubRefuteFrom 1006636860 (inpA 3891) 6 := transportA [(28,35),(27,32),(24,28),(10,30),(9,24),(8,29),(6,10),(5,10),(4,6),(3,4),(2,28),(0,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s646
+lemma t690 : SubRefuteFrom 65431146240 (inpA 3891) 6 := transportA [(34,35),(33,35),(30,33),(28,32),(27,28),(26,29),(24,35),(11,26),(10,28),(9,34),(8,26),(6,32),(5,10),(2,28),(0,34)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s646
+lemma t691 : SubRefuteFrom 469763868 (inpA 3891) 5 := transportA [(32,35),(29,32),(28,35),(27,32),(24,28),(10,30),(9,29),(8,24),(4,5),(3,4),(0,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s626
+lemma t692 : SubRefuteFrom 30064772892 (inpA 3891) 5 := transportA [(34,35),(32,34),(30,33),(29,33),(26,32),(24,34),(10,29),(9,26),(8,24),(4,5),(3,4),(0,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s626
+lemma t693 : SubRefuteFrom 47244643116 (inpA 3891) 5 := transportA [(32,33),(30,33),(27,29),(11,27),(9,24),(8,29),(6,24),(5,27),(3,24),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s667
+lemma t694 : SubRefuteFrom 60129545784 (inpA 3891) 5 := transportA [(32,34),(30,33),(29,34),(26,33),(24,35),(11,29),(10,26),(9,24),(5,33),(4,35),(3,34),(2,35),(0,34)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s626
+lemma t695 : SubRefuteFrom 61069069824 (inpA 3891) 5 := transportA [(34,35),(33,35),(32,33),(30,35),(28,29),(27,28),(26,29),(24,28),(11,33),(10,35),(9,34),(5,33),(2,35),(0,34)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s626
+lemma t696 : SubRefuteFrom 56706990132 (inpA 3891) 4 := transportA [(33,35),(31,34),(30,32),(29,35),(28,34),(27,35),(26,32),(25,34),(24,32),(9,35),(7,34),(6,32),(5,9),(4,7),(2,6)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s670
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q704 : RootFree 49073359725 (inpA 2931) 7 [] := prove_rootFreeS (target := 14696843624) (ngoal := 34376516101) (m60 := 0x7fffffffffffff) (guard := 2080) (binit := 2145) (lanes := [(218104653,6),(40349204517,6)]) (by decide +kernel) (bc t702 (bc t703 ball_nil)) (by decide +kernel)
-lemma s705 : SubRefuteFrom 49073359725 (inpA 2931) 7 := subRefuteFrom_of_rootFree q704
-lemma t706 : SubRefuteFrom 49073359725 (inpA 4083) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s705
-lemma t707 : SubRefuteFrom 57797509173 (inpA 3443) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s641
-lemma t708 : SubRefuteFrom 56706990132 (inpA 3379) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s635
+lemma q697 : RootFree 65431146300 (inpA 3891) 8 [] := prove_rootFreeS (target := 13623102760) (ngoal := 51808043540) (m60 := 0xfffffffffffffff) (guard := 0x820820820820) (binit := 0x8e28a28a2861) (lanes := [(1006636860,7),(65431146240,7),(469763868,6),(30064772892,6),(47244643116,6),(60129545784,6),(61069069824,6),(56706990132,5)]) (by decide +kernel) (bc t689 (bc t690 (bc t691 (bc t692 (bc t693 (bc t694 (bc t695 (bc t696 ball_nil)))))))) (by decide +kernel)
+lemma s698 : SubRefuteFrom 65431146300 (inpA 3891) 8 := subRefuteFrom_of_rootFree q697
+lemma t699 : SubRefuteFrom 65431146300 (inpA 4083) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s698
+lemma t700 : SubRefuteFrom 251659215 (inpA 3027) 7 := transportA [(32,35),(31,35),(30,35),(29,35),(27,35),(9,32),(8,31),(7,30),(6,29),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s634
+lemma t701 : SubRefuteFrom 654313959 (inpA 3027) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s638
+lemma t702 : SubRefuteFrom 721423083 (inpA 3027) 6 := transportA [(26,27),(24,25),(8,9),(5,11),(3,9),(2,9),(1,6),(0,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s638
+lemma t703 : SubRefuteFrom 754977645 (inpA 3027) 6 := transportA [(32,35),(27,35),(9,32),(8,29),(5,6),(3,30),(2,24)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s646
+lemma t704 : SubRefuteFrom 771754926 (inpA 3027) 6 := transportA [(32,35),(29,30),(27,35),(26,27),(25,32),(24,30),(11,24),(9,30),(8,29),(7,24),(6,11),(5,7),(3,6),(2,25),(1,7),(0,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s646
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q709 : RootFree 56706993460 (inpA 3379) 5 [] := prove_rootFreeS (target := 4898950432) (ngoal := 51808043028) (m60 := 34359738367) (guard := 32) (binit := 32) (lanes := [(56706990132,5)]) (by decide +kernel) (bc t708 ball_nil) (by decide +kernel)
-lemma s710 : SubRefuteFrom 56706993460 (inpA 3379) 5 := subRefuteFrom_of_rootFree q709
-lemma t711 : SubRefuteFrom 56706993460 (inpA 3443) 5 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s710
+lemma q705 : RootFree 788532207 (inpA 3027) 8 [] := prove_rootFreeS (target := 738199914) (ngoal := 50332293) (m60 := 0x3fffffffffffff) (guard := 545392672) (binit := 562436192) (lanes := [(251659215,8),(654313959,7),(721423083,7),(754977645,7),(771754926,7)]) (by decide +kernel) (bc t700 (bc t701 (bc t702 (bc t703 (bc t704 ball_nil))))) (by decide +kernel)
+lemma s706 : SubRefuteFrom 788532207 (inpA 3027) 8 := subRefuteFrom_of_rootFree q705
+lemma t707 : SubRefuteFrom 788532207 (inpA 4083) 8 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s706
+lemma t708 : SubRefuteFrom 51254394927 (inpA 4083) 8 := transportA [(33,35),(27,29),(11,33),(9,35),(8,32),(7,31),(6,30),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s706
+lemma t709 : SubRefuteFrom 503318430 (inpA 4083) 7 := transportA [(31,35),(30,31),(29,32),(28,35),(27,32),(24,28),(10,31),(9,30),(8,29),(7,24),(4,5),(3,4),(0,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s634
+lemma t710 : SubRefuteFrom 28991031003 (inpA 4083) 7 := transportA [(34,35),(33,34),(32,34),(30,33),(29,33),(26,30),(25,31),(24,34),(10,29),(9,26),(7,25),(6,24),(4,5),(3,4),(2,4),(0,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s634
+lemma t711 : SubRefuteFrom 32212256670 (inpA 4083) 7 := transportA [(34,35),(32,34),(31,34),(30,33),(29,33),(26,32),(25,31),(24,34),(10,29),(9,26),(8,25),(7,24),(4,5),(3,4),(0,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s634
+lemma t712 : SubRefuteFrom 42530242599 (inpA 4083) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s634
+lemma t713 : SubRefuteFrom 469763868 (inpA 1907) 5 := transportA [(32,35),(29,32),(28,35),(27,32),(24,28),(10,30),(9,29),(8,24),(4,5),(3,4),(0,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s626
+lemma t714 : SubRefuteFrom 26843547225 (inpA 1907) 5 := transportA [(34,35),(33,34),(32,34),(30,33),(29,33),(26,30),(24,34),(10,29),(9,26),(6,24),(4,5),(3,4),(2,4),(0,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s626
+lemma t715 : SubRefuteFrom 27262977600 (inpA 1907) 5 := transportA [(34,35),(32,33),(29,33),(28,29),(27,30),(26,30),(24,34),(10,27),(9,24),(6,28),(5,27),(2,24),(0,28)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s626
+lemma t716 : SubRefuteFrom 30064772892 (inpA 1907) 5 := transportA [(34,35),(32,34),(30,33),(29,33),(26,32),(24,34),(10,29),(9,26),(8,24),(4,5),(3,4),(0,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s626
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q712 : RootFree 57797512565 (inpA 3443) 7 [] := prove_rootFreeS (target := 5972692320) (ngoal := 51824820245) (m60 := 0x7fffffffffffffff) (guard := 2080) (binit := 2144) (lanes := [(57797509173,7),(56706993460,6)]) (by decide +kernel) (bc t707 (bc t711 ball_nil)) (by decide +kernel)
-lemma s713 : SubRefuteFrom 57797512565 (inpA 3443) 7 := subRefuteFrom_of_rootFree q712
-lemma t714 : SubRefuteFrom 57797512565 (inpA 4083) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s713
-lemma t715 : SubRefuteFrom 184550091 (inpA 1747) 5 := transportA [(31,32),(30,32),(27,32),(26,27),(24,25),(9,31),(7,30),(6,26),(3,9),(2,9),(1,6),(0,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s596
-lemma t716 : SubRefuteFrom 436209306 (inpA 1747) 5 := transportA [(28,32),(27,31),(26,27),(25,28),(24,25),(10,30),(9,26),(7,24),(4,9),(3,7),(2,9),(1,10),(0,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s596
-lemma t717 : SubRefuteFrom 1235 (inpA 1747) 3 := transportA [(10,32),(7,31),(6,30),(2,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s593
-lemma t718 : SubRefuteFrom 1625 (inpA 1747) 3 := transportA [(10,32),(9,31),(6,30),(2,4),(1,3)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s593
-lemma t719 : SubRefuteFrom 419432000 (inpA 1747) 3 := transportA [(28,32),(27,31),(24,30),(10,28),(9,27),(6,24),(2,28),(1,27),(0,24)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s593
+lemma q717 : RootFree 31625054045 (inpA 1907) 7 [] := prove_rootFreeS (target := 14159971656) (ngoal := 17465082389) (m60 := 0x7fffffffffffffff) (guard := 8521760) (binit := 8788065) (lanes := [(469763868,6),(26843547225,6),(27262977600,6),(30064772892,6)]) (by decide +kernel) (bc t713 (bc t714 (bc t715 (bc t716 ball_nil)))) (by decide +kernel)
+lemma s718 : SubRefuteFrom 31625054045 (inpA 1907) 7 := subRefuteFrom_of_rootFree q717
+lemma t719 : SubRefuteFrom 31625054045 (inpA 4083) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s718
+lemma t720 : SubRefuteFrom 184550091 (inpA 1747) 5 := transportA [(31,32),(30,32),(27,32),(26,27),(24,25),(9,31),(7,30),(6,26),(3,9),(2,9),(1,6),(0,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s621
+lemma t721 : SubRefuteFrom 436209306 (inpA 1747) 5 := transportA [(28,32),(27,31),(26,27),(25,28),(24,25),(10,30),(9,26),(7,24),(4,9),(3,7),(2,9),(1,10),(0,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s621
+lemma t722 : SubRefuteFrom 1235 (inpA 1747) 3 := transportA [(10,32),(7,31),(6,30),(2,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s618
+lemma t723 : SubRefuteFrom 1625 (inpA 1747) 3 := transportA [(10,32),(9,31),(6,30),(2,4),(1,3)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s618
+lemma t724 : SubRefuteFrom 419432000 (inpA 1747) 3 := transportA [(28,32),(27,31),(24,30),(10,28),(9,27),(6,24),(2,28),(1,27),(0,24)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s618
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q720 : RootFree 452986587 (inpA 1747) 6 [] := prove_rootFreeS (target := 134218826) (ngoal := 318767761) (m60 := 34359738367) (guard := 545392672) (binit := 579479584) (lanes := [(184550091,6),(436209306,6),(1235,4),(1625,4),(419432000,4)]) (by decide +kernel) (bc t715 (bc t716 (bc t717 (bc t718 (bc t719 ball_nil))))) (by decide +kernel)
-lemma s721 : SubRefuteFrom 452986587 (inpA 1747) 6 := subRefuteFrom_of_rootFree q720
-lemma t722 : SubRefuteFrom 452986587 (inpA 3795) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s721
-lemma t723 : SubRefuteFrom 973082298 (inpA 3795) 6 := transportA [(27,28),(26,27),(25,28),(24,25),(9,10),(8,9),(7,9),(6,10),(5,11),(4,9),(3,7),(2,9),(1,10),(0,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s609
+lemma q725 : RootFree 452986587 (inpA 1747) 6 [] := prove_rootFreeS (target := 134218826) (ngoal := 318767761) (m60 := 34359738367) (guard := 545392672) (binit := 579479584) (lanes := [(184550091,6),(436209306,6),(1235,4),(1625,4),(419432000,4)]) (by decide +kernel) (bc t720 (bc t721 (bc t722 (bc t723 (bc t724 ball_nil))))) (by decide +kernel)
+lemma s726 : SubRefuteFrom 452986587 (inpA 1747) 6 := subRefuteFrom_of_rootFree q725
+lemma t727 : SubRefuteFrom 452986587 (inpA 4083) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s726
+lemma t728 : SubRefuteFrom 654313959 (inpA 4083) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s638
+lemma t729 : SubRefuteFrom 754977645 (inpA 4083) 6 := transportA [(32,35),(27,35),(9,32),(8,29),(5,6),(3,30),(2,24)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s646
+lemma t730 : SubRefuteFrom 905973174 (inpA 4083) 6 := transportA [(24,28),(6,10),(0,4)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s638
+lemma t731 : SubRefuteFrom 973082298 (inpA 4083) 6 := transportA [(27,28),(26,27),(25,28),(24,25),(9,10),(8,9),(7,9),(6,10),(5,11),(4,9),(3,7),(2,9),(1,10),(0,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s638
+lemma t732 : SubRefuteFrom 16357785615 (inpA 4083) 6 := transportA [(32,33),(31,32),(30,31),(29,30),(27,30),(11,33),(8,32),(7,31),(6,30),(3,5)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s638
+lemma t733 : SubRefuteFrom 27262977600 (inpA 1778) 5 := transportA [(34,35),(32,33),(29,33),(28,29),(27,30),(26,30),(24,34),(10,27),(9,24),(6,28),(5,27),(2,24),(0,28)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s626
+lemma t734 : SubRefuteFrom 11995710144 (inpA 1778) 4 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s670
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q724 : RootFree 989859579 (inpA 3795) 7 [] := prove_rootFreeS (target := 671091818) (ngoal := 318767761) (m60 := 0xffffffffffffff) (guard := 2080) (binit := 2080) (lanes := [(452986587,7),(973082298,7)]) (by decide +kernel) (bc t722 (bc t723 ball_nil)) (by decide +kernel)
-lemma s725 : SubRefuteFrom 989859579 (inpA 3795) 7 := subRefuteFrom_of_rootFree q724
-lemma t726 : SubRefuteFrom 989859579 (inpA 4083) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s725
-lemma t727 : SubRefuteFrom 41875933671 (inpA 3555) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s625
+lemma q735 : RootFree 20719862976 (inpA 1266) 3 [] := prove_rootFreeS (target := 1073742912) (ngoal := 19646120064) (m60 := 262143) (guard := 0) (binit := 0) (lanes := []) (by decide +kernel) ball_nil (by decide +kernel)
+lemma s736 : SubRefuteFrom 20719862976 (inpA 1266) 3 := subRefuteFrom_of_rootFree q735
+lemma t737 : SubRefuteFrom 20719862976 (inpA 1778) 3 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s736
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q728 : RootFree 59055803895 (inpA 3555) 7 [] := prove_rootFreeS (target := 5368712546) (ngoal := 53687091349) (m60 := 0xffffffffffffff) (guard := 32) (binit := 32) (lanes := [(41875933671,7)]) (by decide +kernel) (bc t727 ball_nil) (by decide +kernel)
-lemma s729 : SubRefuteFrom 59055803895 (inpA 3555) 7 := subRefuteFrom_of_rootFree q728
-lemma t730 : SubRefuteFrom 59055803895 (inpA 4083) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s729
-lemma t731 : SubRefuteFrom 46892321472 (inpA 3826) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s658
+lemma q738 : RootFree 29444015808 (inpA 1778) 6 [] := prove_rootFreeS (target := 9797895232) (ngoal := 19646120576) (m60 := 34359738367) (guard := 133152) (binit := 141408) (lanes := [(27262977600,6),(11995710144,5),(20719862976,4)]) (by decide +kernel) (bc t733 (bc t734 (bc t737 ball_nil))) (by decide +kernel)
+lemma s739 : SubRefuteFrom 29444015808 (inpA 1778) 6 := subRefuteFrom_of_rootFree q738
+lemma t740 : SubRefuteFrom 29444015808 (inpA 4083) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s739
+lemma t741 : SubRefuteFrom 31625054016 (inpA 4083) 6 := transportA [(34,35),(33,34),(32,33),(30,34),(29,30),(28,32),(27,34),(26,30),(11,32),(10,34),(9,28),(8,32),(6,26),(5,10),(2,34),(0,28)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s646
+lemma t742 : SubRefuteFrom 40349206885 (inpA 4083) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s646
+lemma t743 : SubRefuteFrom 41875933671 (inpA 4083) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s654
+lemma t744 : SubRefuteFrom 46892318763 (inpA 4083) 6 := transportA [(33,35),(31,33),(30,31),(29,30),(27,30),(26,29),(24,25),(11,35),(8,33),(7,31),(6,30),(5,33),(3,35),(2,35),(1,30),(0,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s638
+lemma t745 : SubRefuteFrom 46892321472 (inpA 4083) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s675
+lemma t746 : SubRefuteFrom 49073356845 (inpA 4083) 6 := transportA [(29,32),(11,33),(8,27),(5,30),(3,6),(2,24)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s646
+lemma t747 : SubRefuteFrom 15032386446 (inpA 2979) 5 := transportA [(33,35),(32,33),(30,31),(29,32),(26,33),(24,31),(9,29),(8,26),(7,24),(5,8),(3,5),(2,9),(1,7),(0,7)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s626
+lemma t748 : SubRefuteFrom 40802191782 (inpA 2979) 5 := transportA [(30,31),(26,29),(11,29),(8,26),(7,24),(5,32),(2,35),(1,31),(0,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s626
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q732 : RootFree 64340627136 (inpA 3826) 7 [] := prove_rootFreeS (target := 10334768192) (ngoal := 54005858944) (m60 := 0xffffffffffffff) (guard := 32) (binit := 32) (lanes := [(46892321472,7)]) (by decide +kernel) (bc t731 ball_nil) (by decide +kernel)
-lemma s733 : SubRefuteFrom 64340627136 (inpA 3826) 7 := subRefuteFrom_of_rootFree q732
-lemma t734 : SubRefuteFrom 64340627136 (inpA 4083) 7 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s733
-abbrev L735 : List (ℕ × ℕ) := [(59978550775,10),(46892321515,9),(65431146300,9),(1040191422,9),(51254394927,9),(251659215,8),(28991031003,8),(32212256670,8),(42530242599,8),(68702703552,9),(49073359725,8),(57797512565,8),(989859579,8),(59055803895,8),(64340627136,8)]
-abbrev I735 : List W := mkInpwA 68702703615 14696844650 L735 (inpA 4083)
-abbrev f735 (k : ℕ) (s : St) : Bool := !noptF 68702703615 14696844650 54005858965 0x7fffffffffffffffffffffffffffffffffff 0x20820820820820820820820 k s.ls s.pz s.ws
-abbrev r735 : List St := (I735.sublists.filter (fun l => reqIn 68702703615 [67645734912, 1056964608] l && okRoot 0x7fffffffffffffffffffffffffffffffffff 0x20820820820820820820820 0x238e38e38a38e38e28a28a1 11 l)).map (fun l => ⟨0, Nat.sub 0x238e38e38a38e38e28a28a1 (sumC l), l⟩)
+lemma q749 : RootFree 49392126894 (inpA 2979) 6 [] := prove_rootFreeS (target := 12884904234) (ngoal := 36507222660) (m60 := 34359738367) (guard := 2080) (binit := 2080) (lanes := [(15032386446,6),(40802191782,6)]) (by decide +kernel) (bc t747 (bc t748 ball_nil)) (by decide +kernel)
+lemma s750 : SubRefuteFrom 49392126894 (inpA 2979) 6 := subRefuteFrom_of_rootFree q749
+lemma t751 : SubRefuteFrom 49392126894 (inpA 4083) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s750
+lemma t752 : SubRefuteFrom 50163875886 (inpA 4083) 6 := transportA [(33,35),(32,35),(31,35),(30,32),(29,31),(27,33),(26,29),(25,27),(24,35),(11,33),(8,27),(6,33),(5,31),(3,6),(2,25),(1,31),(0,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s646
+lemma t753 : SubRefuteFrom 37580966115 (inpA 3299) 5 := transportA [(32,35),(31,32),(30,35),(26,29),(24,26),(11,29),(7,26),(6,24),(5,30),(2,35),(1,2),(0,31)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s626
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma c735 : checkNodeS 68702703615 14696844650 54005858965 0x7fffffffffffffffffffffffffffffffffff 0x20820820820820820820820 0x238e38e38a38e38e28a28a1 11 L735 = true := by decide +kernel
+lemma q754 : RootFree 54760836339 (inpA 3299) 6 [] := prove_rootFreeS (target := 1073744994) (ngoal := 53687091345) (m60 := 68719476735) (guard := 32) (binit := 32) (lanes := [(37580966115,6)]) (by decide +kernel) (bc t753 ball_nil) (by decide +kernel)
+lemma s755 : SubRefuteFrom 54760836339 (inpA 3299) 6 := subRefuteFrom_of_rootFree q754
+lemma t756 : SubRefuteFrom 54760836339 (inpA 4083) 6 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s755
+lemma t757 : SubRefuteFrom 61203287673 (inpA 4083) 6 := transportA [(33,34),(32,33),(31,34),(30,31),(9,10),(8,9),(7,9),(6,7),(5,11),(4,9),(3,6),(2,9),(1,10),(0,1)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s750
+lemma t758 : SubRefuteFrom 63250108032 (inpA 4083) 6 := transportA [(30,35),(29,35),(28,34),(27,33),(25,31),(24,35),(6,11)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s739
+lemma t759 : SubRefuteFrom 64424513340 (inpA 4083) 6 := transportA [(32,33),(31,34),(7,10),(5,11),(4,10),(3,8),(2,9),(1,10)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s750
+lemma t760 : SubRefuteFrom 65431146240 (inpA 4083) 6 := transportA [(34,35),(33,35),(30,33),(28,32),(27,28),(26,29),(24,35),(11,26),(10,28),(9,34),(8,26),(6,32),(5,10),(2,28),(0,34)] (by decide +kernel) (by decide +kernel) (by decide +kernel) s646
+abbrev L761 : List (ℕ × ℕ) := [(42530245095,9),(46892321515,9),(65431146300,9),(788532207,9),(51254394927,9),(503318430,8),(28991031003,8),(32212256670,8),(42530242599,8),(31625054045,8),(452986587,7),(654313959,7),(754977645,7),(905973174,7),(973082298,7),(16357785615,7),(29444015808,7),(31625054016,7),(40349206885,7),(41875933671,7),(46892318763,7),(46892321472,7),(49073356845,7),(49392126894,7),(50163875886,7),(54760836339,7),(61203287673,7),(63250108032,7),(64424513340,7),(65431146240,7)]
+abbrev I761 : List W := mkInpwA 68702703615 14696844650 L761 (inpA 4083)
+abbrev f761 (k : ℕ) (s : St) : Bool := !noptF 68702703615 14696844650 54005858965 0x7fffffffffffffffffffffffffffffffffff 0x820820820820820820820820820820820820820820820 k s.ls s.pz s.ws
+abbrev r761 : List St := (I761.sublists.filter (fun l => reqIn 68702703615 [1056964608, 17452565520] l && okRoot 0x7fffffffffffffffffffffffffffffffffff 0x820820820820820820820820820820820820820820820 0x9249249249249249249249249249248e38e38e28a28a2 11 l)).map (fun l => ⟨0, Nat.sub 0x9249249249249249249249249249248e38e38e28a28a2 (sumC l), l⟩)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o735_0 : ((r735).take 4).all (f735 11) = true := by decide +kernel
+lemma c761 : checkNodeS 68702703615 14696844650 54005858965 0x7fffffffffffffffffffffffffffffffffff 0x820820820820820820820820820820820820820820820 0x9249249249249249249249249249248e38e38e28a28a2 11 L761 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o735_1 : (((r735).drop 4).take 5).all (f735 11) = true := by decide +kernel
+lemma o761_0 : ((r761).take 3).all (f761 11) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o735_2 : (((r735).drop 9).take 6).all (f735 11) = true := by decide +kernel
+lemma o761_1 : (((r761).drop 3).take 8).all (f761 11) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o735_3 : (((r735).drop 15).take 1).all (f735 11) = true := by decide +kernel
+lemma o761_2 : (((r761).drop 11).take 6).all (f761 11) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o735_4 : (((r735).drop 16).take 1).all (f735 11) = true := by decide +kernel
+lemma o761_3 : (((r761).drop 17).take 2).all (f761 11) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o735_5 : (((r735).drop 17).take 3).all (f735 11) = true := by decide +kernel
+lemma o761_4 : (((r761).drop 19).take 2).all (f761 11) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma o735_6 : ((r735).drop 20).all (f735 11) = true := by decide +kernel
-lemma o735 : (r735).all (f735 11) = true := all_first (r735) (f735 11) 4 o735_0 (all_next (r735) (f735 11) 4 5 o735_1 (all_next (r735) (f735 11) 9 6 o735_2 (all_next (r735) (f735 11) 15 1 o735_3 (all_next (r735) (f735 11) 16 1 o735_4 (all_next (r735) (f735 11) 17 3 o735_5 o735_6)))))
-lemma q735 : RootFree 68702703615 (inpA 4083) 11 [67645734912, 1056964608] := prove_rootFreeS c735 (bc t648 (bc t669 (bc t680 (bc t688 (bc t689 (bc t690 (bc t691 (bc t692 (bc t693 (bc t701 (bc t706 (bc t714 (bc t726 (bc t730 (bc t734 ball_nil))))))))))))))) o735
-lemma q736 : RootFree 68702703615 (inpA 4083) 11 [1056964608] := rootFree_split 67645734912 (by decide +kernel) q591 q735
-lemma q737 : RootFree 68702703615 (inpA 4083) 11 [] := rootFree_split 1056964608 (by decide +kernel) q534 q736
-lemma s738 : SubRefuteFrom 68702703615 (inpA 4083) 11 := subRefuteFrom_of_rootFree q737
-lemma t739 : SubRefuteFrom 68702703615 (inpA 4095) 11 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s738
+lemma o761_5 : ((r761).drop 21).all (f761 11) = true := by decide +kernel
+lemma o761 : (r761).all (f761 11) = true := all_first (r761) (f761 11) 3 o761_0 (all_next (r761) (f761 11) 3 8 o761_1 (all_next (r761) (f761 11) 11 6 o761_2 (all_next (r761) (f761 11) 17 2 o761_3 (all_next (r761) (f761 11) 19 2 o761_4 o761_5))))
+lemma q761 : RootFree 68702703615 (inpA 4083) 11 [1056964608, 17452565520] := prove_rootFreeS c761 (bc t663 (bc t688 (bc t699 (bc t707 (bc t708 (bc t709 (bc t710 (bc t711 (bc t712 (bc t719 (bc t727 (bc t728 (bc t729 (bc t730 (bc t731 (bc t732 (bc t740 (bc t741 (bc t742 (bc t743 (bc t744 (bc t745 (bc t746 (bc t751 (bc t752 (bc t756 (bc t757 (bc t758 (bc t759 (bc t760 ball_nil)))))))))))))))))))))))))))))) o761
+lemma q762 : RootFree 68702703615 (inpA 4083) 11 [17452565520] := rootFree_split 1056964608 (by decide +kernel) q616 q761
+lemma q763 : RootFree 68702703615 (inpA 4083) 11 [] := rootFree_split 17452565520 (by decide +kernel) q614 q762
+lemma s764 : SubRefuteFrom 68702703615 (inpA 4083) 11 := subRefuteFrom_of_rootFree q763
+lemma t765 : SubRefuteFrom 68702703615 (inpA 4095) 11 := transportA [] (by decide +kernel) (by decide +kernel) (by decide +kernel) s764
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma q740 : RootFree 68719476735 (inpA 4095) 13 [258048, 16515072] := prove_rootFreeS (target := 14708399466) (ngoal := 54011077269) (m60 := 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff) (guard := 32) (binit := 33) (lanes := [(68702703615,12)]) (by decide +kernel) (bc t739 ball_nil) (by decide +kernel)
-lemma q741 : RootFree 68719476735 (inpA 4095) 13 [16515072] := rootFree_split 258048 (by decide +kernel) q488 q740
-lemma q742 : RootFree 68719476735 (inpA 4095) 13 [] := rootFree_split 16515072 (by decide +kernel) q403 q741
-lemma sTop : SubRefute 68719476735 13 := subRefute_of_all (subRefuteFrom_mono (A' := inpA 4095) (by decide +kernel) (subRefuteFrom_of_rootFree q742))
+lemma q766 : RootFree 68719476735 (inpA 4095) 13 [258048, 16515072] := prove_rootFreeS (target := 14708399466) (ngoal := 54011077269) (m60 := 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff) (guard := 32) (binit := 33) (lanes := [(68702703615,12)]) (by decide +kernel) (bc t765 ball_nil) (by decide +kernel)
+lemma q767 : RootFree 68719476735 (inpA 4095) 13 [16515072] := rootFree_split 258048 (by decide +kernel) q581 q766
+lemma q768 : RootFree 68719476735 (inpA 4095) 13 [] := rootFree_split 16515072 (by decide +kernel) q489 q767
+lemma sTop : SubRefute 68719476735 13 := subRefute_of_all (subRefuteFrom_mono (A' := inpA 4095) (by decide +kernel) (subRefuteFrom_of_rootFree q768))
 lemma main_refute : SubRefute CELL_FULL 13 := sTop
 
 theorem refute_core (C : Circuit) (hF : ∀ g ∈ C.gates, okGateN g) (hs : C.size ≤ 13)
